@@ -1,0 +1,1232 @@
+{
+  "appName": "Surf",
+  "welcome_tips_1": "Trade Smarter, Win Bigger",
+  "welcome_tips_2": "Zero Fees • Zero Slippage",
+  "welcome_skip_for_now": "Skip for now",
+  "welcome_login": "Log in",
+  "main_tab_discover": "Home",
+  "main_tab_trade": "Trade",
+  "main_tab_market": "Market",
+  "main_tab_assets": "Assets",
+  "login_log_in": "Log in",
+  "login_select_login_method": "Select Login Method",
+  "login_tips": "Choose a suitable login method and remember your login credentials to ensure account security.",
+  "login_email": "Log in with Email",
+  "login_desktop": "Link Desktop Wallet",
+  "login_coming_soon": "Coming Soon",
+  "login_connect_wallet": "Connect Wallet",
+  "login_with_email_log_in_with_email": "Log in with Email",
+  "login_with_email_log_in_or_sign_up": "Log in or Sign up",
+  "login_with_email_log_in": "Log in",
+  "login_with_email_your_email": "Your Email",
+  "login_with_email_hint_email": "Your@email.com",
+  "login_with_email_error_invalid_email": "Invalid email.",
+  "login_with_email_error_empty_email": "Empty email",
+  "login_with_email_verification_code": "Verification Code",
+  "login_with_email_hint_digits": "6 digits",
+  "login_with_email_error_empty_digits": "Empty verification code.",
+  "login_with_email_error_invalid_digits": "Invalid verification code.",
+  "login_with_email_tips_check_email_login_code": "Check your email for login code.",
+  "login_with_email_send_code": "Send code",
+  "login_with_email_resend": "Resend",
+  "login_with_email_sending": "Sending...",
+  "login_with_email_verify_code_countdown": "{second} s",
+  "login_with_email_verify_logging": "Logging...",
+  "login_with_email_verify_login_failure": "Login failure",
+  "login_with_email_verify_login_success": "Login success",
+  "login_with_email_loading_account": "Loading account...",
+  "login_with_email_didnt_get_an_email": "Didn’t get an email?",
+  "link_desktop_wallet_qr_link": "Code scanned.",
+  "link_desktop_wallet_qr_pending": "Code scanned,\npending confirm on website.",
+  "link_desktop_wallet_protected_by_privy": "Protected by Privy",
+  "link_desktop_wallet_protected_by_privy_info": "Privy is a decentralized MPC wallet, all assets are self-custodied",
+  "wc_login_issue_detected": "Login Issue Detected",
+  "wc_try_vpn": "Try a different login method or connect via VPN.",
+  "wc_other_methods": "Other Methods",
+  "cancel": "Cancel",
+  "retry": "Retry",
+  "details": "Details",
+  "deposit": "Deposit",
+  "withdraw": "Withdraw",
+  "total_balance": "Total Balance (USD)",
+  "total_balance_hidden": "******",
+  "total_balance_value": "≈ {totalBalance}",
+  "@total_balance_value": {
+    "placeholders": {
+      "totalBalance": {
+        "type": "String",
+        "example": "0.00"
+      }
+    }
+  },
+  "no_data": "No Data",
+  "loading": "Loading...",
+  "coin_name": "Coin Name",
+  "amount_usd_value": "Amount / USD Value",
+  "search_history": "Search History",
+  "not_now": "Not now",
+  "i_accept": "I accept",
+  "discover_not_login": "Trade Smarter, Win Bigger\nZero Fees • Zero Slippage",
+  "discover_pairs": "Pairs",
+  "discover_pairs_trending": "All",
+  "discover_pairs_favorite": "Favorite",
+  "discover_pairs_new_listing": "New Listing",
+  "discover_pairs_meme": "Meme",
+  "discover_pairs_innovation": "High Volatility",
+  "discover_pairs_innovation_zone_risk_alert": "High Volatility Zone Notice",
+  "discover_pairs_innovation_zone_risk_alert_info": "Assets in the High Volatility Zone are subject to higher profit-sharing rates due to their inherent liquidity limitations. Please refer to the Profit-Sharing Calculator for exact details. In addition, under the fixed-rate model, these assets may also incur higher slippage costs.",
+  "discover_pairs_innovation_dont_show_again": "Don’t Show Again",
+  "discover_pairs_innovation_confirm_to_procceed": "Confirm to Proceed",
+  "discover_pairs_24h_volume": "24h Volume",
+  "discover_pairs_price": "Price",
+  "discover_pairs_24h_change": "24h Change",
+  "discover_public_trade": "Public Trade",
+  "discover_public_trades": "Public Trades",
+  "discover_public_user": "User",
+  "discover_public_pair": "Pair",
+  "discover_public_leverage": "Leverage",
+  "discover_public_size": "Size ($)",
+  "discover_public_collateral": "Collateral",
+  "discover_public_entry_price": "Entry Price",
+  "discover_public_exit_price": "Exit Price",
+  "discover_public_pnl": "PNL($)",
+  "discover_public_roe": "ROI(%)",
+  "discover_search_pairs": "Search Pairs",
+  "discover_search": "Search",
+  "discover_search_popular": "Popular Searches",
+  "discover_search_results": "Search Results",
+  "discover_search_rank": "Rank",
+  "discover_search_name": "Name",
+  "discover_search_last_price": "Last Price",
+  "discover_holding_coins": "Holding Coins",
+  "discover_trade_now": "Trade Now",
+  "discover_back": "Back",
+  "profile_assets": "Assets",
+  "profile_balance": "Balance",
+  "profile_positions": "Positions",
+  "profile_symbol": "Symbol",
+  "profile_size": "Size ($) ",
+  "profile_collateral": "Collateral",
+  "profile_pnl": "PNL%",
+  "profile_roi": "ROI%",
+  "profile_referrals": "Referrals",
+  "profile_overview": "Overview",
+  "profile_today_pnl": "Today's PNL",
+  "profile_pnl_usdt": "{pnl} USDT {usdt}",
+  "@profile_pnl_usdt": {
+    "placeholders": {
+      "pnl": {
+        "type": "double",
+        "example": "0.00"
+      },
+      "usdt": {
+        "type": "double",
+        "example": "0.00"
+      }
+    }
+  },
+  "profile_asset": "Asset",
+  "profile_trade_records": "Trade Records",
+  "profile_history": "History",
+  "profile_amount": "Amount",
+  "profile_history_internal_transfer": "Internal Transfer",
+  "profile_history_coin": "Coin Name",
+  "profile_history_confirming": "Confirming",
+  "profile_history_receive": "Receive",
+  "profile_history_send": "Send",
+  "profile_history_user": "User",
+  "profile_detail_action": "Action",
+  "profile_withdraw_mode": "Withdraw Mode",
+  "profile_withdraw_mode_on_chain_withdraw": "On-Chain Withdraw",
+  "profile_withdraw_mode_withdraw_coins": "Withdraw Coins from Surf to other Exchanges / Wallet. Withdrawal fees required.",
+  "profile_withdraw_mode_internal_withdrawal": "Internal Withdrawal",
+  "profile_withdraw_mode_surf_internal_transfer": "Surf internal transfer, send via Surf User ID. No withdrawal fees.",
+  "profile_withdraw_send": "Send {value}",
+  "@profile_withdraw_send": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "BTC"
+      }
+    }
+  },
+  "profile_withdraw_send_user_id": "User ID",
+  "profile_withdraw_send_enter_surf_user_id": "Enter Surf User ID",
+  "profile_withdraw_send_withdrawal_amount": "Withdraw Amount",
+  "profile_withdraw_send_available": "Available",
+  "profile_withdraw_send_receive_amount": "Receive Amount",
+  "profile_withdraw_send_fee": "Fee",
+  "profile_deposit_amount": "Deposit Amount",
+  "profile_deposit_minimum_addable": "Minimum Addable",
+  "profile_deposit_model": "Deposit Mode",
+  "profile_deposit_direct_deposit": "Direct Deposit",
+  "profile_deposit_direct_deposit_info": "Copy the deposit address and transfer funds from other centralized exchanges or wallets.",
+  "profile_deposit_cross_chain_deposit": "Cross-Chain Deposit",
+  "profile_deposit_cross_chain_deposit_info": "Switch to the corresponding blockchain and deposit via wallet.",
+  "profile_deposit_estimated_deposit_time": "Estimated deposit time for {coinName} Chain is 1~2 minutes",
+  "@profile_deposit_estimated_deposit_time": {
+    "placeholders": {
+      "coinName": {
+        "type": "String",
+        "example": "BTC"
+      }
+    }
+  },
+  "profile_deposit_switch_to_deposit": "Switch to {chainName} to Deposit",
+  "@profile_deposit_switch_to_deposit": {
+    "placeholders": {
+      "chainName": {
+        "type": "String",
+        "example": "BTC"
+      }
+    }
+  },
+  "profile_deposit_approve_usdt": "Approve USDT",
+  "profile_deposit_insufficient_balance": "Insufficient balance",
+  "profile_transfer_search_coins": "Search Coins",
+  "profile_transfer_search": "Search",
+  "profile_transfer_search_results": "Search Results",
+  "profile_transfer_trending": "Trending",
+  "profile_transfer_coin_list": "Coin List",
+  "profile_transfer_name": "Name",
+  "profile_transfer_deposit_set": "Deposit {value}",
+  "@profile_transfer_deposit_set": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "BTC"
+      }
+    }
+  },
+  "profile_transfer_withdraw_set": "Withdraw {value}",
+  "@profile_transfer_withdraw_set": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "BTC"
+      }
+    }
+  },
+  "profile_transfer_network": "Network",
+  "profile_transfer_network_choose": "Please choose network first",
+  "profile_transfer_contract_information": "Contract Information",
+  "profile_transfer_choose_network": "Choose Network",
+  "profile_transfer_choose_network_deposit_info": "Please note that only supported networks on Surf platform are shown, if you deposit via another network your assets may be lost.",
+  "profile_transfer_deposit_address": "Deposit Address",
+  "profile_transfer_minimum_deposit": "Minimum Deposit",
+  "profile_transfer_set": "> {value} {coinName}",
+  "@profile_transfer_set": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "1"
+      },
+      "coinName": {
+        "type": "String",
+        "example": "USDT"
+      }
+    }
+  },
+  "profile_transfer_contract_address": "Contract Address",
+  "profile_transfer_contract_information_content": "Please confirm that the contract address of the token is the same as the contract address of the deposit token. Different contract addresses may result in asset loss. For details on the current token contract address, please copy the link below and open it in your browser to view.",
+  "profile_transfer_i_understand": "I Understand",
+  "profile_transfer_address": "Address",
+  "profile_transfer_long_press_to_paste": "Long press to paste",
+  "profile_transfer_withdrawal_amount": "Withdraw Amount",
+  "profile_transfer_available": "Available",
+  "profile_transfer_minium_withdrawal": "Minium Withdrawal",
+  "profile_transfer_fee": "Fee",
+  "profile_transfer_withdrawal_tip": "Please note that withdrawal processing may take longer between 12 AM - 9 AM UTC+8 (Singapore Time) ",
+  "profile_transfer_receive_amount": "Receive Amount",
+  "profile_transfer_choose_network_withdraw_info": "Ensure the network matches the withdrawal address and the deposit platform support it, or assets may be lost.",
+  "profile_transfer_scan_qr_code": "Scan QR Code",
+  "profile_transfer_upload_qr_code": "Upload QR Code",
+  "settings": "Settings",
+  "settings_address": "Address/Email:",
+  "settings_uid": "UID:",
+  "referrals": "Referrals",
+  "referrals_share_now": "Share Now",
+  "settings_preference": "Preference",
+  "settings_security": "Security",
+  "settings_notification_settings": "Notification Settings",
+  "settings_support": "Support",
+  "settings_about_us": "About Us",
+  "settings_log_out": "Log out",
+  "referrals_earn_commissions": "Earn Commissions",
+  "settings_account_type": "Account Type:",
+  "settings_account_wallet": "Account Wallet:",
+  "settings_surf_address": "Surf Address:",
+  "settings_wallet": "Wallet",
+  "settings_email": "Email",
+  "settings_edit_avatar": "Edit Avatar",
+  "settings_edit_avatar_info": "Click the \"Select from Mobile Photo Album\" button below to change your profile picture.",
+  "settings_edit_avatar_btn": "Select from Mobile Photo Album",
+  "settings_cancel": "Cancel",
+  "settings_edit_nickname": "Edit Nickname",
+  "settings_nickname": "Nickname",
+  "settings_current_nickname": "Current nickname",
+  "settings_new_nickname": "New nickname",
+  "settings_edit_nickname_info": "Please enter your new nickname",
+  "settings_edit_nickname_confirm": "Confirm",
+  "settings_edit_nickname_error": "Nicknames support a combination of 1 to 8 Chinese or English characters, numbers, underscores, or periods; special characters (e.g., #, @, !, %, spaces) are not supported; case-insensitive.",
+  "referrals_your_referral_code": "Your Referral Code:",
+  "referrals_your_referral_link": "Your Referral Link:",
+  "referrals_your_referral_qr_code": "Your Referral QR Code:",
+  "referrals_referral_qr_code": "Referral QR Code",
+  "referrals_my_inviter": "My Inviter:",
+  "referrals_bindable": "Bindable",
+  "referrals_total_rebates": "Total Rebates ($)",
+  "referrals_traders_referred": "Traders Referred",
+  "referrals_profit_share_referral_rete": "Profit Share Referral Rate",
+  "referrals_flat_fee_referral_rete": "Flat Fee Referral Rate",
+  "referrals_referral_rete": "Referral Rate",
+  "referrals_total_flat_fee": "Total Flat Fee ($)",
+  "referrals_total_profit_share": "Total Profit Share ($)",
+  "referrals_total_winnings": "Total Winnings ($)",
+  "referrals_invitee_list": "Invitees List",
+  "referrals_rebates_history": "Rebates History",
+  "referrals_user_id": "User ID",
+  "referrals_invitation_time": "Invitation Time",
+  "referrals_time": "Time",
+  "referrals_nickname": "Nickname",
+  "referrals_rebates_rebates": "Rebates",
+  "referrals_sheet_referral_code": "Referral Code",
+  "referrals_sheet_bind": "Bind",
+  "referrals_sheet_your_inviter_code": "Your Inviter’s Code",
+  "referrals_sheet_info": "Enter inviter’s 6-digit code (check on his rebate page). The binding is irreversible. Please verify before proceeding.",
+  "referrals_info_1": "You have joined the SURF Affiliate Program. To view details, please visit the",
+  "referrals_info_2": "Referrals Management Dashboard",
+  "settings_preferences": "Preferences",
+  "settings_preferences_language": "Language",
+  "settings_preferences_language_en": "English",
+  "settings_preferences_language_zh": "简体中文",
+  "settings_preferences_language_tl": "ภาษาไทย",
+  "settings_preferences_appearance": "Appearance",
+  "settings_preferences_appearance_dark_mode": "Dark Mode",
+  "settings_preferences_appearance_light_mode": "Light Mode",
+  "settings_preferences_appearance_system_mode": "System Mode",
+  "settings_preferences_appearance_system": "System",
+  "settings_preferences_appearance_dark": "Dark",
+  "settings_preferences_appearance_light": "Light",
+  "settings_preferences_color_preference": "Color Preference",
+  "settings_preferences_color_preference_green_up": "Green Up/Red Down",
+  "settings_preferences_color_preference_green_down": "Green Down/Red Up",
+  "settings_security_account_related": "Account Related",
+  "settings_security_logged_in_devices": "Logged-in Devices",
+  "settings_security_account_related_current_login_device": "Current Login Device",
+  "settings_security_account_related_device_details": "Device Details",
+  "settings_security_account_related_application": "Application",
+  "settings_security_account_related_ip_address": "IP Address",
+  "settings_security_account_related_location": "Location",
+  "settings_security_account_related_login_time": "Login time",
+  "settings_security_account_related_tip_info": "Location is estimated based on IP address and may be inaccurate.",
+  "settings_notification_settings_info": "Turn on message notifications to receive timely updates on position status and platform updates.",
+  "settings_notification_settings_position_status": "Position Status",
+  "settings_notification_settings_position_status_info": "Notifications for profit/loss status and liquidation",
+  "settings_notification_settings_new_listing": "New Listing",
+  "settings_notification_settings_new_listing_info": "Notifications for new listings on Surf",
+  "settings_support_telegram": "Telegram",
+  "settings_support_x": "X",
+  "settings_support_docs": "Docs",
+  "settings_support_open_error": "Unable to open the {value}",
+  "@settings_support_open_error": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "X"
+      }
+    }
+  },
+  "settings_about_us_terms_of_use": "Terms of Use",
+  "settings_about_us_check_update": "Check Update",
+  "settings_about_us_check_update_info": "No new released was found.",
+  "settings_about_us_check_update_ok": "OK",
+  "settings_network_line": "Network Line",
+  "settings_network_line_num": "Network Line {number}",
+  "@settings_network_line_num": {
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "settings_line_num": "Line {number}",
+  "@settings_line_num": {
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "stats": "Stats",
+  "stats_trade": "Trade",
+  "stats_leaderboard": "Leaderboard",
+  "stats_fee_savings": "Fee Savings",
+  "stats_total_trading_volume": "Total Trading Volume",
+  "stats_platform_total_fee_savings": "Platform Total Fee Savings",
+  "stats_my_total_fee_savings": "My Total Fee Savings",
+  "stats_total_traders": "Total Traders",
+  "stats_platform_pairs_data": "Platform Pairs Data",
+  "stats_my_pairs_data": "My Pairs Data",
+  "stats_total_profit_share": "Total Profit Share",
+  "stats_effective_fee_rate": "Effective Fee Rate",
+  "stats_daily_trading_volume": "Daily Trading Volume",
+  "stats_daily_traders": "Daily Traders",
+  "stats_highest": "Highest: {value}",
+  "@stats_highest": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "$100.00M"
+      }
+    }
+  },
+  "stats_lowest": "Lowest: {value}",
+  "@stats_lowest": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "$100.00M"
+      }
+    }
+  },
+  "stats_data_updated_every_mins": "Data updated every {value} mins",
+  "@stats_data_updated_every_mins": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "10"
+      }
+    }
+  },
+  "stats_top_trades": "Top Trades",
+  "stats_top_traders": "Top Traders",
+  "stats_top_referrers": "Top Referrers",
+  "stats_top_gainers": "Top Gainers",
+  "stats_top_donors": "Top Donors",
+  "stats_pnl": "PNL",
+  "stats_1d": "1D",
+  "stats_7d": "7D",
+  "stats_1m": "1M",
+  "stats_all_time": "All Time",
+  "stats_rank": "Rank",
+  "stats_user": "User",
+  "stats_pair": "Pair",
+  "stats_leverage": "Leverage",
+  "stats_size": "Size ($)",
+  "stats_roi": "ROI",
+  "stats_referral_level": "Referral Level",
+  "stats_invitees_count": "Invitees",
+  "stats_rebate": "Rebate",
+  "stats_contest": "Contest",
+  "stats_competition_rules": "Competition Rules",
+  "stats_max_open_interest": "Max OI ($)",
+  "stats_avg_entry_price": "Avg. Entry Price",
+  "stats_avg_exit_price": "Avg. Exit Price",
+  "stats_realized_pnl": "Realized PNL",
+  "stats_realized_roi": "Realized ROI%",
+  "stats_trading_competition_rules": "Trading Competition Rules",
+  "stats_competition_rules_1": "Competition Period: Aug 14, 16:00 - Aug 21, 16:00 (UTC+8)",
+  "stats_competition_rules_2": "Eligibility for Ranking:",
+  "stats_competition_rules_22": "Rankings are based on ROI%",
+  "stats_competition_rules_23": "Position margin must be at least 10 USD ",
+  "stats_competition_rules_24": "Only positions using Isolated Margin mode qualify.",
+  "stats_competition_rules_25": "Only fully closed positions will be counted.",
+  "stats_competition_rules_26": "Positions with any margin removal during the holding period will be excluded.",
+  "text_field_please_enter_your": "Please enter your {value}.",
+  "@text_field_please_enter_your": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "User Id"
+      }
+    }
+  },
+  "text_field_empty": "Empty {value}.",
+  "@text_field_empty": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "User Id"
+      }
+    }
+  },
+  "text_field_invalid": "Invalid {value}.",
+  "@text_field_invalid": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "User Id"
+      }
+    }
+  },
+  "trade_pair_selector_hint_search_pairs": "Search Pairs",
+  "trade_collateral_selector_hint_search_collateral_type": "Search Collateral Type",
+  "record_record": "Record",
+  "record_trade_history": "Trade History",
+  "record_transaction_history": "Transaction History",
+  "open_long": "Open Long",
+  "close_short": "Close Short",
+  "open_short": "Open Short",
+  "close_long": "Close Long",
+  "position_mode_one_way": "One-Way",
+  "position_mode_hedge": "Hedge",
+  "position_mode_atomic": "Atomic",
+  "order_type_market_order": "Market Order",
+  "order_type_limit_order": "Limit Order",
+  "order_type_stop_limit_order": "Stop Limit Order",
+  "order_type_stop_market_order": "Stop Market Order",
+  "order_type_trailing_stop_order": "Trailing Stop Order",
+  "order_type_market": "Market",
+  "order_type_limit": "Limit",
+  "order_type_stop_limit": "Stop Limit",
+  "order_type_stop_market": "Stop Market",
+  "order_type_trailing_stop": "Trailing Stop",
+  "order_type_reverse": "Reverse",
+  "position_type_isolated": "Isolated",
+  "position_type_cross": "Cross",
+  "fee_mode": "Fee Mode:",
+  "fee_mode_pnl": "Profit Share",
+  "fee_mode_flat": "Flat Fee",
+  "transaction_type_flat_fee": "Flat Fee(Open)",
+  "transaction_type_margin": "Margin",
+  "transaction_type_funding_fee": "Funding Fee",
+  "transaction_type_share_pnl": "Profit Share",
+  "transaction_type_pnl": "Realized PNL",
+  "transaction_type_add_margin": "Add margin",
+  "transaction_type_sl_fee": "Stop Loss Fee",
+  "transaction_type_remove_margin": "Remove Margin",
+  "transaction_type_add_voucher": "Add Voucher",
+  "transaction_type_slippage_fee": "Slippage Fee(Open)",
+  "transaction_type_liquidation_fee": "Liquidation Fee",
+  "link_desktop_wallet": "Link Desktop Wallet",
+  "scan_qr_ode": "Scan QR Code",
+  "scan_qr_ode_info": "Click the scan icon in the top right corner on desktop to generate a QR code to scan.",
+  "login_successful": "Login successful!",
+  "trade_order_market_order": "Market",
+  "trade_order_limit_order": "Limit",
+  "trade_open_order_type_position_size": "Position Size",
+  "trade_open_order_type_collateral": "Collateral Value",
+  "trade_amount": "Amount",
+  "trade_price": "Price",
+  "trade_pnl_selector": "PNL",
+  "trade_order_submitted_successfully": "Order submitted successfully!",
+  "trade_retry": "Retry",
+  "trade_tp_sl": "TP/SL",
+  "trade_basic_mode": "Basic Mode",
+  "trade_market": "Market",
+  "trade_usdt": "USDT",
+  "trade_collateral": "Collateral",
+  "trade_avl_collateral": "Avl. Collateral:",
+  "trade_collateral_value": "Collateral Value:",
+  "trade_long": "Long",
+  "trade_short": "Short",
+  "trade_active_positions": "Active Positions",
+  "trade_open_orders": "Open Orders",
+  "trade_symbol": "Symbol",
+  "trade_size_leverage": "Size / Leverage",
+  "trade_pnl": "PNL ($)",
+  "trade_action": "Action",
+  "trade_reverse": "Reverse",
+  "trade_close": "Close",
+  "trade_entry_price": "Entry Price",
+  "trade_cancel": "Cancel",
+  "trade_settings": "Settings",
+  "welcome_welcome_to_surf": "Welcome to Surf",
+  "welcome_email_login": "Email Login",
+  "welcome_connect_wallet": "Connect Wallet",
+  "login_with_email_email_send_failed": "The email send failed, please try again",
+  "login_with_email_enter_your_email": "Enter Your Email",
+  "login_with_email_confirm": "Confirm",
+  "login_with_email_privy_info": "Privy is a decentralized MPC wallet, all assets are self-custodied",
+  "login_with_verify_email_please_enter_verification_code_1": "Please enter the verification code",
+  "login_with_verify_email_please_enter_verification_code_2": "Please check ",
+  "login_with_verify_email_please_enter_verification_code_3": " for an email from privy.io and enter your code below.",
+  "login_with_verify_email_resend_code": "Resend Code ",
+  "trade_history_realized_pnl": "Realized PNL",
+  "trade_history_state": "State",
+  "trade_history_size": "Size",
+  "trade_history_executed": "Executed",
+  "trade_history_type": "Type",
+  "trade_history_action": "Action",
+  "trade_history_execution_price": "Execution Price",
+  "trade_history_collateral": "Collateral",
+  "trade_history_fee": "Fee",
+  "trade_history_funding_fee": "Funding Fee",
+  "transaction_history_type": "Type",
+  "transaction_history_currency": "Currency",
+  "transaction_history_amount": "Amount",
+  "version_app_update_required": "App Update Required!",
+  "version_not_now": "Not Now",
+  "version_update_web": "Update in Browser",
+  "version_update_app": "Update in App",
+  "version_update_ios": "Update App",
+  "version_upgrading": "Upgrading",
+  "version_upgrading_please_wait": "Upgrading, please wait",
+  "version_downloading": "Downloading...",
+  "version_update_failed": "Update Failed!",
+  "version_update_failed_info": "File parsing failed. Please download again.",
+  "version_re_download": "Re-download",
+  "pullUpToLoadMore": "Pull up to load more",
+  "loadFailure": "Load failure",
+  "releaseToLoadMore": "Release to load more",
+  "updated": "updated",
+  "trade_kline_interval_1s": "1s",
+  "trade_kline_interval_1m": "1m",
+  "trade_kline_interval_5m": "5m",
+  "trade_kline_interval_15m": "15m",
+  "trade_kline_interval_30m": "30m",
+  "trade_kline_interval_1h": "1H",
+  "trade_kline_interval_2h": "2H",
+  "trade_kline_interval_4h": "4H",
+  "trade_kline_interval_6h": "6H",
+  "trade_kline_interval_12h": "12H",
+  "trade_kline_interval_1d": "1D",
+  "trade_kline_interval_3d": "3D",
+  "trade_kline_interval_5d": "5D",
+  "trade_kline_interval_week": "1W",
+  "trade_kline_select_granularity": "Select Granularity",
+  "trade_kline_select_granularity_more": "More",
+  "trade_kline_time": "Time",
+  "trade_kline_open": "Open",
+  "trade_kline_high": "High",
+  "trade_kline_low": "Low",
+  "trade_kline_change_amount": "Change",
+  "trade_kline_change_percent": "Change(%)",
+  "trade_kline_close": "Close",
+  "trade_position_detail_pnl_roe": "PNL(ROE%)",
+  "trade_position_detail_size": "Size",
+  "trade_position_detail_collateral": "Collateral",
+  "trade_position_detail_tp_sl": "TP/SL",
+  "trade_position_detail_entry_price": "Entry Price",
+  "trade_position_detail_funding_fee": "Funding Fee",
+  "trade_position_detail_index_price": "Index Price",
+  "trade_position_detail_liq_price": "Liq. Price",
+  "trade_position_detail_reverse": "Reverse",
+  "trade_position_detail_market": "Market",
+  "trade_position_detail_share": "Share",
+  "trade_share_position_entry_price": "Entry Price",
+  "trade_share_position_current_price": "Current Price",
+  "trade_share_position_execution_price": "Execution Price",
+  "trade_share_position_collateral_asset": "Collateral Asset",
+  "trade_share_position_referral_code": "Referral Code: ",
+  "trade_share_position_trade_with_0_fees_on_surf": "Trade with 0 fees on Surf!",
+  "trade_share_position_download": "Download",
+  "trade_share_position_download_image_permission_denied": "Download image permission denied",
+  "trade_share_position_download_image_success": "Download image successfully",
+  "trade_share_position_share_failed": "Share failed",
+  "trade_share_position_share_image": "Share Image",
+  "trade_share_position_long": "LONG",
+  "trade_share_position_short": "SHORT",
+  "trade_share_position_pnl_share": "PNL Share",
+  "trade_update_open_order_tp_sl": "Update TP/SL",
+  "trade_update_open_order_tp_sl_price": "Price",
+  "trade_update_open_order_tp_sl_take_profit": "Take profit",
+  "trade_update_open_order_tp_sl_pnl": "PNL",
+  "trade_update_open_order_tp_sl_est_profit": "Est. Profit",
+  "trade_update_open_order_tp_sl_trigger_price": "Trigger Price",
+  "trade_update_open_order_tp_sl_stop_loss": "Stop Loss",
+  "trade_update_open_order_tp_sl_est_loss": "Est. Loss",
+  "trade_update_open_order_tp_sl_clear_all": "Clear All",
+  "trade_update_open_order_tp_sl_remove_tp_sl_order": "To remove TP/SL order, clear the price and click the \"Confirm\" button.",
+  "trade_update_open_order_tp_sl_index_price": "Index Price",
+  "trade_update_open_order_tp_sl_take_profit_price_for_this_trade_should_be": "Take Profit Price for this trade should be",
+  "trade_update_open_order_tp_sl_higher": "higher",
+  "trade_update_open_order_tp_sl_lower": "lower",
+  "trade_update_open_order_tp_sl_stop_loss_price_for_this_trade_should_be": "Stop Loss Price for this trade should be",
+  "trade_update_open_order_tp_sl_confirm": "Confirm",
+  "trade_adjust_leverage": "Adjust Leverage",
+  "trade_adjust_leverage_hint_text_leverage": "Leverage",
+  "trade_adjust_leverage_clear": "Clear",
+  "trade_adjust_leverage_confirm": "Confirm",
+  "trade_basic_mode_open": "Open",
+  "trade_basic_mode_close": "Close",
+  "trade_basic_mode_order_detail": "Order Detail",
+  "trade_basic_mode_position_size": "Position Size",
+  "trade_basic_mode_collateral_amount": "Collateral Amount",
+  "trade_basic_mode_fee": "Fee({coinName})",
+  "@trade_basic_mode_fee": {
+    "placeholders": {
+      "coinName": {
+        "type": "String",
+        "example": "USDT"
+      }
+    }
+  },
+  "trade_basic_mode_flat_fee": "Flat Fee({coinName})",
+  "@trade_basic_mode_flat_fee": {
+    "placeholders": {
+      "coinName": {
+        "type": "String",
+        "example": "USDT"
+      }
+    }
+  },
+  "trade_basic_mode_slippage_fee": "Slippage({coinName})",
+  "@trade_basic_mode_slippage_fee": {
+    "placeholders": {
+      "coinName": {
+        "type": "String",
+        "example": "USDT"
+      }
+    }
+  },
+  "trade_basic_mode_cross_margin_review": "Cross Margin Review",
+  "trade_basic_mode_cross_margin_equity": "Cross Margin Equity",
+  "trade_basic_mode_cross_margin_upnl": "Cross Margin UPnL",
+  "trade_basic_mode_cross_margin_leverage": "Cross Margin Leverage",
+  "trade_basic_mode_margin_health": "Margin Health",
+  "trade_basic_mode_available_collateral": "Avl. Collateral:",
+  "trade_basic_mode_collateral_value": "Collateral Value:",
+  "trade_basic_mode_tp_sl": "TP/SL",
+  "trade_basic_mode_take_profit": "Take Profit",
+  "trade_basic_mode_price": "Price",
+  "trade_basic_mode_pnl": "PNL",
+  "trade_basic_mode_long_price": "Long(Price):",
+  "trade_basic_mode_short_price": "Short(Price):",
+  "trade_basic_mode_stop_loss": "Stop Loss",
+  "trade_basic_mode_long_pnl": "Long(PNL):",
+  "trade_basic_mode_short_pnl": "Short(PNL):",
+  "trade_basic_mode_open_long": "Long",
+  "trade_basic_mode_open_short": "Short",
+  "trade_basic_mode_max": "MAX",
+  "trade_basic_mode_available": "Available:",
+  "trade_basic_mode_close_long": "Close Long",
+  "trade_basic_mode_close_short": "Close Short",
+  "trade_adjust_collateral": "Adjust Collateral",
+  "trade_adjust_collateral_add": "Add",
+  "trade_adjust_collateral_remove": "Remove",
+  "trade_adjust_collateral_amount": "Amount",
+  "trade_adjust_collateral_addable": "Addable",
+  "trade_adjust_collateral_removable": "Removable",
+  "trade_adjust_collateral_collateral": "Collateral",
+  "trade_adjust_collateral_leverage": "Leverage",
+  "trade_adjust_collateral_cost": "Cost",
+  "trade_adjust_collateral_receive": "Receive",
+  "trade_update_position_tp_sl": "Update TP/SL",
+  "trade_update_position_tp_sl_take_profit": "Take profit",
+  "trade_update_position_tp_sl_price": "Price",
+  "trade_update_position_tp_sl_pnl": "PNL",
+  "trade_update_position_tp_sl_est_profit": "Est. Profit",
+  "trade_update_position_tp_sl_trigger_price": "Trigger Price",
+  "trade_update_position_tp_sl_stop_loss": "Stop Loss",
+  "trade_update_position_tp_sl_est_loss": "Est. Loss",
+  "trade_update_position_tp_sl_clear_all": "Clear All",
+  "trade_update_position_tp_sl_clear_all_description": "To remove TP/SL order, clear the price and click the \"Confirm\" button.",
+  "trade_update_position_tp_sl_index_price": "Index Price",
+  "trade_update_position_tp_sl_liq_price": "Liq. Price",
+  "trade_update_position_tp_sl_confirm": "Confirm",
+  "trade_margin_mode": "Margin Mode",
+  "trade_margin_mode_cross": "Cross",
+  "trade_margin_mode_cross_description": "All positions under the same margin asset share the margin balance. If the margin health value falls below 1, all the available balance of the margin asset and all positions under the same margin asset will be liquidated.",
+  "trade_margin_mode_isolated": "Isolate",
+  "trade_margin_mode_isolated_description": "The required margin is deducted directly from the margin balance when opening a position. Liquidation would be triggered when the latest price of a long position falls below the liquidation price or the latest price of a short position rises above the liquidation price.",
+  "trade_failure_collateral_need_enter": "Collateral need enter",
+  "trade_failure_insufficient_balance": "Insufficient balance",
+  "trade_failure_limit_order_need_enter_price": "Limit need enter price",
+  "trade_failure_submit_open_order": "Failed to submit open order",
+  "trade_success_submit_open_order": "Open order submitted successfully",
+  "trade_failure_submit_close_order": "Failed to submit close order",
+  "trade_failure_no_position_for_close": "No position for close",
+  "trade_failure_fee_mode_no_switch": "Your account has open positions in {mode} Mode. Close all positions before switching.",
+  "@trade_failure_fee_mode_no_switch": {
+    "placeholders": {
+      "mode": {
+        "type": "String",
+        "example": "Profit Share"
+      }
+    }
+  },
+  "trade_failure_position_mode_no_switch": "Your account has open positions in {mode} Mode. Close all positions before switching.",
+  "@trade_failure_position_mode_no_switch": {
+    "placeholders": {
+      "mode": {
+        "type": "String",
+        "example": "One-Way"
+      }
+    }
+  },
+  "trade_open_order_details": "Open Order Details",
+  "trade_success_update_tp_sl": "TPSL updated successfully!",
+  "trade_success_submit_close_order": "Order submitted successfully!",
+  "trade_open_order_details_type": "Type",
+  "trade_open_order_details_direction": "Direction",
+  "trade_open_order_details_open_long": "Open Long",
+  "trade_open_order_details_open_short": "Open Short",
+  "trade_open_order_details_size": "Size",
+  "trade_open_order_details_collateral": "Collateral",
+  "trade_open_order_details_ask_price": "Ask Price",
+  "trade_open_order_details_tp_sl": "TP/SL",
+  "trade_open_order_details_cancel": "Cancel",
+  "trade_position_mode": "Position Mode",
+  "trade_position_mode_one_way": "One-Way",
+  "trade_position_mode_one_way_description": "In One-way Mode, a symbol only supports holding a position in one direction.",
+  "trade_position_mode_hedge": "Hedge",
+  "trade_position_mode_hedge_description": "In Hedge Mode, a symbol supports simultaneously holding long position and short position.",
+  "trade_position_mode_atomic": "Atomic",
+  "trade_position_mode_atomic_description": "In Atomic Mode each opening order will form an independent position.",
+  "trade_price_info_24h_volume": "24h Volume:",
+  "trade_price_info_funding": "Funding:",
+  "trade_price_info_countdown": "Countdown:",
+  "error_oops_something_went_wrong": "Oops! Something went wrong.",
+  "error_retry": "Retry",
+  "trade_active_position_failure_submit_close_order": "Failed to submit close order",
+  "trade_active_position_success_submit_close_order": "Close order submitted successfully",
+  "trade_active_position_failure_submit_reverse_order": "Failed to submit reverse order",
+  "trade_active_position_success_submit_reverse_order": "Reverse order submitted successfully",
+  "trade_open_order_failure_cancel_order": "Failed to cancel order",
+  "trade_open_order_success_cancel_order": "Cancel order successfully",
+  "transaction_history_learn_more": "Learn More >",
+  "adv_surf_trading_competition": "Surf Trading Competition",
+  "adv_surf_trading_competition_info": "Trading Competition in Progress! Join with over 10 USDT collateral.",
+  "adv_campaign": "Campaign",
+  "adv_surf_rewards_campagin": "Surf Rewards Campagin",
+  "adv_surf_rewards_campagin_info": "Surf’s Rewards Campaign Are Live! Complete tasks to earn up {value} USDT in trial funds.",
+  "@adv_surf_rewards_campagin_info": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0"
+      }
+    }
+  },
+  "adv_my_tasks": "My Tasks",
+  "adv_distributed": "Distributed",
+  "adv_progress_deposit": "Progress (Deposit):",
+  "adv_progress_volume": "Progress (Volume):",
+  "adv_pending_completion": "Pending Completion...",
+  "adv_task": "Total deposit ≥{value1} USDT → Get {value2} USDT in trial funds.",
+  "@adv_task": {
+    "placeholders": {
+      "value1": {
+        "type": "String",
+        "example": "0"
+      },
+      "value2": {
+        "type": "String",
+        "example": "0"
+      }
+    }
+  },
+  "adv_task_2": "Total deposit ≥{value1} USDT + a valid transaction → Get {value2} USDT in trial funds.",
+  "@adv_task_2": {
+    "placeholders": {
+      "value1": {
+        "type": "String",
+        "example": "0"
+      },
+      "value2": {
+        "type": "String",
+        "example": "0"
+      }
+    }
+  },
+  "adv_task_3": "Total deposit ≥{value1} USDT + ${value2} valid trading volume → Get {value3} USDT in trial funds.",
+  "@adv_task_3": {
+    "placeholders": {
+      "value1": {
+        "type": "String",
+        "example": "0"
+      },
+      "value2": {
+        "type": "String",
+        "example": "0"
+      },
+      "value3": {
+        "type": "String",
+        "example": "0"
+      }
+    }
+  },
+  "adv_reward_terms": "Reward Terms",
+  "adv_eligibility": "Eligibility: ",
+  "adv_event_period": "Event Period: ",
+  "adv_trial_funds_distribution": "Trial Funds Distribution:",
+  "adv_valid_trading_volume_definition": "Valid Trading Volume Definition:",
+  "adv_trial_funds_usage": "Trial Funds Usage:",
+  "adv_eligibility_info": "All Surf User.",
+  "adv_trial_funds_distribution_info": "Rewards will be distributed on a per-task basis. Upon completing designated tasks, trial funds will be automatically credited to your account balance.",
+  "adv_valid_trading_volume_definition_info": "Profit Share Fee Mode: Only trades with >0.1% asset volatility per transaction",
+  "adv_valid_trading_volume_definition_info_2": "Flat Fee Mode: All trades are considered valid",
+  "adv_trial_funds_usage_info_1": "Only be used as collateral in perp trading",
+  "adv_trial_funds_usage_info_2": "Upon position closure:",
+  "adv_trial_funds_usage_info_3": "✓ Used trial funds will be burned",
+  "adv_trial_funds_usage_info_4": "✓ Profits (if any) are withdrawable",
+  "network_latency_error": "Network Line Switch Reminder",
+  "network_latency_error_info": "Your current network route is experiencing latency ({latency} ms), which may affect your trading experience. Please switch to the optimal network route.",
+  "@network_latency_error_info": {
+    "placeholders": {
+      "latency": {
+        "type": "String",
+        "example": "920"
+      }
+    }
+  },
+  "network_latency_ok": "Switch to Optimal Network Line",
+  "roi_calculator_dialog_title": "A variable fee was charged as a fraction of profits upon closing the trade",
+  "roi_calculator_dialog_desc_1": "Check ",
+  "roi_calculator_dialog_desc_2": "ROI Calculator",
+  "roi_calculator_dialog_desc_3": " for more details",
+  "roi_calculator_dialog_close": "Close",
+  "trade_position_detail_no_found_position": "No found position({positionId})",
+  "@trade_position_detail_no_found_position": {
+    "placeholders": {
+      "positionId": {
+        "type": "String",
+        "example": "123"
+      }
+    }
+  },
+  "trade_position_detail_failure_submit_tpsl": "Failed to submit TP/SL",
+  "trade_position_detail_success_submit_tpsl": "TP/SL submitted successfully",
+  "trade_position_detail_failure_submit_add_collateral": "Failed to add margin",
+  "trade_position_detail_success_submit_add_collateral": "Margin added successfully",
+  "trade_position_detail_failure_submit_remove_collateral": "Failed to remove margin",
+  "trade_position_detail_success_submit_remove_collateral": "Margin removed successfully",
+  "trade_position_detail_failure_submit_reverse_position": "Failed to reverse position",
+  "trade_position_detail_success_submit_reverse_position": "Position reversed successfully",
+  "trade_position_detail_failure_submit_close_position": "Failed to close position",
+  "trade_position_detail_success_submit_close_position": "Position closed successfully",
+  "trade_position_detail_failure_submit_limit_close": "Failed to submit limit close",
+  "trade_position_detail_success_submit_limit_close": "Limit close submitted successfully",
+  "trade_limit_close_position": "Limit Close Position",
+  "trade_adjust_leverage_max": "Max",
+  "trade_position_detail": "Position Detail",
+  "trade_position_detail_status": "Status",
+  "trade_position_detail_closed": "Closed",
+  "trade_position_detail_i_know": "I Know",
+  "trade_open_order_confirm": "Open Order Confirmation",
+  "trade_open_order_confirm_dont_show_again": "Don't show again.",
+  "trade_close_order_confirm": "Close Order Confirmation",
+  "trade_close_order_confirm_dont_show_again": "Don't show again.",
+  "trade_confirm": "Confirm",
+  "trade_close_order_confirm_failure_fetch_position": "Failed to fetch position",
+  "trade_close_order_confirm_close_price": "Close Price",
+  "trade_close_order_confirm_pnl": "Est. PNL(USDT)",
+  "trade_close_order_confirm_failure_submit_close_order": "Failed to submit close order",
+  "trade_close_order_confirm_success_submit_close_order": "Close order submitted successfully",
+  "quick_survey_title": "Surf Quick Survey & Get Rewarded",
+  "quick_survey_info": "Complete Surf’s quick survey to earn 50 USDT in trial bonus as a reward.",
+  "quick_survey_join_now": "Join Now",
+  "quick_survey": "Quick Survey",
+  "quick_survey_questions": "Questions",
+  "quick_survey_q1": "Q1. How did you hear about Surf?",
+  "quick_survey_og_nft": "OG Club / NFT Community",
+  "quick_survey_x_kol": "X / KOL Sharing",
+  "quick_survey_search_engine": "Search Engine",
+  "quick_survey_others": "Others",
+  "quick_survey_short_answer": "Short Answer (optional)",
+  "quick_survey_q2": "Q2. Do you use the Web version or the App version of Surf more often?",
+  "quick_survey_web": "Web",
+  "quick_survey_app": "App",
+  "quick_survey_q3": "Q3. Do you have any suggestions for improvement?",
+  "quick_survey_detailed_answer": "Up to 200 characters can be entered.",
+  "quick_survey_submit": "Submit",
+  "quick_survey_congrats": "CONGRATS",
+  "quick_survey_congrats_info": "Congrats! You've completed the quick survey. 50 USDT in trial bonus has been credited to your account balance.",
+  "trade_failure_position_mode_no_switch_with_cross_position_type": "Atomic Mode only support Isolated Margin.",
+  "trade_failure_position_type_no_switch_with_atomic_position_mode": "Atomic Mode only support Isolated Margin.",
+  "trade_active_position_pnl": "PNL",
+  "trade_active_position_roi": "ROI%",
+  "trade_active_position_size": "Size",
+  "trade_active_position_collateral": "Collateral",
+  "trade_active_position_position_mmr": "Position MMR",
+  "trade_active_position_entry_price": "Entry Price",
+  "trade_active_position_index_price": "Index Price",
+  "trade_active_position_liq_price": "Liq. Price",
+  "trade_active_position_adjust_collateral": "Adjust Collateral",
+  "trade_active_position_tpsl": "TP/SL",
+  "trade_active_position_limit_close": "Limit Close",
+  "trade_active_position_market_close": "Market Close",
+  "trade_active_position_reverse": "Reverse",
+  "trade_active_position_market_close_hint": "Custom",
+  "trade_open_order_type": "Type",
+  "trade_open_order_direction": "Direction",
+  "trade_open_order_size": "Size",
+  "trade_open_order_collateral": "Collateral",
+  "trade_open_order_ask_price": "Ask Price",
+  "trade_open_order_tpsl": "TP/SL",
+  "trade_open_order_cancel": "Cancel",
+  "trade_open_order_adjust_price": "Adjust Price",
+  "trade_open_order_failure_update_tp_sl": "Failed to update TP/SL",
+  "trade_open_order_success_update_tp_sl": "TP/SL updated successfully!",
+  "trade_pro": "Pro",
+  "trade_matket_price": "Market Price",
+  "trade_limit_price": "Limit Price",
+  "trade_collateral_amount": "Amount: {amount}",
+  "@trade_collateral_amount": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "10"
+      }
+    }
+  },
+  "trade_collateral_amount_max": "MAX",
+  "trade_settings_fee_mode": "Fee Mode",
+  "trade_settings_margin_mode": "Margin Mode",
+  "trade_settings_position_mode": "Position Mode",
+  "trade_settings_collateral_type": "Collateral Type",
+  "trade_settings_collateral_avl": "Avl. Collateral:",
+  "trade_settings_collateral_value": "Collateral Value:",
+  "trade_settings_orders_confirm": "Orders Confirmation",
+  "trade_update_open_order_adjust_price": "Adjust Price",
+  "trade_open_order_failure_update_adjust_price": "Failed to update adjust price",
+  "trade_open_order_success_update_adjust_price": "Adjust price updated successfully!",
+  "trade_update_open_order_adjust_price_tips": "Please enter the new price for the open order.",
+  "trade_open_order_type_position_size_simple": "Size",
+  "trade_open_order_type_collateral_simple": "Collateral",
+  "keyboard_toolbar_done": "Done",
+  "trade_success_update_trade_fill": "PNL closed {pnl} {currency}\nFee saved {saved} USDT.",
+  "@trade_success_update_trade_fill": {
+    "placeholders": {
+      "pnl": {
+        "type": "String",
+        "example": "0"
+      },
+      "currency": {
+        "type": "String",
+        "example": "USDT"
+      },
+      "saved": {
+        "type": "String",
+        "example": "0"
+      }
+    }
+  },
+  "trade_adjust_leverage_use_auto_switch_to_max_leverage": "Auto-switch to Maximum Leverage",
+  "trade_adjust_leverage_use_auto_switch_to_max_leverage_tips": "When enabled, the system will automatically switch to the new maximum leverage whenever the maximum allowed leverage for the trading pair changes.",
+  "trade_no_use_auto_switch_to_new_max_leverage_when_max_leverage_change": "{symbol} maximum leverage has changed from {oldMaxLeverage}x to {newMaxLeverage}x",
+  "@trade_no_use_auto_switch_to_new_max_leverage_when_max_leverage_change": {
+    "placeholders": {
+      "symbol": {
+        "type": "String",
+        "example": "BTC"
+      },
+      "oldMaxLeverage": {
+        "type": "String",
+        "example": "10"
+      },
+      "newMaxLeverage": {
+        "type": "String",
+        "example": "20"
+      }
+    }
+  },
+  "trade_use_auto_switch_to_new_max_leverage_when_max_leverage_change": "{symbol} maximum leverage has changed from {oldMaxLeverage}x to {newMaxLeverage}x，and the leverage has been automatically switched to {newMaxLeverage}x for you",
+  "@trade_use_auto_switch_to_new_max_leverage_when_max_leverage_change": {
+    "placeholders": {
+      "symbol": {
+        "type": "String",
+        "example": "BTC"
+      },
+      "oldMaxLeverage": {
+        "type": "String",
+        "example": "10"
+      },
+      "newMaxLeverage": {
+        "type": "String",
+        "example": "20"
+      }
+    }
+  },
+  "trade_adjust_leverage_max_leverage_change_alert": "Maximum Leverage Change Alert",
+  "trade_adjust_leverage_max_leverage_change_alert_tips": "When enabled, the system will notify you if the maximum allowable leverage for a trading pair changes.",
+  "trade_update_position_tpsl_position_size_available": "Available:",
+  "trade_update_position_tpsl_position_size_position_size_amount": "Amount",
+  "trade_settings_dialog_tips_ok": "OK",
+  "trade_settings_fee_mode_tips_profit_share_title_1": "Profit Share",
+  "trade_settings_fee_mode_tips_profit_share_title_2": "Recommended",
+  "trade_settings_fee_mode_tips_profit_share_desc": "Upon closing the position, a fraction of your profits (if any) is retained.",
+  "trade_settings_fee_mode_tips_flat_fee_title": "Flat Fee",
+  "trade_settings_fee_mode_tips_flat_fee_desc": "Trading Fee is charged upfront on position opening at certain fee rate, covering both opening and closing fees.",
+  "trade_settings_margin_mode_cross_title": "Cross",
+  "trade_settings_margin_mode_cross_desc": "Trading Fee is charged upfront on position opening at certain fee rate, covering both opening and closing fees.",
+  "trade_settings_margin_mode_isolated_title": "Isolated",
+  "trade_settings_margin_mode_isolated_desc": "Each trading pair has its own Isolated Margin Account. In theevent of liquidation, risk is isolated to that trading pair.",
+  "trade_settings_position_mode_one_way_title": "One-Way",
+  "trade_settings_position_mode_one_way_desc": "In One-way Mode, a symbol only supports holding a position in one direction.",
+  "trade_settings_position_mode_hedge_title": "Hedge",
+  "trade_settings_position_mode_hedge_desc": "In Hedge Mode, a symbol supports simultaneously holding long position and short position.",
+  "trade_settings_position_mode_atomic_title": "Atomic",
+  "trade_settings_position_mode_atomic_desc": "In Atomic Mode each opening order will form an independent position.",
+  "trade_collateral_selector_coin_name": "Coin Name",
+  "trade_collateral_selector_amount_usd_value": "Amount / USD Value",
+  "trade_collateral_selector_vouchers_tip_title": "USDT (Vouchers)",
+  "trade_collateral_selector_vouchers_tip_desc": "Profits are settled in USDT and can be withdrawn. Losses reduce the voucher balance but do not fully remove it until used up. Voucher itself cannot be withdrawn.",
+  "trade_collateral_selector_trial_bonus_tip_title": "USDT (Trial Bonus)",
+  "trade_collateral_selector_trial_bonus_tip_desc": "Profits are settled in USDT and can be withdrawn. Upon position close, the used bonus is removed. Trial bonus itself cannot be withdrawn.",
+  "trade_collateral_selector_dialog_tips_ok": "OK",
+  "settings_network_line_switch_reminder": "Switch Reminder",
+  "network_latency_switch_reminder": "Don’t Show Again",
+  "trade_failure_leverage_need_enter": "Leverage need enter",
+  "trade_failure_open_long_order_take_profit_limit_with_pnl_mode_profit_share_mode": "The take-profit value for a long position should be higher than {value}",
+  "@trade_failure_open_long_order_take_profit_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.1%"
+      }
+    }
+  },
+  "trade_failure_open_short_order_take_profit_limit_with_pnl_mode_profit_share_mode": "The take-profit value for a short position should be lower than {value}",
+  "@trade_failure_open_short_order_take_profit_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.1%"
+      }
+    }
+  },
+  "trade_failure_open_long_order_stop_loss_limit_with_pnl_mode_profit_share_mode": "The stop-loss value for a long position should be lower than {value}",
+  "@trade_failure_open_long_order_stop_loss_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.2%"
+      }
+    }
+  },
+  "trade_failure_open_short_order_stop_loss_limit_with_pnl_mode_profit_share_mode": "The stop-loss value for a short position should be higher than {value}",
+  "@trade_failure_open_short_order_stop_loss_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.2%"
+      }
+    }
+  },
+  "trade_failure_open_long_order_take_profit_limit_with_pnl_mode_flat_fee_mode": "The take-profit value for a long position should be higher than 0.",
+  "trade_failure_open_short_order_take_profit_limit_with_pnl_mode_flat_fee_mode": "The take-profit value for a short position should be lower than 0.",
+  "trade_failure_open_long_order_stop_loss_limit_with_pnl_mode_flat_fee_mode": "The stop-loss value for a long position should be lower than 0.",
+  "trade_failure_open_short_order_stop_loss_limit_with_pnl_mode_flat_fee_mode": "The stop-loss value for a short position should be higher than 0.",
+  "trade_failure_open_long_order_take_profit_limit_with_price_mode_profit_share_mode": "The take-profit price for a long position should be higher than the order price by 0.1%.",
+  "trade_failure_open_short_order_take_profit_limit_with_price_mode_profit_share_mode": "The take-profit price for a short position should be lower than the order price by 0.1%.",
+  "trade_failure_open_long_order_stop_loss_limit_with_price_mode_profit_share_mode": "The stop-loss price for a long position should be lower than the order price by 0.1%.",
+  "trade_failure_open_short_order_stop_loss_limit_with_price_mode_profit_share_mode": "The stop-loss price for a short position should be higher than the order price by 0.1%.",
+  "trade_failure_open_long_order_take_profit_limit_with_price_mode_flat_fee_mode": "The take-profit price for a long position should be higher than the order price.",
+  "trade_failure_open_short_order_take_profit_limit_with_price_mode_flat_fee_mode": "The take-profit price for a short position should be lower than the order price.",
+  "trade_failure_open_long_order_stop_loss_limit_with_price_mode_flat_fee_mode": "The stop-loss price for a long position should be lower than the order price.",
+  "trade_failure_open_short_order_stop_loss_limit_with_price_mode_flat_fee_mode": "The stop-loss price for a short position should be higher than the order price.",
+  "trade_failure_exists_long_order_take_profit_limit_with_pnl_mode_profit_share_mode": "The take-profit value for a long position should be higher than {value}",
+  "@trade_failure_exists_long_order_take_profit_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.1%"
+      }
+    }
+  },
+  "trade_failure_exists_short_order_take_profit_limit_with_pnl_mode_profit_share_mode": "The take-profit value for a short position should be lower than {value}",
+  "@trade_failure_exists_short_order_take_profit_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.1%"
+      }
+    }
+  },
+  "trade_failure_exists_long_order_stop_loss_limit_with_pnl_mode_profit_share_mode": "The stop-loss value for a long position should be lower than {value}",
+  "@trade_failure_exists_long_order_stop_loss_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.2%"
+      }
+    }
+  },
+  "trade_failure_exists_short_order_stop_loss_limit_with_pnl_mode_profit_share_mode": "The stop-loss value for a short position should be higher than {value}",
+  "@trade_failure_exists_short_order_stop_loss_limit_with_pnl_mode_profit_share_mode": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0",
+        "description": "Margin × Leverage × 0.2%"
+      }
+    }
+  },
+  "trade_failure_exists_long_order_take_profit_limit_with_pnl_mode_flat_fee_mode": "The take-profit value for a long position should be higher than 0.",
+  "trade_failure_exists_short_order_take_profit_limit_with_pnl_mode_flat_fee_mode": "The take-profit value for a short position should be lower than 0.",
+  "trade_failure_exists_long_order_stop_loss_limit_with_pnl_mode_flat_fee_mode": "The stop-loss value for a long position should be lower than 0.",
+  "trade_failure_exists_short_order_stop_loss_limit_with_pnl_mode_flat_fee_mode": "The stop-loss value for a short position should be higher than 0.",
+  "trade_failure_exists_long_order_take_profit_limit_with_price_mode_profit_share_mode": "The take-profit price for a long position should be higher than the current price by 0.1%.",
+  "trade_failure_exists_short_order_take_profit_limit_with_price_mode_profit_share_mode": "The take-profit price for a short position should be lower than the current price by 0.1%.",
+  "trade_failure_exists_long_order_stop_loss_limit_with_price_mode_profit_share_mode": "The stop-loss price for a long position should be lower than the current price.",
+  "trade_failure_exists_short_order_stop_loss_limit_with_price_mode_profit_share_mode": "The stop-loss price for a short position should be higher than the current price.",
+  "trade_failure_exists_long_order_take_profit_limit_with_price_mode_flat_fee_mode": "The take-profit price for a long position should be higher than the current price.",
+  "trade_failure_exists_short_order_take_profit_limit_with_price_mode_flat_fee_mode": "The take-profit price for a short position should be lower than the current price.",
+  "trade_failure_exists_long_order_stop_loss_limit_with_price_mode_flat_fee_mode": "The stop-loss price for a long position should be lower than the current price.",
+  "trade_failure_exists_short_order_stop_loss_limit_with_price_mode_flat_fee_mode": "The stop-loss price for a short position should be higher than the current price.",
+  "trade_active_position_position_mmr_infomation_title": "Maintenance Margin Ratio",
+  "trade_active_position_position_mmr_infomation_desc": "The Maintenance Margin Ratio measures the risk level of a contract position. The lower the ratio, the higher the risk of the position. When the Maintenance Margin Ratio is ≤100%, forced reduction or liquidation will be triggered.",
+  "trade_active_position_position_mmr_infomation_ok": "OK",
+  "trade_reverse_order_confirm": "Reverse Order Confirmation",
+  "trade_reverse_order_confirm_failure_fetch_position": "Failed to fetch position",
+  "trade_reverse_order_confirm_failure_submit_reverse_order": "Failed to submit reverse order",
+  "trade_reverse_order_confirm_success_submit_reverse_order": "Reverse order submitted successfully",
+  "trade_close_reverse_confirm_price": "Price",
+  "trade_order_mode_liquidation": "Liq",
+  "trade_transaction_history_pnl_liquidation": "When a position is liquidated, the system will settle it. After deducting liquidation fees, the remaining margin will be transferred to the funding pool.",
+  "trade_transaction_history_pnl_liquidation_ok": "OK",
+  "modify_order_stop_loss_price_dialog_title": "Stop-loss Price Reminder",
+  "modify_long_order_stop_loss_price_dialog_desc":"The stop-loss trigger price you set is lower than or equal to the estimated liquidation price ({liquidationPrice}). This may cause liquidation before the stop-loss is triggered. We recommend adjusting your stop-loss trigger price.",
+  "@modify_long_order_stop_loss_price_dialog_desc": {
+    "placeholders": {
+      "liquidationPrice": {
+        "type": "String",
+        "example": "12,345.67"
+      }
+    }
+  },
+  "modify_short_order_stop_loss_price_dialog_desc":"The stop-loss trigger price you set is higher than or equal to the estimated liquidation price ({liquidationPrice}). This may cause liquidation before the stop-loss is triggered. We recommend adjusting your stop-loss trigger price.",
+  "@modify_short_order_stop_loss_price_dialog_desc": {
+    "placeholders": {
+      "liquidationPrice": {
+        "type": "String",
+        "example": "12,345.67"
+      }
+    }
+  },
+  "modify_order_stop_loss_price_dialog_modify_order": "Modify Order",
+  "modify_order_stop_loss_price_dialog_process": "Process",
+  "disable_profit_share_for_coin": "This Pair does not support Profit Share.\nPlease switch to Flat Fee mode",
+  "trade_trade": "Trade",
+  "trade_leverage_settings": "Leverage Settings",
+  "trade_order_settings": "Order Settings",
+  "record_position_history": "Position History",
+  "trade_position_history_status": "Status: ",
+  "trade_position_history_type_open": "Open",
+  "trade_position_history_type_close": "Close",
+  "trade_position_history_type_liquidation": "Liquidated",
+  "position_history_realized_pnl": "Realized PNL",
+  "position_history_avg_enter_price": "Avg. Entry Price",
+  "position_history_max_open_interest": "Max Open Interest",
+  "position_history_realized_roi": "Realized ROI%",
+  "position_history_avg_close_price": "Avg. Close Price",
+  "position_history_close_volume": "Close Volume",
+  "position_history_open_time": "Open Time:",
+  "position_history_close_time": "Close Time:",
+  "trade_position_share_username": "User Name",
+  "trade_position_share_collateral_type": "Collateral Type",
+  "trade_position_share_roe": "ROI%",
+  "trade_share_position_trade_with_0_fees_on_surf_1": "Trade with ",
+  "trade_share_position_trade_with_0_fees_on_surf_2": "0 fees",
+  "trade_share_position_trade_with_0_fees_on_surf_3": " on Surf!",
+  "trade_position_history_realized_pnl_popup_title": "Realized PNL Details",
+  "trade_select_collateral": "Select Collateral",
+  "trade_adjust_leverage_tips": "High leverage carries a high risk of liquidation. Please manage your trading risk carefully.",
+  "trade_empty_active_position": "No Open Positions",
+  "trade_empty_open_order": "No Open Orders",
+  "trade_kline_candlestick_style_settings": "Candlestick Style Settings",
+  "trade_kline_candlestick_style_classic": "Classic Color",
+  "trade_kline_candlestick_style_surf": "Surf Theme Color"
+}

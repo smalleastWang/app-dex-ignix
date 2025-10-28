@@ -1,0 +1,199 @@
+import 'package:Surf/core/extensions/context_ext.dart';
+import 'package:Surf/core/utils/number_utils.dart';
+import 'package:Surf/domain/transfer/req/transfer_action_type.dart';
+import 'package:Surf/generated/assets.gen.dart';
+import 'package:Surf/ui/common/shared/ui_button.dart';
+import 'package:Surf/ui/common/shared/ui_size_box.dart';
+import 'package:Surf/ui/common/shared/ui_text.dart';
+import 'package:Surf/ui/common/utils/string_utils.dart';
+import 'package:Surf/ui/common/widgets/not_login_widget.dart';
+import 'package:Surf/ui/discover/bloc/discover/discover_bloc.dart';
+import 'package:Surf/ui/discover/bloc/discover/discover_event.dart';
+import 'package:Surf/ui/discover/bloc/discover/discover_state.dart';
+import 'package:Surf/ui/discover_holding_coins/discover_holding_coins_sheet.dart';
+import 'package:Surf/ui/routes/app_routes.dart';
+import 'package:Surf/ui/settings/bloc/account_bloc.dart';
+import 'package:Surf/ui/settings/bloc/account_state.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+class CenterWidget extends StatefulWidget {
+  const CenterWidget({super.key});
+
+  @override
+  State<StatefulWidget> createState() {
+    return _CenterState();
+  }
+}
+
+class _CenterState extends State<CenterWidget> {
+  @override
+  Widget build(BuildContext context) {
+    return BlocSelector<AccountBloc, AccountState, bool>(
+      selector: (state) => state.isLogin,
+      builder: (context, isLogin) {
+        return isLogin ? _buildLogin() : NotLoginWidget();
+      },
+    );
+  }
+
+  Widget _buildLogin() {
+    return Column(
+      children: [
+        Row(
+          children: [
+            UiText.text(
+              context.text.total_balance,
+              context.colorScheme.onSecondary,
+              12.sp,
+              fontWeight: FontWeight.w500,
+            ),
+            UiSizeBox.gapHorizontal(6.w),
+            InkWell(
+              onTap: () => BlocProvider.of<DiscoverBloc>(context).add(AuthSwitchAmount()),
+              child: BlocSelector<DiscoverBloc, DiscoverState, bool>(
+                selector: (state) => state.hasHiddenAmounted,
+                builder: (context, value) {
+                  return value
+                      ? Assets.images_icons_ic_eye_close.svg(
+                          width: 16.w,
+                          height: 16.w,
+                        )
+                      : Assets.images_icons_ic_eye_open.svg(
+                          width: 16.w,
+                          height: 16.w,
+                        );
+                },
+              ),
+            ),
+            // Spacer(),
+            // InkWell(
+            //   child: SizedBox(
+            //     width: 100.w,
+            //     child: Row(
+            //       mainAxisAlignment: MainAxisAlignment.end,
+            //       crossAxisAlignment: CrossAxisAlignment.center,
+            //       children: [
+            //         Assets.images_icons_ic_arrow_right.svg(
+            //           width: 20.w,
+            //           height: 20.w,
+            //         ),
+            //       ],
+            //     ),
+            //   ),
+            //   onTap: () => ProfileScreenRoute().go(context),
+            // ),
+          ],
+        ),
+        UiSizeBox.gapVertical(8.w),
+        BlocSelector<DiscoverBloc, DiscoverState, bool>(
+          selector: (state) => state.hasHiddenAmounted,
+          builder: (context, value) {
+            return Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                SizedBox(
+                  height: 31.w,
+                  child: InkWell(
+                    onTap: () => BlocProvider.of<DiscoverBloc>(context).add(DiscoverEvent.authSwitchAmount()),
+                    child: value
+                        ? UiText.text(
+                            context.text.total_balance_hidden,
+                            context.colorScheme.onPrimary,
+                            24.sp,
+                            fontWeight: FontWeight.w600,
+                          )
+                        : BlocSelector<AccountBloc, AccountState, String>(
+                            selector: (state) => state.totalBalance,
+                            builder: (context, value) {
+                              String totalBalance = NumberUtils.formatThousandSeparator(value);
+                              return UiText.text(
+                                context.text.total_balance_value(totalBalance),
+                                context.colorScheme.onPrimary,
+                                24.sp,
+                                fontWeight: FontWeight.w600,
+                              );
+                            }),
+                  ),
+                ),
+                UiSizeBox.gapHorizontal(6.w),
+                InkWell(
+                  onTap: () => DiscoverHoldingCoinsSheet.show(context),
+                  child: Icon(
+                    Icons.arrow_drop_down,
+                    color: context.colorScheme.onPrimary,
+                    size: 24.w,
+                  ),
+                ),
+                Spacer(),
+                SizedBox(
+                  width: 80.w,
+                  height: 30.w,
+                  child: UiButton.btnOfStyle1(
+                    context,
+                    fontSize: 12.sp,
+                    onPressed: () => ProfileSearchScreenRoute(type: TransferActionType.deposit).push(context),
+                    title: context.text.deposit,
+                  ),
+                ),
+              ],
+            );
+          },
+        ),
+        UiSizeBox.gapVertical(20.w),
+        Padding(
+          padding: EdgeInsets.symmetric(horizontal: 29.w),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              UiButton.btnOfStyle3(
+                context,
+                onPressed: () => LeaderboardScreenRoute().push(context),
+                icon: context.themeImgStyles.leaderboard,
+                title: context.text.stats_leaderboard,
+              ),
+              UiButton.btnOfStyle3(
+                context,
+                onPressed: () => StatsScreenRoute().push(context),
+                icon: context.themeImgStyles.stats,
+                title: context.text.stats,
+              ),
+              UiButton.btnOfStyle3(
+                context,
+                onPressed: () => ReferralsScreenRoute().push(context),
+                icon: context.themeImgStyles.referrals,
+                title: context.text.referrals,
+              ),
+            ],
+          ),
+        ),
+        // Row(
+        //   children: [
+        //     Expanded(
+        //       child: UiButton.btnOfStyle1(
+        //         context,
+        //         onPressed: () => ProfileSearchScreenRoute(type: TransferActionType.deposit).push(context),
+        //         title: context.text.deposit,
+        //       ),
+        //     ),
+        //     UiSizeBox.gapHorizontal(12.w),
+        //     Expanded(
+        //       child: UiButton.btnOfStyle2(
+        //         context,
+        //         onPressed: () => ProfileWithdrawModeSheet.showWithdrawModal(context, onTap: (index) {
+        //           if (index == 0) {
+        //             ProfileSearchScreenRoute(type: TransferActionType.withdraw).push(context);
+        //           } else if (index == 1) {
+        //             ProfileSearchScreenRoute(type: TransferActionType.internalWithdraw).push(context);
+        //           }
+        //         }),
+        //         title: context.text.withdraw,
+        //       ),
+        //     ),
+        //   ],
+        // ),
+      ],
+    );
+  }
+}

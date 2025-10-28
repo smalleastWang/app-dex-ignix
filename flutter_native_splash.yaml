@@ -1,0 +1,14 @@
+flutter_native_splash:
+  fullscreen: false
+
+  color: "#0ABAB5"
+  color_dark: "#0ABAB5"
+
+  image: "assets/images/ic_launcher/ic_logo.png"
+  image_dark: "assets/images/ic_launcher/ic_logo.png"
+
+  android_12:
+    image: "assets/images/ic_launcher/ic_splash_android_12.png"
+    image_dark: "assets/images/ic_launcher/ic_splash_android_12.png"
+    color: "#0ABAB5"
+    color_dark: "#0ABAB5"

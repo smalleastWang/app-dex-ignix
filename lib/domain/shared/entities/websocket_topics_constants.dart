@@ -1,0 +1,87 @@
+sealed class WebSocketTopic {
+  String get value;
+
+  factory WebSocketTopic.ticker(dynamic pairID) => TickerTopic(pairID);
+}
+
+class AllTickerTopic implements WebSocketTopic {
+  AllTickerTopic._();
+
+  static final AllTickerTopic instance = AllTickerTopic._();
+
+  @override
+  String get value => 'all_ticker';
+}
+
+class PositionTopic implements WebSocketTopic {
+  PositionTopic._();
+
+  static final PositionTopic instance = PositionTopic._();
+
+  @override
+  String get value => 'position';
+}
+
+class OpenOrdersTopic implements WebSocketTopic {
+  OpenOrdersTopic._();
+
+  static final OpenOrdersTopic instance = OpenOrdersTopic._();
+
+  @override
+  String get value => 'trade';
+}
+
+class UserAssetsTopic implements WebSocketTopic {
+  UserAssetsTopic._();
+
+  static final UserAssetsTopic instance = UserAssetsTopic._();
+
+  @override
+  String get value => 'asset';
+}
+
+class PoolTopic implements WebSocketTopic {
+  PoolTopic._();
+
+  static final PoolTopic instance = PoolTopic._();
+
+  @override
+  String get value => 'pool';
+}
+
+class PublicTradeTopic implements WebSocketTopic {
+  PublicTradeTopic._();
+
+  static final PublicTradeTopic instance = PublicTradeTopic._();
+
+  @override
+  String get value => 'public_trade';
+}
+
+class CrossEquityTopic implements WebSocketTopic {
+  CrossEquityTopic._();
+
+  static final CrossEquityTopic instance = CrossEquityTopic._();
+
+  @override
+  String get value => 'cross_equity';
+}
+
+class TickerTopic implements WebSocketTopic {
+  static final String prefix = "ticker.";
+  final String pairID;
+
+  TickerTopic(this.pairID);
+
+  @override
+  String get value => '$prefix$pairID';
+}
+
+class TradeFillTopic implements WebSocketTopic {
+  TradeFillTopic._();
+
+  static final TradeFillTopic instance = TradeFillTopic._();
+
+  @override
+  String get value => 'trade_fill';
+}

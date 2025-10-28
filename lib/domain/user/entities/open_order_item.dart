@@ -1,0 +1,42 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'open_order_item.freezed.dart';
+part 'open_order_item.g.dart';
+
+@freezed
+abstract class OpenOrderItem with _$OpenOrderItem {
+  const factory OpenOrderItem({
+    @JsonKey(name: 'id') String? id,
+    @JsonKey(name: 'pool_id') int? poolId,
+    @JsonKey(name: 'pair_id') String? pairId,
+    @JsonKey(name: 'symbol') String? symbol,
+    @JsonKey(name: 'pair_logo') String? pairLogo,
+    @JsonKey(name: 'coin_code') String? coinCode,
+    @JsonKey(name: 'coin_name') String? coinName,
+    @JsonKey(name: 'coin_logo') String? coinLogo,
+    @JsonKey(name: 'price') String? price,
+    @JsonKey(name: 'size') String? size,
+    @JsonKey(name: 'vol') String? vol,
+    @JsonKey(name: 'leverage') String? leverage,
+    @JsonKey(name: 'order_type') String? orderType,
+    @JsonKey(name: 'order_way') int? orderWay,
+    @JsonKey(name: 'margin_type') int? marginType,
+    @JsonKey(name: 'fee_mode') int? feeMode,
+    @JsonKey(name: 'done_vol') String? doneVol,
+    @JsonKey(name: 'deal_price') String? dealPrice,
+    @JsonKey(name: 'done_amount') String? doneAmount,
+    @JsonKey(name: 'done_size') String? doneSize,
+    @JsonKey(name: 'biz_code') int? bizCode,
+    @JsonKey(name: 'order_status') String? orderStatus,
+    @JsonKey(name: 'view_type') String? viewType,
+    @JsonKey(name: 'tp_price') String? tpPrice,
+    @JsonKey(name: 'sl_price') String? slPrice,
+    @JsonKey(name: 'stop_price') String? stopPrice,
+    @JsonKey(name: 'updated_at') String? updatedAt,
+    @JsonKey(name: 'created_at') String? createdAt,
+    @JsonKey(name: 'account_id') String? accountId,
+    @JsonKey(name: 'pos_mode') int? positionMode,
+  }) = _OpenOrderItem;
+
+  factory OpenOrderItem.fromJson(Map<String, Object?> json) => _$OpenOrderItemFromJson(json);
+}

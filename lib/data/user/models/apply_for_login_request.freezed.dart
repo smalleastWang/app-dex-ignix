@@ -1,0 +1,184 @@
+// dart format width=80
+// coverage:ignore-file
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
+
+part of 'apply_for_login_request.dart';
+
+// **************************************************************************
+// FreezedGenerator
+// **************************************************************************
+
+// dart format off
+T _$identity<T>(T value) => value;
+
+/// @nodoc
+mixin _$ApplyForLoginRequest {
+  @JsonKey(name: 'type')
+  String get type;
+  @JsonKey(name: 'code')
+  String get code;
+
+  /// Create a copy of ApplyForLoginRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  $ApplyForLoginRequestCopyWith<ApplyForLoginRequest> get copyWith =>
+      _$ApplyForLoginRequestCopyWithImpl<ApplyForLoginRequest>(
+          this as ApplyForLoginRequest, _$identity);
+
+  /// Serializes this ApplyForLoginRequest to a JSON map.
+  Map<String, dynamic> toJson();
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is ApplyForLoginRequest &&
+            (identical(other.type, type) || other.type == type) &&
+            (identical(other.code, code) || other.code == code));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode => Object.hash(runtimeType, type, code);
+
+  @override
+  String toString() {
+    return 'ApplyForLoginRequest(type: $type, code: $code)';
+  }
+}
+
+/// @nodoc
+abstract mixin class $ApplyForLoginRequestCopyWith<$Res> {
+  factory $ApplyForLoginRequestCopyWith(ApplyForLoginRequest value,
+          $Res Function(ApplyForLoginRequest) _then) =
+      _$ApplyForLoginRequestCopyWithImpl;
+  @useResult
+  $Res call(
+      {@JsonKey(name: 'type') String type, @JsonKey(name: 'code') String code});
+}
+
+/// @nodoc
+class _$ApplyForLoginRequestCopyWithImpl<$Res>
+    implements $ApplyForLoginRequestCopyWith<$Res> {
+  _$ApplyForLoginRequestCopyWithImpl(this._self, this._then);
+
+  final ApplyForLoginRequest _self;
+  final $Res Function(ApplyForLoginRequest) _then;
+
+  /// Create a copy of ApplyForLoginRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? type = null,
+    Object? code = null,
+  }) {
+    return _then(_self.copyWith(
+      type: null == type
+          ? _self.type
+          : type // ignore: cast_nullable_to_non_nullable
+              as String,
+      code: null == code
+          ? _self.code
+          : code // ignore: cast_nullable_to_non_nullable
+              as String,
+    ));
+  }
+}
+
+/// @nodoc
+@JsonSerializable()
+class _ApplyForLoginRequest implements ApplyForLoginRequest {
+  const _ApplyForLoginRequest(
+      {@JsonKey(name: 'type') required this.type,
+      @JsonKey(name: 'code') required this.code});
+  factory _ApplyForLoginRequest.fromJson(Map<String, dynamic> json) =>
+      _$ApplyForLoginRequestFromJson(json);
+
+  @override
+  @JsonKey(name: 'type')
+  final String type;
+  @override
+  @JsonKey(name: 'code')
+  final String code;
+
+  /// Create a copy of ApplyForLoginRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$ApplyForLoginRequestCopyWith<_ApplyForLoginRequest> get copyWith =>
+      __$ApplyForLoginRequestCopyWithImpl<_ApplyForLoginRequest>(
+          this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$ApplyForLoginRequestToJson(
+      this,
+    );
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _ApplyForLoginRequest &&
+            (identical(other.type, type) || other.type == type) &&
+            (identical(other.code, code) || other.code == code));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode => Object.hash(runtimeType, type, code);
+
+  @override
+  String toString() {
+    return 'ApplyForLoginRequest(type: $type, code: $code)';
+  }
+}
+
+/// @nodoc
+abstract mixin class _$ApplyForLoginRequestCopyWith<$Res>
+    implements $ApplyForLoginRequestCopyWith<$Res> {
+  factory _$ApplyForLoginRequestCopyWith(_ApplyForLoginRequest value,
+          $Res Function(_ApplyForLoginRequest) _then) =
+      __$ApplyForLoginRequestCopyWithImpl;
+  @override
+  @useResult
+  $Res call(
+      {@JsonKey(name: 'type') String type, @JsonKey(name: 'code') String code});
+}
+
+/// @nodoc
+class __$ApplyForLoginRequestCopyWithImpl<$Res>
+    implements _$ApplyForLoginRequestCopyWith<$Res> {
+  __$ApplyForLoginRequestCopyWithImpl(this._self, this._then);
+
+  final _ApplyForLoginRequest _self;
+  final $Res Function(_ApplyForLoginRequest) _then;
+
+  /// Create a copy of ApplyForLoginRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @pragma('vm:prefer-inline')
+  $Res call({
+    Object? type = null,
+    Object? code = null,
+  }) {
+    return _then(_ApplyForLoginRequest(
+      type: null == type
+          ? _self.type
+          : type // ignore: cast_nullable_to_non_nullable
+              as String,
+      code: null == code
+          ? _self.code
+          : code // ignore: cast_nullable_to_non_nullable
+              as String,
+    ));
+  }
+}
+
+// dart format on

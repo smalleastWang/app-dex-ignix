@@ -1,0 +1,66 @@
+import 'dart:async';
+
+import 'package:Surf/data/base/result_state.dart';
+import 'package:Surf/domain/shared/repositories/websocket_repository.dart';
+import 'package:Surf/domain/user/repositories/user_repository.dart';
+import 'package:Surf/domain/user/req/nonce_login_request.dart';
+import 'package:dartz/dartz.dart';
+
+import '../../../core/usecase/use_case.dart';
+import '../../../data/user/models/login_request.dart';
+
+class LoginParams {
+  final bool isNonce;
+  final String? accessToken;
+  final String? identityToken;
+  final String? email;
+
+  final String? address;
+  final String? signature;
+
+  LoginParams({
+    required this.isNonce,
+    this.accessToken,
+    this.identityToken,
+    this.email,
+    this.address,
+    this.signature,
+  });
+}
+
+class LoginUseCase implements UseCase<Either<Failure, String>, LoginParams> {
+  final UserRepository _userRepository;
+  final WebSocketRepository _webSocketRepository;
+
+  LoginUseCase(this._userRepository, this._webSocketRepository);
+
+  @override
+  FutureOr<Either<Failure, String>> call({required LoginParams params}) async {
+    LoginRequest? loginRequest = params.isNonce
+        ? null
+        : LoginRequest(
+            pf: "privy",
+            method: "email",
+            accessToken: params.accessToken ?? "",
+            address: params.email ?? "",
+            identityToken: params.identityToken ?? "",
+          );
+
+    NonceLoginRequest? nonceLoginRequest = params.isNonce
+        ? NonceLoginRequest(
+            address: params.address ?? "",
+            signature: params.signature ?? "",
+          )
+        : null;
+
+    final result = await _userRepository.loginWithToken(
+      loginRequest: loginRequest,
+      nonceLoginReuest: nonceLoginRequest,
+    );
+    if (result.isLeft()) return result;
+
+    final token = (result as Right<Failure, String>).value;
+    await _webSocketRepository.refreshUserToken(token);
+    return result;
+  }
+}

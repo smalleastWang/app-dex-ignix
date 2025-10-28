@@ -1,0 +1,128 @@
+output: dist/
+variables:
+  FLUTTER_ROOT: ~/.fvm/versions/3.35.2
+  PGYER_API_KEY: ""
+  GITHUB_TOKEN: ''
+  APPSTORE_APIKEY: ""
+  APPSTORE_APIISSUER: ""
+releases:
+  - name: android-sit
+    jobs:
+      - name: release-android-sit
+        package:
+          platform: android
+          target: apk
+          build_args:
+            flavor: sit
+            dart-define:
+              ENV: sit
+        publish_to: pgyer
+
+  - name: android-uat
+    jobs:
+      - name: release-android-uat
+        package:
+          platform: android
+          target: apk
+          build_args:
+            flavor: uat
+            dart-define:
+              ENV: uat
+        publish_to: pgyer
+
+  - name: android-prod
+    jobs:
+      - name: release-android-prod
+        package:
+          platform: android
+          target: apk
+          build_args:
+            flavor: prod
+            dart-define:
+              ENV: prod
+        publish:
+          target: github
+          args:
+            repo-owner: fqyx001
+            repo-name: surf
+
+  - name: android-aab
+    jobs:
+      - name: release-android-aab
+        package:
+          platform: android
+          target: aab
+          build_args:
+            flavor: prod
+            dart-define:
+              ENV: prod
+        # publish:
+        #   target: playstore
+        #   args:
+        #     package-name: one.surf.protoco
+        #     track: production # qa 内部测试, beta 开放式测试, production 正式版, 封闭式测试使用自定义轨道名称
+
+  - name: ios-sit
+    jobs:
+      - name: release-ios-sit
+        package:
+          platform: ios
+          target: ipa
+          build_args:
+            export-method: app-store
+            flavor: sit
+            dart-define:
+              ENV: sit
+        publish_to: appstore
+
+  - name: ios-uat
+    jobs:
+      - name: release-ios-uat
+        package:
+          platform: ios
+          target: ipa
+          build_args:
+            export-method: app-store
+            flavor: uat
+            dart-define:
+              ENV: uat
+        publish_to: appstore
+
+  - name: ios-prod
+    jobs:
+      - name: release-ios-prod
+        package:
+          platform: ios
+          target: ipa
+          build_args:
+            export-method: app-store
+            flavor: prod
+            dart-define:
+              ENV: prod
+        publish_to: appstore
+
+  - name: ios-v2
+    jobs:
+      - name: release-ios-v2
+        package:
+          platform: ios
+          target: ipa
+          build_args:
+            export-method: app-store
+            flavor: v2
+            dart-define:
+              ENV: v2
+        publish_to: appstore
+
+  - name: ios-dist
+    jobs:
+      - name: release-ios-dist
+        package:
+          platform: ios
+          target: ipa
+          build_args:
+            export-method: app-store
+            flavor: dist
+            dart-define:
+              ENV: dist
+        publish_to: appstore

@@ -1,0 +1,73 @@
+import 'package:Surf/core/di/ui/build_context_service.dart';
+import 'package:Surf/core/extensions/context_ext.dart';
+import 'package:Surf/generated/colors.gen.dart';
+import 'package:Surf/ui/webview/bloc/webview_event.dart';
+import 'package:Surf/ui/webview/bloc/webview_state.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:webview_flutter/webview_flutter.dart';
+import 'package:webview_flutter_android/webview_flutter_android.dart';
+import 'package:webview_flutter_wkwebview/webview_flutter_wkwebview.dart';
+
+class WebviewBloc extends Bloc<WebviewEvent, WebviewState> {
+  WebviewBloc() : super(const WebviewState()) {
+    on<Initialize>(_onInitialize);
+    on<LoadUrl>(_onLoadUrl);
+    on<SetTitle>(_onSetTitle);
+  }
+
+  WebViewController? _webViewController;
+
+  Future<void> _onInitialize(Initialize event, Emitter<WebviewState> emit) async {
+    PlatformWebViewCookieManagerCreationParams params = const PlatformWebViewCookieManagerCreationParams();
+
+    if (WebViewPlatform.instance is WebKitWebViewPlatform) {
+      params = WebKitWebViewCookieManagerCreationParams.fromPlatformWebViewCookieManagerCreationParams(params);
+    } else if (WebViewPlatform.instance is AndroidWebViewPlatform) {
+      params = AndroidWebViewCookieManagerCreationParams.fromPlatformWebViewCookieManagerCreationParams(params);
+    }
+
+    final WebViewCookieManager webViewCookieManager = WebViewCookieManager.fromPlatformCreationParams(params);
+    webViewCookieManager.clearCookies();
+
+    late final PlatformWebViewControllerCreationParams params2;
+    if (WebViewPlatform.instance is WebKitWebViewPlatform) {
+      params2 = WebKitWebViewControllerCreationParams(
+        allowsInlineMediaPlayback: true,
+        mediaTypesRequiringUserAction: const <PlaybackMediaTypes>{},
+      );
+    } else {
+      params2 = const PlatformWebViewControllerCreationParams();
+    }
+
+    _webViewController = WebViewController.fromPlatformCreationParams(params2);
+    emit(state.copyWith(controller: _webViewController));
+    _webViewController?.clearCache();
+    _webViewController?.clearLocalStorage();
+
+    if (_webViewController?.platform is AndroidWebViewController) {
+      AndroidWebViewController.enableDebugging(false);
+      (_webViewController?.platform as AndroidWebViewController).setMediaPlaybackRequiresUserGesture(false);
+    }
+
+    _webViewController
+      ?..setBackgroundColor(
+          BuildContextService.getGlobalBuildContext()?.themeColors.background ?? ColorName.backgroundDark)
+      ..setJavaScriptMode(JavaScriptMode.unrestricted)
+      ..setNavigationDelegate(NavigationDelegate(
+        onPageFinished: (String url) {
+          _webViewController?.getTitle().then((title) {
+            add(WebviewEvent.setTitle(title ?? ""));
+          });
+        },
+      ))
+      ..loadRequest(event.uri);
+  }
+
+  Future<void> _onLoadUrl(LoadUrl event, Emitter<WebviewState> emit) async {
+    _webViewController?.loadRequest(event.uri);
+  }
+
+  Future<void> _onSetTitle(SetTitle event, Emitter<WebviewState> emit) async {
+    emit(state.copyWith(title: event.title));
+  }
+}

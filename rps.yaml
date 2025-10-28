@@ -1,0 +1,59 @@
+scripts:
+  run: fvm flutter run
+
+  get: fvm flutter pub get
+  clean: fvm flutter clean
+  reset: |
+    fvm flutter clean
+    fvm flutter pub get
+
+  gen: fvm dart run build_runner build --delete-conflicting-outputs && fvm flutter gen-l10n
+
+  bump:
+    major: cider bump major --bump-build
+    minor: cider bump minor --bump-build
+    patch: cider bump patch --bump-build
+    build: cider bump build
+    $after: |
+      git add pubspec.yaml
+      git commit -m "chore: bump version to $(cider version)"
+
+  tag: |
+    git tag v$(cider version | cut -d "+" -f1)
+    git push --tags
+
+  release:
+    android:
+      sit:
+        $script: fastforge release --skip-clean --name android-sit
+        $description: Build the APK for siting
+      uat:
+        $script: fastforge release --skip-clean --name android-uat
+        $description: Build the APK for uating
+      prod:
+        $script: fastforge release --skip-clean --name android-prod
+        $description: Build the APK for production
+      aab:
+        $script: fastforge release --skip-clean --name android-aab
+        $description: Build the AAB for production
+    ios:
+      sit:
+        $script: fastforge release --skip-clean --name ios-sit
+        $description: Build the IPA for siting
+      uat:
+        $script: fastforge release --skip-clean --name ios-uat
+        $description: Build the IPA for uating
+      prod:
+        $script: fastforge release --skip-clean --name ios-prod
+        $description: Build the IPA for production
+      v2:
+        $script: fastforge release --skip-clean --name ios-v2
+        $description: Build the IPA for v2
+      dist:
+        $script: fastforge release --skip-clean --name ios-dist
+        $description: Build the IPA for dist
+      $after: rps appstore
+    $after: echo "Release completed"
+
+  appstore:
+    $script: open https://appstoreconnect.apple.com

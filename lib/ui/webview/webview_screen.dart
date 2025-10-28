@@ -1,0 +1,44 @@
+import 'package:Surf/core/di/injection_locator.dart';
+import 'package:Surf/core/extensions/context_ext.dart';
+import 'package:Surf/generated/assets.gen.dart';
+import 'package:Surf/ui/webview/bloc/webview_event.dart';
+import 'package:Surf/ui/webview/bloc/webview_state.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
+import 'package:webview_flutter/webview_flutter.dart';
+
+import 'bloc/webview_bloc.dart';
+
+class WebviewScreen extends StatefulWidget {
+  final Uri uri;
+
+  const WebviewScreen({super.key, required this.uri});
+
+  @override
+  State<WebviewScreen> createState() => _WebviewScreenState();
+}
+
+class _WebviewScreenState extends State<WebviewScreen> {
+  @override
+  Widget build(BuildContext context) {
+    return BlocProvider(
+      create: (context) => getIt<WebviewBloc>()..add(WebviewEvent.initialize(uri: widget.uri)),
+      child: BlocBuilder<WebviewBloc, WebviewState>(
+        builder: (context, state) {
+          return Scaffold(
+            appBar: AppBar(
+              leading: IconButton(
+                icon:  Assets.images_icons_ic_back.svg(colorFilter: ColorFilter.mode(context.colorScheme.onPrimary, BlendMode.srcIn)),
+                onPressed: () => context.pop(),
+              ),
+              title: Text(state.title),
+              centerTitle: true,
+            ),
+            body: WebViewWidget(controller: state.controller ?? WebViewController()),
+          );
+        },
+      ),
+    );
+  }
+}

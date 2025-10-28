@@ -1,0 +1,18 @@
+name: flex_grid
+description: The FlexGrid display data in a tabular format. It is including frozened column/row,loading more, high performance and better experience in TabBarView/PageView.
+version: 5.1.1
+homepage: https://github.com/fluttercandies/flex_grid
+publish_to: https://pub.dartlang.org
+environment:
+  sdk: ">=2.12.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  extended_sliver: ^2.0.0
+  extended_tabs: ^5.0.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

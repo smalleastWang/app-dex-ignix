@@ -1,0 +1,13 @@
+import 'package:Surf/core/usecase/use_case.dart';
+import 'package:Surf/domain/user/repositories/user_repository.dart';
+
+class SaveKLineMainIndicatorUseCase extends UseCase<void, String> {
+  final UserRepository userRepository;
+
+  SaveKLineMainIndicatorUseCase(this.userRepository);
+
+  @override
+  Future<void> call({required String params}) async {
+    return await userRepository.saveKLineMainIndicator(params);
+  }
+}

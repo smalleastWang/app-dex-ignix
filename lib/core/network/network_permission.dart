@@ -1,0 +1,33 @@
+import 'package:Surf/core/constants.dart';
+import 'package:Surf/core/local_storage/preference_helper.dart';
+import 'package:Surf/core/network/network_constants.dart';
+import 'package:dio/dio.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+class NetworkPermission {
+  Future<PreferenceHelper> _init() async {
+    return PreferenceHelper(
+      await SharedPreferences.getInstance(),
+      FlutterSecureStorage(aOptions: const AndroidOptions(encryptedSharedPreferences: true)),
+    );
+  }
+
+  Future<void> request() async {
+    PreferenceHelper helper = await _init();
+    bool hasNetworkPermission = await helper.getBool(PreferenceKeys.hasNetworkPermission) ?? false;
+    return hasNetworkPermission ? null : await reqNetworkPermission();
+  }
+
+  Future<void> reqNetworkPermission() async {
+    try {
+      await Dio().get(NetworkConstants.httpBaseUrl);
+      PreferenceHelper helper = await _init();
+      helper.set(PreferenceKeys.hasNetworkPermission, true);
+      return;
+    } on DioException catch (_) {
+      await Future.delayed(Duration(seconds: 1));
+      return await reqNetworkPermission();
+    }
+  }
+}

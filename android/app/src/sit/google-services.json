@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1098666815663",
+    "project_id": "surf-protocol",
+    "storage_bucket": "surf-protocol.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098666815663:android:5c25c7c5d75c67c935a45a",
+        "android_client_info": {
+          "package_name": "one.surf.protocol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUjaIiD2K57RjQnhwNgMQjaZhb1RUZ8H0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098666815663:android:99749950fab73c5935a45a",
+        "android_client_info": {
+          "package_name": "one.surf.protocol.sit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUjaIiD2K57RjQnhwNgMQjaZhb1RUZ8H0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
