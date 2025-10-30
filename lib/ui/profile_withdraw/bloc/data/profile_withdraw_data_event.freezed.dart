@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,217 @@ mixin _$ProfileWithdrawDataEvent {
 class $ProfileWithdrawDataEventCopyWith<$Res> {
   $ProfileWithdrawDataEventCopyWith(
       ProfileWithdrawDataEvent _, $Res Function(ProfileWithdrawDataEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [ProfileWithdrawDataEvent].
+extension ProfileWithdrawDataEventPatterns on ProfileWithdrawDataEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(InitializeData value)? initialize,
+    TResult Function(Upload value)? upload,
+    TResult Function(UploadWithdrawParam value)? uploadWithdrawParam,
+    TResult Function(SelectedOfCoinChain value)? selected,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeData() when initialize != null:
+        return initialize(_that);
+      case Upload() when upload != null:
+        return upload(_that);
+      case UploadWithdrawParam() when uploadWithdrawParam != null:
+        return uploadWithdrawParam(_that);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(InitializeData value) initialize,
+    required TResult Function(Upload value) upload,
+    required TResult Function(UploadWithdrawParam value) uploadWithdrawParam,
+    required TResult Function(SelectedOfCoinChain value) selected,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeData():
+        return initialize(_that);
+      case Upload():
+        return upload(_that);
+      case UploadWithdrawParam():
+        return uploadWithdrawParam(_that);
+      case SelectedOfCoinChain():
+        return selected(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(InitializeData value)? initialize,
+    TResult? Function(Upload value)? upload,
+    TResult? Function(UploadWithdrawParam value)? uploadWithdrawParam,
+    TResult? Function(SelectedOfCoinChain value)? selected,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeData() when initialize != null:
+        return initialize(_that);
+      case Upload() when upload != null:
+        return upload(_that);
+      case UploadWithdrawParam() when uploadWithdrawParam != null:
+        return uploadWithdrawParam(_that);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String coinCode)? initialize,
+    TResult Function(List<CoinChainItem> chainList)? upload,
+    TResult Function(WithdrawData withdrawData)? uploadWithdrawParam,
+    TResult Function(CoinChainItem coinChainItem)? selected,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeData() when initialize != null:
+        return initialize(_that.coinCode);
+      case Upload() when upload != null:
+        return upload(_that.chainList);
+      case UploadWithdrawParam() when uploadWithdrawParam != null:
+        return uploadWithdrawParam(_that.withdrawData);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that.coinChainItem);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(String coinCode) initialize,
+    required TResult Function(List<CoinChainItem> chainList) upload,
+    required TResult Function(WithdrawData withdrawData) uploadWithdrawParam,
+    required TResult Function(CoinChainItem coinChainItem) selected,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeData():
+        return initialize(_that.coinCode);
+      case Upload():
+        return upload(_that.chainList);
+      case UploadWithdrawParam():
+        return uploadWithdrawParam(_that.withdrawData);
+      case SelectedOfCoinChain():
+        return selected(_that.coinChainItem);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String coinCode)? initialize,
+    TResult? Function(List<CoinChainItem> chainList)? upload,
+    TResult? Function(WithdrawData withdrawData)? uploadWithdrawParam,
+    TResult? Function(CoinChainItem coinChainItem)? selected,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeData() when initialize != null:
+        return initialize(_that.coinCode);
+      case Upload() when upload != null:
+        return upload(_that.chainList);
+      case UploadWithdrawParam() when uploadWithdrawParam != null:
+        return uploadWithdrawParam(_that.withdrawData);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that.coinChainItem);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

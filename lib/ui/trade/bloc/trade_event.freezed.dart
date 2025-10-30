@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -33,6 +32,786 @@ mixin _$TradeEvent {
 /// @nodoc
 class $TradeEventCopyWith<$Res> {
   $TradeEventCopyWith(TradeEvent _, $Res Function(TradeEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [TradeEvent].
+extension TradeEventPatterns on TradeEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(UpdateTicker value)? updateTicker,
+    TResult Function(UpdatePositions value)? updatePositions,
+    TResult Function(UpdateUserAssets value)? updateUserAssets,
+    TResult Function(UpdateLeverage value)? updateLeverage,
+    TResult Function(UpdatePositionMode value)? updatePositionMode,
+    TResult Function(UpdateCollateralCoin value)? updateCollateralCoin,
+    TResult Function(UpdateOrderType value)? updateOrderType,
+    TResult Function(UpdateOpenOrderType value)? updateOpenOrderType,
+    TResult Function(UpdateLimitOrderPrice value)? updateLimitOrderPrice,
+    TResult Function(UpdateCollateralAmountOfU value)?
+        updateCollateralAmountOfU,
+    TResult Function(UpdateTpSlType value)? updateTpSlType,
+    TResult Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult Function(UpdateStopLoss value)? updateStopLoss,
+    TResult Function(UpdatePositionType value)? updatePositionType,
+    TResult Function(UpdateFeeMode value)? updateFeeMode,
+    TResult Function(UpdateClosePositionSize value)? updateClosePositionSize,
+    TResult Function(SetClosePositionSizeToMax value)?
+        setClosePositionSizeToMax,
+    TResult Function(SubmitOpenOrder value)? submitOpenOrder,
+    TResult Function(SubmitCloseOrder value)? submitCloseOrder,
+    TResult Function(ChangeFavState value)? changeFavState,
+    TResult Function(UpdateCrossEquity value)? updateCrossEquity,
+    TResult Function(UpdateKLineGranularity value)? updateKLineGranularity,
+    TResult Function(UpdateKLineMainIndicator value)? updateKLineMainIndicator,
+    TResult Function(UpdateKLineSubIndicator value)? updateKLineSubIndicator,
+    TResult Function(UpdateKLineCandlestickStyle value)?
+        updateKLineCandlestickStyle,
+    TResult Function(ToggleShowOrderConfirm value)? toggleShowOrderConfirm,
+    TResult Function(DisableShowOrderConfirm value)? disableShowOrderConfirm,
+    TResult Function(UpdateTradeFill value)? updateTradeFill,
+    TResult Function(UpdateNewMaxLeverage value)? updateNewMaxLeverage,
+    TResult Function(ToggleUseAutoSwitchToMaxLeverage value)?
+        toggleUseAutoSwitchToMaxLeverage,
+    TResult Function(UpdateCollateral value)? updateCollateral,
+    TResult Function(ToggleMaxLeverageChangeAlert value)?
+        toggleMaxLeverageChangeAlert,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that);
+      case UpdateUserAssets() when updateUserAssets != null:
+        return updateUserAssets(_that);
+      case UpdateLeverage() when updateLeverage != null:
+        return updateLeverage(_that);
+      case UpdatePositionMode() when updatePositionMode != null:
+        return updatePositionMode(_that);
+      case UpdateCollateralCoin() when updateCollateralCoin != null:
+        return updateCollateralCoin(_that);
+      case UpdateOrderType() when updateOrderType != null:
+        return updateOrderType(_that);
+      case UpdateOpenOrderType() when updateOpenOrderType != null:
+        return updateOpenOrderType(_that);
+      case UpdateLimitOrderPrice() when updateLimitOrderPrice != null:
+        return updateLimitOrderPrice(_that);
+      case UpdateCollateralAmountOfU() when updateCollateralAmountOfU != null:
+        return updateCollateralAmountOfU(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case UpdatePositionType() when updatePositionType != null:
+        return updatePositionType(_that);
+      case UpdateFeeMode() when updateFeeMode != null:
+        return updateFeeMode(_that);
+      case UpdateClosePositionSize() when updateClosePositionSize != null:
+        return updateClosePositionSize(_that);
+      case SetClosePositionSizeToMax() when setClosePositionSizeToMax != null:
+        return setClosePositionSizeToMax(_that);
+      case SubmitOpenOrder() when submitOpenOrder != null:
+        return submitOpenOrder(_that);
+      case SubmitCloseOrder() when submitCloseOrder != null:
+        return submitCloseOrder(_that);
+      case ChangeFavState() when changeFavState != null:
+        return changeFavState(_that);
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that);
+      case UpdateKLineGranularity() when updateKLineGranularity != null:
+        return updateKLineGranularity(_that);
+      case UpdateKLineMainIndicator() when updateKLineMainIndicator != null:
+        return updateKLineMainIndicator(_that);
+      case UpdateKLineSubIndicator() when updateKLineSubIndicator != null:
+        return updateKLineSubIndicator(_that);
+      case UpdateKLineCandlestickStyle()
+          when updateKLineCandlestickStyle != null:
+        return updateKLineCandlestickStyle(_that);
+      case ToggleShowOrderConfirm() when toggleShowOrderConfirm != null:
+        return toggleShowOrderConfirm(_that);
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm(_that);
+      case UpdateTradeFill() when updateTradeFill != null:
+        return updateTradeFill(_that);
+      case UpdateNewMaxLeverage() when updateNewMaxLeverage != null:
+        return updateNewMaxLeverage(_that);
+      case ToggleUseAutoSwitchToMaxLeverage()
+          when toggleUseAutoSwitchToMaxLeverage != null:
+        return toggleUseAutoSwitchToMaxLeverage(_that);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that);
+      case ToggleMaxLeverageChangeAlert()
+          when toggleMaxLeverageChangeAlert != null:
+        return toggleMaxLeverageChangeAlert(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(UpdateTicker value) updateTicker,
+    required TResult Function(UpdatePositions value) updatePositions,
+    required TResult Function(UpdateUserAssets value) updateUserAssets,
+    required TResult Function(UpdateLeverage value) updateLeverage,
+    required TResult Function(UpdatePositionMode value) updatePositionMode,
+    required TResult Function(UpdateCollateralCoin value) updateCollateralCoin,
+    required TResult Function(UpdateOrderType value) updateOrderType,
+    required TResult Function(UpdateOpenOrderType value) updateOpenOrderType,
+    required TResult Function(UpdateLimitOrderPrice value)
+        updateLimitOrderPrice,
+    required TResult Function(UpdateCollateralAmountOfU value)
+        updateCollateralAmountOfU,
+    required TResult Function(UpdateTpSlType value) updateTpSlType,
+    required TResult Function(UpdateTakeProfit value) updateTakeProfit,
+    required TResult Function(UpdateStopLoss value) updateStopLoss,
+    required TResult Function(UpdatePositionType value) updatePositionType,
+    required TResult Function(UpdateFeeMode value) updateFeeMode,
+    required TResult Function(UpdateClosePositionSize value)
+        updateClosePositionSize,
+    required TResult Function(SetClosePositionSizeToMax value)
+        setClosePositionSizeToMax,
+    required TResult Function(SubmitOpenOrder value) submitOpenOrder,
+    required TResult Function(SubmitCloseOrder value) submitCloseOrder,
+    required TResult Function(ChangeFavState value) changeFavState,
+    required TResult Function(UpdateCrossEquity value) updateCrossEquity,
+    required TResult Function(UpdateKLineGranularity value)
+        updateKLineGranularity,
+    required TResult Function(UpdateKLineMainIndicator value)
+        updateKLineMainIndicator,
+    required TResult Function(UpdateKLineSubIndicator value)
+        updateKLineSubIndicator,
+    required TResult Function(UpdateKLineCandlestickStyle value)
+        updateKLineCandlestickStyle,
+    required TResult Function(ToggleShowOrderConfirm value)
+        toggleShowOrderConfirm,
+    required TResult Function(DisableShowOrderConfirm value)
+        disableShowOrderConfirm,
+    required TResult Function(UpdateTradeFill value) updateTradeFill,
+    required TResult Function(UpdateNewMaxLeverage value) updateNewMaxLeverage,
+    required TResult Function(ToggleUseAutoSwitchToMaxLeverage value)
+        toggleUseAutoSwitchToMaxLeverage,
+    required TResult Function(UpdateCollateral value) updateCollateral,
+    required TResult Function(ToggleMaxLeverageChangeAlert value)
+        toggleMaxLeverageChangeAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case UpdateTicker():
+        return updateTicker(_that);
+      case UpdatePositions():
+        return updatePositions(_that);
+      case UpdateUserAssets():
+        return updateUserAssets(_that);
+      case UpdateLeverage():
+        return updateLeverage(_that);
+      case UpdatePositionMode():
+        return updatePositionMode(_that);
+      case UpdateCollateralCoin():
+        return updateCollateralCoin(_that);
+      case UpdateOrderType():
+        return updateOrderType(_that);
+      case UpdateOpenOrderType():
+        return updateOpenOrderType(_that);
+      case UpdateLimitOrderPrice():
+        return updateLimitOrderPrice(_that);
+      case UpdateCollateralAmountOfU():
+        return updateCollateralAmountOfU(_that);
+      case UpdateTpSlType():
+        return updateTpSlType(_that);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that);
+      case UpdateStopLoss():
+        return updateStopLoss(_that);
+      case UpdatePositionType():
+        return updatePositionType(_that);
+      case UpdateFeeMode():
+        return updateFeeMode(_that);
+      case UpdateClosePositionSize():
+        return updateClosePositionSize(_that);
+      case SetClosePositionSizeToMax():
+        return setClosePositionSizeToMax(_that);
+      case SubmitOpenOrder():
+        return submitOpenOrder(_that);
+      case SubmitCloseOrder():
+        return submitCloseOrder(_that);
+      case ChangeFavState():
+        return changeFavState(_that);
+      case UpdateCrossEquity():
+        return updateCrossEquity(_that);
+      case UpdateKLineGranularity():
+        return updateKLineGranularity(_that);
+      case UpdateKLineMainIndicator():
+        return updateKLineMainIndicator(_that);
+      case UpdateKLineSubIndicator():
+        return updateKLineSubIndicator(_that);
+      case UpdateKLineCandlestickStyle():
+        return updateKLineCandlestickStyle(_that);
+      case ToggleShowOrderConfirm():
+        return toggleShowOrderConfirm(_that);
+      case DisableShowOrderConfirm():
+        return disableShowOrderConfirm(_that);
+      case UpdateTradeFill():
+        return updateTradeFill(_that);
+      case UpdateNewMaxLeverage():
+        return updateNewMaxLeverage(_that);
+      case ToggleUseAutoSwitchToMaxLeverage():
+        return toggleUseAutoSwitchToMaxLeverage(_that);
+      case UpdateCollateral():
+        return updateCollateral(_that);
+      case ToggleMaxLeverageChangeAlert():
+        return toggleMaxLeverageChangeAlert(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(UpdateTicker value)? updateTicker,
+    TResult? Function(UpdatePositions value)? updatePositions,
+    TResult? Function(UpdateUserAssets value)? updateUserAssets,
+    TResult? Function(UpdateLeverage value)? updateLeverage,
+    TResult? Function(UpdatePositionMode value)? updatePositionMode,
+    TResult? Function(UpdateCollateralCoin value)? updateCollateralCoin,
+    TResult? Function(UpdateOrderType value)? updateOrderType,
+    TResult? Function(UpdateOpenOrderType value)? updateOpenOrderType,
+    TResult? Function(UpdateLimitOrderPrice value)? updateLimitOrderPrice,
+    TResult? Function(UpdateCollateralAmountOfU value)?
+        updateCollateralAmountOfU,
+    TResult? Function(UpdateTpSlType value)? updateTpSlType,
+    TResult? Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult? Function(UpdateStopLoss value)? updateStopLoss,
+    TResult? Function(UpdatePositionType value)? updatePositionType,
+    TResult? Function(UpdateFeeMode value)? updateFeeMode,
+    TResult? Function(UpdateClosePositionSize value)? updateClosePositionSize,
+    TResult? Function(SetClosePositionSizeToMax value)?
+        setClosePositionSizeToMax,
+    TResult? Function(SubmitOpenOrder value)? submitOpenOrder,
+    TResult? Function(SubmitCloseOrder value)? submitCloseOrder,
+    TResult? Function(ChangeFavState value)? changeFavState,
+    TResult? Function(UpdateCrossEquity value)? updateCrossEquity,
+    TResult? Function(UpdateKLineGranularity value)? updateKLineGranularity,
+    TResult? Function(UpdateKLineMainIndicator value)? updateKLineMainIndicator,
+    TResult? Function(UpdateKLineSubIndicator value)? updateKLineSubIndicator,
+    TResult? Function(UpdateKLineCandlestickStyle value)?
+        updateKLineCandlestickStyle,
+    TResult? Function(ToggleShowOrderConfirm value)? toggleShowOrderConfirm,
+    TResult? Function(DisableShowOrderConfirm value)? disableShowOrderConfirm,
+    TResult? Function(UpdateTradeFill value)? updateTradeFill,
+    TResult? Function(UpdateNewMaxLeverage value)? updateNewMaxLeverage,
+    TResult? Function(ToggleUseAutoSwitchToMaxLeverage value)?
+        toggleUseAutoSwitchToMaxLeverage,
+    TResult? Function(UpdateCollateral value)? updateCollateral,
+    TResult? Function(ToggleMaxLeverageChangeAlert value)?
+        toggleMaxLeverageChangeAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that);
+      case UpdateUserAssets() when updateUserAssets != null:
+        return updateUserAssets(_that);
+      case UpdateLeverage() when updateLeverage != null:
+        return updateLeverage(_that);
+      case UpdatePositionMode() when updatePositionMode != null:
+        return updatePositionMode(_that);
+      case UpdateCollateralCoin() when updateCollateralCoin != null:
+        return updateCollateralCoin(_that);
+      case UpdateOrderType() when updateOrderType != null:
+        return updateOrderType(_that);
+      case UpdateOpenOrderType() when updateOpenOrderType != null:
+        return updateOpenOrderType(_that);
+      case UpdateLimitOrderPrice() when updateLimitOrderPrice != null:
+        return updateLimitOrderPrice(_that);
+      case UpdateCollateralAmountOfU() when updateCollateralAmountOfU != null:
+        return updateCollateralAmountOfU(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case UpdatePositionType() when updatePositionType != null:
+        return updatePositionType(_that);
+      case UpdateFeeMode() when updateFeeMode != null:
+        return updateFeeMode(_that);
+      case UpdateClosePositionSize() when updateClosePositionSize != null:
+        return updateClosePositionSize(_that);
+      case SetClosePositionSizeToMax() when setClosePositionSizeToMax != null:
+        return setClosePositionSizeToMax(_that);
+      case SubmitOpenOrder() when submitOpenOrder != null:
+        return submitOpenOrder(_that);
+      case SubmitCloseOrder() when submitCloseOrder != null:
+        return submitCloseOrder(_that);
+      case ChangeFavState() when changeFavState != null:
+        return changeFavState(_that);
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that);
+      case UpdateKLineGranularity() when updateKLineGranularity != null:
+        return updateKLineGranularity(_that);
+      case UpdateKLineMainIndicator() when updateKLineMainIndicator != null:
+        return updateKLineMainIndicator(_that);
+      case UpdateKLineSubIndicator() when updateKLineSubIndicator != null:
+        return updateKLineSubIndicator(_that);
+      case UpdateKLineCandlestickStyle()
+          when updateKLineCandlestickStyle != null:
+        return updateKLineCandlestickStyle(_that);
+      case ToggleShowOrderConfirm() when toggleShowOrderConfirm != null:
+        return toggleShowOrderConfirm(_that);
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm(_that);
+      case UpdateTradeFill() when updateTradeFill != null:
+        return updateTradeFill(_that);
+      case UpdateNewMaxLeverage() when updateNewMaxLeverage != null:
+        return updateNewMaxLeverage(_that);
+      case ToggleUseAutoSwitchToMaxLeverage()
+          when toggleUseAutoSwitchToMaxLeverage != null:
+        return toggleUseAutoSwitchToMaxLeverage(_that);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that);
+      case ToggleMaxLeverageChangeAlert()
+          when toggleMaxLeverageChangeAlert != null:
+        return toggleMaxLeverageChangeAlert(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String? pairId)? initialize,
+    TResult Function(String pairId, SingleTicker singleTicker)? updateTicker,
+    TResult Function(List<PositionItem> newPositions)? updatePositions,
+    TResult Function(UserAssets userAssets)? updateUserAssets,
+    TResult Function(String leverage)? updateLeverage,
+    TResult Function(PositionMode positionMode)? updatePositionMode,
+    TResult Function(TradeCollateralListItem collateral)? updateCollateralCoin,
+    TResult Function(OrderType orderType)? updateOrderType,
+    TResult Function(OpenOrderType openOrderType)? updateOpenOrderType,
+    TResult Function(String limitOrderPrice)? updateLimitOrderPrice,
+    TResult Function(String collateralAmountOfU)? updateCollateralAmountOfU,
+    TResult Function(TpSlType tpslType)? updateTpSlType,
+    TResult Function(String takeProfit)? updateTakeProfit,
+    TResult Function(String stopLoss)? updateStopLoss,
+    TResult Function(PositionType positionType)? updatePositionType,
+    TResult Function(FeeMode feeMode)? updateFeeMode,
+    TResult Function(String closePositionSize)? updateClosePositionSize,
+    TResult Function()? setClosePositionSizeToMax,
+    TResult Function(OrderWay orderWay)? submitOpenOrder,
+    TResult Function(OrderWay orderWay)? submitCloseOrder,
+    TResult Function()? changeFavState,
+    TResult Function(Map<String, CrossEquityItem> crossEquity)?
+        updateCrossEquity,
+    TResult Function(String value)? updateKLineGranularity,
+    TResult Function(IndicatorType? value)? updateKLineMainIndicator,
+    TResult Function(SubChartType? value)? updateKLineSubIndicator,
+    TResult Function(CandlestickStyleType? value)? updateKLineCandlestickStyle,
+    TResult Function()? toggleShowOrderConfirm,
+    TResult Function()? disableShowOrderConfirm,
+    TResult Function(TradeFillItem tradeFill)? updateTradeFill,
+    TResult Function(int currentMaxLeverage, int newMaxLeverage)?
+        updateNewMaxLeverage,
+    TResult Function()? toggleUseAutoSwitchToMaxLeverage,
+    TResult Function(String pairId)? updateCollateral,
+    TResult Function()? toggleMaxLeverageChangeAlert,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.pairId);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that.pairId, _that.singleTicker);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that.newPositions);
+      case UpdateUserAssets() when updateUserAssets != null:
+        return updateUserAssets(_that.userAssets);
+      case UpdateLeverage() when updateLeverage != null:
+        return updateLeverage(_that.leverage);
+      case UpdatePositionMode() when updatePositionMode != null:
+        return updatePositionMode(_that.positionMode);
+      case UpdateCollateralCoin() when updateCollateralCoin != null:
+        return updateCollateralCoin(_that.collateral);
+      case UpdateOrderType() when updateOrderType != null:
+        return updateOrderType(_that.orderType);
+      case UpdateOpenOrderType() when updateOpenOrderType != null:
+        return updateOpenOrderType(_that.openOrderType);
+      case UpdateLimitOrderPrice() when updateLimitOrderPrice != null:
+        return updateLimitOrderPrice(_that.limitOrderPrice);
+      case UpdateCollateralAmountOfU() when updateCollateralAmountOfU != null:
+        return updateCollateralAmountOfU(_that.collateralAmountOfU);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.tpslType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.stopLoss);
+      case UpdatePositionType() when updatePositionType != null:
+        return updatePositionType(_that.positionType);
+      case UpdateFeeMode() when updateFeeMode != null:
+        return updateFeeMode(_that.feeMode);
+      case UpdateClosePositionSize() when updateClosePositionSize != null:
+        return updateClosePositionSize(_that.closePositionSize);
+      case SetClosePositionSizeToMax() when setClosePositionSizeToMax != null:
+        return setClosePositionSizeToMax();
+      case SubmitOpenOrder() when submitOpenOrder != null:
+        return submitOpenOrder(_that.orderWay);
+      case SubmitCloseOrder() when submitCloseOrder != null:
+        return submitCloseOrder(_that.orderWay);
+      case ChangeFavState() when changeFavState != null:
+        return changeFavState();
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that.crossEquity);
+      case UpdateKLineGranularity() when updateKLineGranularity != null:
+        return updateKLineGranularity(_that.value);
+      case UpdateKLineMainIndicator() when updateKLineMainIndicator != null:
+        return updateKLineMainIndicator(_that.value);
+      case UpdateKLineSubIndicator() when updateKLineSubIndicator != null:
+        return updateKLineSubIndicator(_that.value);
+      case UpdateKLineCandlestickStyle()
+          when updateKLineCandlestickStyle != null:
+        return updateKLineCandlestickStyle(_that.value);
+      case ToggleShowOrderConfirm() when toggleShowOrderConfirm != null:
+        return toggleShowOrderConfirm();
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm();
+      case UpdateTradeFill() when updateTradeFill != null:
+        return updateTradeFill(_that.tradeFill);
+      case UpdateNewMaxLeverage() when updateNewMaxLeverage != null:
+        return updateNewMaxLeverage(
+            _that.currentMaxLeverage, _that.newMaxLeverage);
+      case ToggleUseAutoSwitchToMaxLeverage()
+          when toggleUseAutoSwitchToMaxLeverage != null:
+        return toggleUseAutoSwitchToMaxLeverage();
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that.pairId);
+      case ToggleMaxLeverageChangeAlert()
+          when toggleMaxLeverageChangeAlert != null:
+        return toggleMaxLeverageChangeAlert();
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(String? pairId) initialize,
+    required TResult Function(String pairId, SingleTicker singleTicker)
+        updateTicker,
+    required TResult Function(List<PositionItem> newPositions) updatePositions,
+    required TResult Function(UserAssets userAssets) updateUserAssets,
+    required TResult Function(String leverage) updateLeverage,
+    required TResult Function(PositionMode positionMode) updatePositionMode,
+    required TResult Function(TradeCollateralListItem collateral)
+        updateCollateralCoin,
+    required TResult Function(OrderType orderType) updateOrderType,
+    required TResult Function(OpenOrderType openOrderType) updateOpenOrderType,
+    required TResult Function(String limitOrderPrice) updateLimitOrderPrice,
+    required TResult Function(String collateralAmountOfU)
+        updateCollateralAmountOfU,
+    required TResult Function(TpSlType tpslType) updateTpSlType,
+    required TResult Function(String takeProfit) updateTakeProfit,
+    required TResult Function(String stopLoss) updateStopLoss,
+    required TResult Function(PositionType positionType) updatePositionType,
+    required TResult Function(FeeMode feeMode) updateFeeMode,
+    required TResult Function(String closePositionSize) updateClosePositionSize,
+    required TResult Function() setClosePositionSizeToMax,
+    required TResult Function(OrderWay orderWay) submitOpenOrder,
+    required TResult Function(OrderWay orderWay) submitCloseOrder,
+    required TResult Function() changeFavState,
+    required TResult Function(Map<String, CrossEquityItem> crossEquity)
+        updateCrossEquity,
+    required TResult Function(String value) updateKLineGranularity,
+    required TResult Function(IndicatorType? value) updateKLineMainIndicator,
+    required TResult Function(SubChartType? value) updateKLineSubIndicator,
+    required TResult Function(CandlestickStyleType? value)
+        updateKLineCandlestickStyle,
+    required TResult Function() toggleShowOrderConfirm,
+    required TResult Function() disableShowOrderConfirm,
+    required TResult Function(TradeFillItem tradeFill) updateTradeFill,
+    required TResult Function(int currentMaxLeverage, int newMaxLeverage)
+        updateNewMaxLeverage,
+    required TResult Function() toggleUseAutoSwitchToMaxLeverage,
+    required TResult Function(String pairId) updateCollateral,
+    required TResult Function() toggleMaxLeverageChangeAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that.pairId);
+      case UpdateTicker():
+        return updateTicker(_that.pairId, _that.singleTicker);
+      case UpdatePositions():
+        return updatePositions(_that.newPositions);
+      case UpdateUserAssets():
+        return updateUserAssets(_that.userAssets);
+      case UpdateLeverage():
+        return updateLeverage(_that.leverage);
+      case UpdatePositionMode():
+        return updatePositionMode(_that.positionMode);
+      case UpdateCollateralCoin():
+        return updateCollateralCoin(_that.collateral);
+      case UpdateOrderType():
+        return updateOrderType(_that.orderType);
+      case UpdateOpenOrderType():
+        return updateOpenOrderType(_that.openOrderType);
+      case UpdateLimitOrderPrice():
+        return updateLimitOrderPrice(_that.limitOrderPrice);
+      case UpdateCollateralAmountOfU():
+        return updateCollateralAmountOfU(_that.collateralAmountOfU);
+      case UpdateTpSlType():
+        return updateTpSlType(_that.tpslType);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that.takeProfit);
+      case UpdateStopLoss():
+        return updateStopLoss(_that.stopLoss);
+      case UpdatePositionType():
+        return updatePositionType(_that.positionType);
+      case UpdateFeeMode():
+        return updateFeeMode(_that.feeMode);
+      case UpdateClosePositionSize():
+        return updateClosePositionSize(_that.closePositionSize);
+      case SetClosePositionSizeToMax():
+        return setClosePositionSizeToMax();
+      case SubmitOpenOrder():
+        return submitOpenOrder(_that.orderWay);
+      case SubmitCloseOrder():
+        return submitCloseOrder(_that.orderWay);
+      case ChangeFavState():
+        return changeFavState();
+      case UpdateCrossEquity():
+        return updateCrossEquity(_that.crossEquity);
+      case UpdateKLineGranularity():
+        return updateKLineGranularity(_that.value);
+      case UpdateKLineMainIndicator():
+        return updateKLineMainIndicator(_that.value);
+      case UpdateKLineSubIndicator():
+        return updateKLineSubIndicator(_that.value);
+      case UpdateKLineCandlestickStyle():
+        return updateKLineCandlestickStyle(_that.value);
+      case ToggleShowOrderConfirm():
+        return toggleShowOrderConfirm();
+      case DisableShowOrderConfirm():
+        return disableShowOrderConfirm();
+      case UpdateTradeFill():
+        return updateTradeFill(_that.tradeFill);
+      case UpdateNewMaxLeverage():
+        return updateNewMaxLeverage(
+            _that.currentMaxLeverage, _that.newMaxLeverage);
+      case ToggleUseAutoSwitchToMaxLeverage():
+        return toggleUseAutoSwitchToMaxLeverage();
+      case UpdateCollateral():
+        return updateCollateral(_that.pairId);
+      case ToggleMaxLeverageChangeAlert():
+        return toggleMaxLeverageChangeAlert();
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String? pairId)? initialize,
+    TResult? Function(String pairId, SingleTicker singleTicker)? updateTicker,
+    TResult? Function(List<PositionItem> newPositions)? updatePositions,
+    TResult? Function(UserAssets userAssets)? updateUserAssets,
+    TResult? Function(String leverage)? updateLeverage,
+    TResult? Function(PositionMode positionMode)? updatePositionMode,
+    TResult? Function(TradeCollateralListItem collateral)? updateCollateralCoin,
+    TResult? Function(OrderType orderType)? updateOrderType,
+    TResult? Function(OpenOrderType openOrderType)? updateOpenOrderType,
+    TResult? Function(String limitOrderPrice)? updateLimitOrderPrice,
+    TResult? Function(String collateralAmountOfU)? updateCollateralAmountOfU,
+    TResult? Function(TpSlType tpslType)? updateTpSlType,
+    TResult? Function(String takeProfit)? updateTakeProfit,
+    TResult? Function(String stopLoss)? updateStopLoss,
+    TResult? Function(PositionType positionType)? updatePositionType,
+    TResult? Function(FeeMode feeMode)? updateFeeMode,
+    TResult? Function(String closePositionSize)? updateClosePositionSize,
+    TResult? Function()? setClosePositionSizeToMax,
+    TResult? Function(OrderWay orderWay)? submitOpenOrder,
+    TResult? Function(OrderWay orderWay)? submitCloseOrder,
+    TResult? Function()? changeFavState,
+    TResult? Function(Map<String, CrossEquityItem> crossEquity)?
+        updateCrossEquity,
+    TResult? Function(String value)? updateKLineGranularity,
+    TResult? Function(IndicatorType? value)? updateKLineMainIndicator,
+    TResult? Function(SubChartType? value)? updateKLineSubIndicator,
+    TResult? Function(CandlestickStyleType? value)? updateKLineCandlestickStyle,
+    TResult? Function()? toggleShowOrderConfirm,
+    TResult? Function()? disableShowOrderConfirm,
+    TResult? Function(TradeFillItem tradeFill)? updateTradeFill,
+    TResult? Function(int currentMaxLeverage, int newMaxLeverage)?
+        updateNewMaxLeverage,
+    TResult? Function()? toggleUseAutoSwitchToMaxLeverage,
+    TResult? Function(String pairId)? updateCollateral,
+    TResult? Function()? toggleMaxLeverageChangeAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.pairId);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that.pairId, _that.singleTicker);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that.newPositions);
+      case UpdateUserAssets() when updateUserAssets != null:
+        return updateUserAssets(_that.userAssets);
+      case UpdateLeverage() when updateLeverage != null:
+        return updateLeverage(_that.leverage);
+      case UpdatePositionMode() when updatePositionMode != null:
+        return updatePositionMode(_that.positionMode);
+      case UpdateCollateralCoin() when updateCollateralCoin != null:
+        return updateCollateralCoin(_that.collateral);
+      case UpdateOrderType() when updateOrderType != null:
+        return updateOrderType(_that.orderType);
+      case UpdateOpenOrderType() when updateOpenOrderType != null:
+        return updateOpenOrderType(_that.openOrderType);
+      case UpdateLimitOrderPrice() when updateLimitOrderPrice != null:
+        return updateLimitOrderPrice(_that.limitOrderPrice);
+      case UpdateCollateralAmountOfU() when updateCollateralAmountOfU != null:
+        return updateCollateralAmountOfU(_that.collateralAmountOfU);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.tpslType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.stopLoss);
+      case UpdatePositionType() when updatePositionType != null:
+        return updatePositionType(_that.positionType);
+      case UpdateFeeMode() when updateFeeMode != null:
+        return updateFeeMode(_that.feeMode);
+      case UpdateClosePositionSize() when updateClosePositionSize != null:
+        return updateClosePositionSize(_that.closePositionSize);
+      case SetClosePositionSizeToMax() when setClosePositionSizeToMax != null:
+        return setClosePositionSizeToMax();
+      case SubmitOpenOrder() when submitOpenOrder != null:
+        return submitOpenOrder(_that.orderWay);
+      case SubmitCloseOrder() when submitCloseOrder != null:
+        return submitCloseOrder(_that.orderWay);
+      case ChangeFavState() when changeFavState != null:
+        return changeFavState();
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that.crossEquity);
+      case UpdateKLineGranularity() when updateKLineGranularity != null:
+        return updateKLineGranularity(_that.value);
+      case UpdateKLineMainIndicator() when updateKLineMainIndicator != null:
+        return updateKLineMainIndicator(_that.value);
+      case UpdateKLineSubIndicator() when updateKLineSubIndicator != null:
+        return updateKLineSubIndicator(_that.value);
+      case UpdateKLineCandlestickStyle()
+          when updateKLineCandlestickStyle != null:
+        return updateKLineCandlestickStyle(_that.value);
+      case ToggleShowOrderConfirm() when toggleShowOrderConfirm != null:
+        return toggleShowOrderConfirm();
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm();
+      case UpdateTradeFill() when updateTradeFill != null:
+        return updateTradeFill(_that.tradeFill);
+      case UpdateNewMaxLeverage() when updateNewMaxLeverage != null:
+        return updateNewMaxLeverage(
+            _that.currentMaxLeverage, _that.newMaxLeverage);
+      case ToggleUseAutoSwitchToMaxLeverage()
+          when toggleUseAutoSwitchToMaxLeverage != null:
+        return toggleUseAutoSwitchToMaxLeverage();
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that.pairId);
+      case ToggleMaxLeverageChangeAlert()
+          when toggleMaxLeverageChangeAlert != null:
+        return toggleMaxLeverageChangeAlert();
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

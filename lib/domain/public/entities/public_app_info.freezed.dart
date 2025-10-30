@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -157,6 +156,214 @@ class _$PublicAppInfoCopyWithImpl<$Res>
           : iosAppStoreUrl // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [PublicAppInfo].
+extension PublicAppInfoPatterns on PublicAppInfo {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_PublicAppInfo value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PublicAppInfo() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_PublicAppInfo value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PublicAppInfo():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_PublicAppInfo value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PublicAppInfo() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'platform') int? platform,
+            @JsonKey(name: 'version_code') int? versionCode,
+            @JsonKey(name: 'version_name') String? versionName,
+            @JsonKey(name: 'version_description') String? versionDescription,
+            @JsonKey(name: 'is_force') int? isForce,
+            @JsonKey(name: 'download_apk_file_url') String? downloadApkFileUrl,
+            @JsonKey(name: 'apk_file_md5') String? apkFileMd5,
+            @JsonKey(name: 'ios_app_store_url') String? iosAppStoreUrl)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PublicAppInfo() when $default != null:
+        return $default(
+            _that.platform,
+            _that.versionCode,
+            _that.versionName,
+            _that.versionDescription,
+            _that.isForce,
+            _that.downloadApkFileUrl,
+            _that.apkFileMd5,
+            _that.iosAppStoreUrl);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'platform') int? platform,
+            @JsonKey(name: 'version_code') int? versionCode,
+            @JsonKey(name: 'version_name') String? versionName,
+            @JsonKey(name: 'version_description') String? versionDescription,
+            @JsonKey(name: 'is_force') int? isForce,
+            @JsonKey(name: 'download_apk_file_url') String? downloadApkFileUrl,
+            @JsonKey(name: 'apk_file_md5') String? apkFileMd5,
+            @JsonKey(name: 'ios_app_store_url') String? iosAppStoreUrl)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PublicAppInfo():
+        return $default(
+            _that.platform,
+            _that.versionCode,
+            _that.versionName,
+            _that.versionDescription,
+            _that.isForce,
+            _that.downloadApkFileUrl,
+            _that.apkFileMd5,
+            _that.iosAppStoreUrl);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'platform') int? platform,
+            @JsonKey(name: 'version_code') int? versionCode,
+            @JsonKey(name: 'version_name') String? versionName,
+            @JsonKey(name: 'version_description') String? versionDescription,
+            @JsonKey(name: 'is_force') int? isForce,
+            @JsonKey(name: 'download_apk_file_url') String? downloadApkFileUrl,
+            @JsonKey(name: 'apk_file_md5') String? apkFileMd5,
+            @JsonKey(name: 'ios_app_store_url') String? iosAppStoreUrl)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PublicAppInfo() when $default != null:
+        return $default(
+            _that.platform,
+            _that.versionCode,
+            _that.versionName,
+            _that.versionDescription,
+            _that.isForce,
+            _that.downloadApkFileUrl,
+            _that.apkFileMd5,
+            _that.iosAppStoreUrl);
+      case _:
+        return null;
+    }
   }
 }
 

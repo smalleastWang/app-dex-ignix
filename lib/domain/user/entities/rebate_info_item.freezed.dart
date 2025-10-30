@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -317,6 +316,292 @@ class _$RebateInfoItemCopyWithImpl<$Res>
     return $ReferralDataCopyWith<$Res>(_self.referralData!, (value) {
       return _then(_self.copyWith(referralData: value));
     });
+  }
+}
+
+/// Adds pattern-matching-related methods to [RebateInfoItem].
+extension RebateInfoItemPatterns on RebateInfoItem {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_RebateInfoItem value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _RebateInfoItem() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_RebateInfoItem value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateInfoItem():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_RebateInfoItem value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateInfoItem() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'referral_code') String? referralCode,
+            @JsonKey(name: 'referrer_id') String? referrerId,
+            @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
+            @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
+            @JsonKey(name: 'traders_referred') int? tradersReferred,
+            @JsonKey(name: 'my_teams') int? myTeams,
+            @JsonKey(name: 'total_earning') String? totalEarning,
+            @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
+            @JsonKey(name: 'split_rate') String? splitRate,
+            @JsonKey(name: 'split_amount') String? splitAmount,
+            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
+            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
+            @JsonKey(name: 'total_deposit') String? totalDeposit,
+            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
+            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
+            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
+            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
+            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
+            @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
+            @JsonKey(name: 'referral_data') ReferralData? referralData)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _RebateInfoItem() when $default != null:
+        return $default(
+            _that.accountId,
+            _that.referralCode,
+            _that.referrerId,
+            _that.rebateAgentLevel,
+            _that.rebateAgent0,
+            _that.tradersReferred,
+            _that.myTeams,
+            _that.totalEarning,
+            _that.myPoolTvl,
+            _that.splitRate,
+            _that.splitAmount,
+            _that.rebateRateFlat,
+            _that.rebateRateShare,
+            _that.totalDeposit,
+            _that.totalFlatFee,
+            _that.totalVolumeFlat,
+            _that.totalVolumeShare,
+            _that.totalProfitShare,
+            _that.totalRebateFlat,
+            _that.totalRebateShare,
+            _that.referralData);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'referral_code') String? referralCode,
+            @JsonKey(name: 'referrer_id') String? referrerId,
+            @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
+            @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
+            @JsonKey(name: 'traders_referred') int? tradersReferred,
+            @JsonKey(name: 'my_teams') int? myTeams,
+            @JsonKey(name: 'total_earning') String? totalEarning,
+            @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
+            @JsonKey(name: 'split_rate') String? splitRate,
+            @JsonKey(name: 'split_amount') String? splitAmount,
+            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
+            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
+            @JsonKey(name: 'total_deposit') String? totalDeposit,
+            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
+            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
+            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
+            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
+            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
+            @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
+            @JsonKey(name: 'referral_data') ReferralData? referralData)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateInfoItem():
+        return $default(
+            _that.accountId,
+            _that.referralCode,
+            _that.referrerId,
+            _that.rebateAgentLevel,
+            _that.rebateAgent0,
+            _that.tradersReferred,
+            _that.myTeams,
+            _that.totalEarning,
+            _that.myPoolTvl,
+            _that.splitRate,
+            _that.splitAmount,
+            _that.rebateRateFlat,
+            _that.rebateRateShare,
+            _that.totalDeposit,
+            _that.totalFlatFee,
+            _that.totalVolumeFlat,
+            _that.totalVolumeShare,
+            _that.totalProfitShare,
+            _that.totalRebateFlat,
+            _that.totalRebateShare,
+            _that.referralData);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'referral_code') String? referralCode,
+            @JsonKey(name: 'referrer_id') String? referrerId,
+            @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
+            @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
+            @JsonKey(name: 'traders_referred') int? tradersReferred,
+            @JsonKey(name: 'my_teams') int? myTeams,
+            @JsonKey(name: 'total_earning') String? totalEarning,
+            @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
+            @JsonKey(name: 'split_rate') String? splitRate,
+            @JsonKey(name: 'split_amount') String? splitAmount,
+            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
+            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
+            @JsonKey(name: 'total_deposit') String? totalDeposit,
+            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
+            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
+            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
+            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
+            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
+            @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
+            @JsonKey(name: 'referral_data') ReferralData? referralData)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateInfoItem() when $default != null:
+        return $default(
+            _that.accountId,
+            _that.referralCode,
+            _that.referrerId,
+            _that.rebateAgentLevel,
+            _that.rebateAgent0,
+            _that.tradersReferred,
+            _that.myTeams,
+            _that.totalEarning,
+            _that.myPoolTvl,
+            _that.splitRate,
+            _that.splitAmount,
+            _that.rebateRateFlat,
+            _that.rebateRateShare,
+            _that.totalDeposit,
+            _that.totalFlatFee,
+            _that.totalVolumeFlat,
+            _that.totalVolumeShare,
+            _that.totalProfitShare,
+            _that.totalRebateFlat,
+            _that.totalRebateShare,
+            _that.referralData);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -858,6 +1143,232 @@ class _$ReferralDataCopyWithImpl<$Res> implements $ReferralDataCopyWith<$Res> {
           : totalRebateShare // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [ReferralData].
+extension ReferralDataPatterns on ReferralData {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_ReferralData value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ReferralData() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_ReferralData value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ReferralData():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_ReferralData value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ReferralData() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'split_rate') String? splitRate,
+            @JsonKey(name: 'split_amount') String? splitAmount,
+            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
+            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
+            @JsonKey(name: 'total_deposit') String? totalDeposit,
+            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
+            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
+            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
+            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
+            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
+            @JsonKey(name: 'total_rebate_share') String? totalRebateShare)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ReferralData() when $default != null:
+        return $default(
+            _that.splitRate,
+            _that.splitAmount,
+            _that.rebateRateFlat,
+            _that.rebateRateShare,
+            _that.totalDeposit,
+            _that.totalFlatFee,
+            _that.totalVolumeFlat,
+            _that.totalVolumeShare,
+            _that.totalProfitShare,
+            _that.totalRebateFlat,
+            _that.totalRebateShare);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'split_rate') String? splitRate,
+            @JsonKey(name: 'split_amount') String? splitAmount,
+            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
+            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
+            @JsonKey(name: 'total_deposit') String? totalDeposit,
+            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
+            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
+            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
+            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
+            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
+            @JsonKey(name: 'total_rebate_share') String? totalRebateShare)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ReferralData():
+        return $default(
+            _that.splitRate,
+            _that.splitAmount,
+            _that.rebateRateFlat,
+            _that.rebateRateShare,
+            _that.totalDeposit,
+            _that.totalFlatFee,
+            _that.totalVolumeFlat,
+            _that.totalVolumeShare,
+            _that.totalProfitShare,
+            _that.totalRebateFlat,
+            _that.totalRebateShare);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'split_rate') String? splitRate,
+            @JsonKey(name: 'split_amount') String? splitAmount,
+            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
+            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
+            @JsonKey(name: 'total_deposit') String? totalDeposit,
+            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
+            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
+            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
+            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
+            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
+            @JsonKey(name: 'total_rebate_share') String? totalRebateShare)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ReferralData() when $default != null:
+        return $default(
+            _that.splitRate,
+            _that.splitAmount,
+            _that.rebateRateFlat,
+            _that.rebateRateShare,
+            _that.totalDeposit,
+            _that.totalFlatFee,
+            _that.totalVolumeFlat,
+            _that.totalVolumeShare,
+            _that.totalProfitShare,
+            _that.totalRebateFlat,
+            _that.totalRebateShare);
+      case _:
+        return null;
+    }
   }
 }
 

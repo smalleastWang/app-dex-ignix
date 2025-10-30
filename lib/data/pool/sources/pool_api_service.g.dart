@@ -6,7 +6,7 @@ part of 'pool_api_service.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations,unused_element_parameter
 
 class _PoolApiService implements PoolApiService {
   _PoolApiService(this._dio, {this.baseUrl, this.errorLogger});
@@ -139,9 +139,7 @@ class _PoolApiService implements PoolApiService {
         (json) => json is List<dynamic>
             ? json
                 .map<CollateralListItem>(
-                  (i) => CollateralListItem.fromJson(
-                    i as Map<String, dynamic>,
-                  ),
+                  (i) => CollateralListItem.fromJson(i as Map<String, dynamic>),
                 )
                 .toList()
             : List.empty(),

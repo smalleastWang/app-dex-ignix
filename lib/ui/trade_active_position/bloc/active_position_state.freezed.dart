@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -111,6 +110,172 @@ class _$ActivePositionStateCopyWithImpl<$Res>
     return $MessageCopyWith<$Res>(_self.message!, (value) {
       return _then(_self.copyWith(message: value));
     });
+  }
+}
+
+/// Adds pattern-matching-related methods to [ActivePositionState].
+extension ActivePositionStatePatterns on ActivePositionState {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_ActivePositionState value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ActivePositionState() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_ActivePositionState value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ActivePositionState():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_ActivePositionState value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ActivePositionState() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(List<PositionItemWrap> positions,
+            bool isShowCloseOrderConfirm, Message? message)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ActivePositionState() when $default != null:
+        return $default(
+            _that.positions, _that.isShowCloseOrderConfirm, _that.message);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(List<PositionItemWrap> positions,
+            bool isShowCloseOrderConfirm, Message? message)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ActivePositionState():
+        return $default(
+            _that.positions, _that.isShowCloseOrderConfirm, _that.message);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(List<PositionItemWrap> positions,
+            bool isShowCloseOrderConfirm, Message? message)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ActivePositionState() when $default != null:
+        return $default(
+            _that.positions, _that.isShowCloseOrderConfirm, _that.message);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -425,6 +590,226 @@ class _$PositionItemWrapCopyWithImpl<$Res>
         _self.calculatedPositionParams, (value) {
       return _then(_self.copyWith(calculatedPositionParams: value));
     });
+  }
+}
+
+/// Adds pattern-matching-related methods to [PositionItemWrap].
+extension PositionItemWrapPatterns on PositionItemWrap {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_PositionItemWrap value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItemWrap() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_PositionItemWrap value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItemWrap():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_PositionItemWrap value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItemWrap() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            PositionItem position,
+            String roi,
+            String pnl,
+            String indexPrice,
+            String im,
+            String decimal,
+            String? positionMmr,
+            UserEnterPositionParams userEnterPositionParams,
+            CalculatedPositionParams calculatedPositionParams,
+            bool isExecuting)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItemWrap() when $default != null:
+        return $default(
+            _that.position,
+            _that.roi,
+            _that.pnl,
+            _that.indexPrice,
+            _that.im,
+            _that.decimal,
+            _that.positionMmr,
+            _that.userEnterPositionParams,
+            _that.calculatedPositionParams,
+            _that.isExecuting);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            PositionItem position,
+            String roi,
+            String pnl,
+            String indexPrice,
+            String im,
+            String decimal,
+            String? positionMmr,
+            UserEnterPositionParams userEnterPositionParams,
+            CalculatedPositionParams calculatedPositionParams,
+            bool isExecuting)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItemWrap():
+        return $default(
+            _that.position,
+            _that.roi,
+            _that.pnl,
+            _that.indexPrice,
+            _that.im,
+            _that.decimal,
+            _that.positionMmr,
+            _that.userEnterPositionParams,
+            _that.calculatedPositionParams,
+            _that.isExecuting);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            PositionItem position,
+            String roi,
+            String pnl,
+            String indexPrice,
+            String im,
+            String decimal,
+            String? positionMmr,
+            UserEnterPositionParams userEnterPositionParams,
+            CalculatedPositionParams calculatedPositionParams,
+            bool isExecuting)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItemWrap() when $default != null:
+        return $default(
+            _that.position,
+            _that.roi,
+            _that.pnl,
+            _that.indexPrice,
+            _that.im,
+            _that.decimal,
+            _that.positionMmr,
+            _that.userEnterPositionParams,
+            _that.calculatedPositionParams,
+            _that.isExecuting);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -765,6 +1150,208 @@ class _$UserEnterPositionParamsCopyWithImpl<$Res>
   }
 }
 
+/// Adds pattern-matching-related methods to [UserEnterPositionParams].
+extension UserEnterPositionParamsPatterns on UserEnterPositionParams {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_UserEnterPositionParams value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UserEnterPositionParams() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_UserEnterPositionParams value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserEnterPositionParams():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_UserEnterPositionParams value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserEnterPositionParams() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            int leverage,
+            TpSlType tpslType,
+            String takeProfit,
+            String stopLoss,
+            String addCollateral,
+            String removeCollateral,
+            String targetPositionSize)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UserEnterPositionParams() when $default != null:
+        return $default(
+            _that.leverage,
+            _that.tpslType,
+            _that.takeProfit,
+            _that.stopLoss,
+            _that.addCollateral,
+            _that.removeCollateral,
+            _that.targetPositionSize);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            int leverage,
+            TpSlType tpslType,
+            String takeProfit,
+            String stopLoss,
+            String addCollateral,
+            String removeCollateral,
+            String targetPositionSize)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserEnterPositionParams():
+        return $default(
+            _that.leverage,
+            _that.tpslType,
+            _that.takeProfit,
+            _that.stopLoss,
+            _that.addCollateral,
+            _that.removeCollateral,
+            _that.targetPositionSize);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            int leverage,
+            TpSlType tpslType,
+            String takeProfit,
+            String stopLoss,
+            String addCollateral,
+            String removeCollateral,
+            String targetPositionSize)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserEnterPositionParams() when $default != null:
+        return $default(
+            _that.leverage,
+            _that.tpslType,
+            _that.takeProfit,
+            _that.stopLoss,
+            _that.addCollateral,
+            _that.removeCollateral,
+            _that.targetPositionSize);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 
 class _UserEnterPositionParams implements UserEnterPositionParams {
@@ -1007,6 +1594,172 @@ class _$CalculatedPositionParamsCopyWithImpl<$Res>
           : newLeverage // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [CalculatedPositionParams].
+extension CalculatedPositionParamsPatterns on CalculatedPositionParams {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_CalculatedPositionParams value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CalculatedPositionParams() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_CalculatedPositionParams value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CalculatedPositionParams():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_CalculatedPositionParams value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CalculatedPositionParams() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(String? tpPnl, String? slPnl, String? tpPrice,
+            String? slPrice, String? newCollateral, String? newLeverage)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CalculatedPositionParams() when $default != null:
+        return $default(_that.tpPnl, _that.slPnl, _that.tpPrice, _that.slPrice,
+            _that.newCollateral, _that.newLeverage);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(String? tpPnl, String? slPnl, String? tpPrice,
+            String? slPrice, String? newCollateral, String? newLeverage)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CalculatedPositionParams():
+        return $default(_that.tpPnl, _that.slPnl, _that.tpPrice, _that.slPrice,
+            _that.newCollateral, _that.newLeverage);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(String? tpPnl, String? slPnl, String? tpPrice,
+            String? slPrice, String? newCollateral, String? newLeverage)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CalculatedPositionParams() when $default != null:
+        return $default(_that.tpPnl, _that.slPnl, _that.tpPrice, _that.slPrice,
+            _that.newCollateral, _that.newLeverage);
+      case _:
+        return null;
+    }
   }
 }
 

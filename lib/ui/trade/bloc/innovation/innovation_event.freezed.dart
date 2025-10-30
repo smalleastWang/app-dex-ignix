@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,226 @@ mixin _$InnovationEvent {
 class $InnovationEventCopyWith<$Res> {
   $InnovationEventCopyWith(
       InnovationEvent _, $Res Function(InnovationEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [InnovationEvent].
+extension InnovationEventPatterns on InnovationEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(ToggleDontShowAgainAlert value)? toggleDontShowAgainAlert,
+    TResult Function(ColseDontShowAgainAlert value)? closeDontShowAgainAlert,
+    TResult Function(ConfirmDontShowAgainAlert value)?
+        confirmDontShowAgainAlert,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case ToggleDontShowAgainAlert() when toggleDontShowAgainAlert != null:
+        return toggleDontShowAgainAlert(_that);
+      case ColseDontShowAgainAlert() when closeDontShowAgainAlert != null:
+        return closeDontShowAgainAlert(_that);
+      case ConfirmDontShowAgainAlert() when confirmDontShowAgainAlert != null:
+        return confirmDontShowAgainAlert(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(ToggleDontShowAgainAlert value)
+        toggleDontShowAgainAlert,
+    required TResult Function(ColseDontShowAgainAlert value)
+        closeDontShowAgainAlert,
+    required TResult Function(ConfirmDontShowAgainAlert value)
+        confirmDontShowAgainAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case ToggleDontShowAgainAlert():
+        return toggleDontShowAgainAlert(_that);
+      case ColseDontShowAgainAlert():
+        return closeDontShowAgainAlert(_that);
+      case ConfirmDontShowAgainAlert():
+        return confirmDontShowAgainAlert(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(ToggleDontShowAgainAlert value)? toggleDontShowAgainAlert,
+    TResult? Function(ColseDontShowAgainAlert value)? closeDontShowAgainAlert,
+    TResult? Function(ConfirmDontShowAgainAlert value)?
+        confirmDontShowAgainAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case ToggleDontShowAgainAlert() when toggleDontShowAgainAlert != null:
+        return toggleDontShowAgainAlert(_that);
+      case ColseDontShowAgainAlert() when closeDontShowAgainAlert != null:
+        return closeDontShowAgainAlert(_that);
+      case ConfirmDontShowAgainAlert() when confirmDontShowAgainAlert != null:
+        return confirmDontShowAgainAlert(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String? pairId, BuildContext? context, bool? isSheet)?
+        initialize,
+    TResult Function()? toggleDontShowAgainAlert,
+    TResult Function()? closeDontShowAgainAlert,
+    TResult Function()? confirmDontShowAgainAlert,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.pairId, _that.context, _that.isSheet);
+      case ToggleDontShowAgainAlert() when toggleDontShowAgainAlert != null:
+        return toggleDontShowAgainAlert();
+      case ColseDontShowAgainAlert() when closeDontShowAgainAlert != null:
+        return closeDontShowAgainAlert();
+      case ConfirmDontShowAgainAlert() when confirmDontShowAgainAlert != null:
+        return confirmDontShowAgainAlert();
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(
+            String? pairId, BuildContext? context, bool? isSheet)
+        initialize,
+    required TResult Function() toggleDontShowAgainAlert,
+    required TResult Function() closeDontShowAgainAlert,
+    required TResult Function() confirmDontShowAgainAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that.pairId, _that.context, _that.isSheet);
+      case ToggleDontShowAgainAlert():
+        return toggleDontShowAgainAlert();
+      case ColseDontShowAgainAlert():
+        return closeDontShowAgainAlert();
+      case ConfirmDontShowAgainAlert():
+        return confirmDontShowAgainAlert();
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String? pairId, BuildContext? context, bool? isSheet)?
+        initialize,
+    TResult? Function()? toggleDontShowAgainAlert,
+    TResult? Function()? closeDontShowAgainAlert,
+    TResult? Function()? confirmDontShowAgainAlert,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.pairId, _that.context, _that.isSheet);
+      case ToggleDontShowAgainAlert() when toggleDontShowAgainAlert != null:
+        return toggleDontShowAgainAlert();
+      case ColseDontShowAgainAlert() when closeDontShowAgainAlert != null:
+        return closeDontShowAgainAlert();
+      case ConfirmDontShowAgainAlert() when confirmDontShowAgainAlert != null:
+        return confirmDontShowAgainAlert();
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

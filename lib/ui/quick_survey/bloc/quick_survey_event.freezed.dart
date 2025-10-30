@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,253 @@ mixin _$QuickSurveyEvent {
 class $QuickSurveyEventCopyWith<$Res> {
   $QuickSurveyEventCopyWith(
       QuickSurveyEvent _, $Res Function(QuickSurveyEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [QuickSurveyEvent].
+extension QuickSurveyEventPatterns on QuickSurveyEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(InitializeQuickSurvey value)? initialize,
+    TResult Function(ValidateQ1 value)? validateQ1,
+    TResult Function(ValidateQ2 value)? validateQ2,
+    TResult Function(ValidateQ3 value)? validateQ3,
+    TResult Function(Validate value)? validate,
+    TResult Function(Submit value)? submit,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeQuickSurvey() when initialize != null:
+        return initialize(_that);
+      case ValidateQ1() when validateQ1 != null:
+        return validateQ1(_that);
+      case ValidateQ2() when validateQ2 != null:
+        return validateQ2(_that);
+      case ValidateQ3() when validateQ3 != null:
+        return validateQ3(_that);
+      case Validate() when validate != null:
+        return validate(_that);
+      case Submit() when submit != null:
+        return submit(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(InitializeQuickSurvey value) initialize,
+    required TResult Function(ValidateQ1 value) validateQ1,
+    required TResult Function(ValidateQ2 value) validateQ2,
+    required TResult Function(ValidateQ3 value) validateQ3,
+    required TResult Function(Validate value) validate,
+    required TResult Function(Submit value) submit,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeQuickSurvey():
+        return initialize(_that);
+      case ValidateQ1():
+        return validateQ1(_that);
+      case ValidateQ2():
+        return validateQ2(_that);
+      case ValidateQ3():
+        return validateQ3(_that);
+      case Validate():
+        return validate(_that);
+      case Submit():
+        return submit(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(InitializeQuickSurvey value)? initialize,
+    TResult? Function(ValidateQ1 value)? validateQ1,
+    TResult? Function(ValidateQ2 value)? validateQ2,
+    TResult? Function(ValidateQ3 value)? validateQ3,
+    TResult? Function(Validate value)? validate,
+    TResult? Function(Submit value)? submit,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeQuickSurvey() when initialize != null:
+        return initialize(_that);
+      case ValidateQ1() when validateQ1 != null:
+        return validateQ1(_that);
+      case ValidateQ2() when validateQ2 != null:
+        return validateQ2(_that);
+      case ValidateQ3() when validateQ3 != null:
+        return validateQ3(_that);
+      case Validate() when validate != null:
+        return validate(_that);
+      case Submit() when submit != null:
+        return submit(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initialize,
+    TResult Function(String q1, String? other)? validateQ1,
+    TResult Function(String q2)? validateQ2,
+    TResult Function(String q3)? validateQ3,
+    TResult Function()? validate,
+    TResult Function()? submit,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeQuickSurvey() when initialize != null:
+        return initialize();
+      case ValidateQ1() when validateQ1 != null:
+        return validateQ1(_that.q1, _that.other);
+      case ValidateQ2() when validateQ2 != null:
+        return validateQ2(_that.q2);
+      case ValidateQ3() when validateQ3 != null:
+        return validateQ3(_that.q3);
+      case Validate() when validate != null:
+        return validate();
+      case Submit() when submit != null:
+        return submit();
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initialize,
+    required TResult Function(String q1, String? other) validateQ1,
+    required TResult Function(String q2) validateQ2,
+    required TResult Function(String q3) validateQ3,
+    required TResult Function() validate,
+    required TResult Function() submit,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeQuickSurvey():
+        return initialize();
+      case ValidateQ1():
+        return validateQ1(_that.q1, _that.other);
+      case ValidateQ2():
+        return validateQ2(_that.q2);
+      case ValidateQ3():
+        return validateQ3(_that.q3);
+      case Validate():
+        return validate();
+      case Submit():
+        return submit();
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initialize,
+    TResult? Function(String q1, String? other)? validateQ1,
+    TResult? Function(String q2)? validateQ2,
+    TResult? Function(String q3)? validateQ3,
+    TResult? Function()? validate,
+    TResult? Function()? submit,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case InitializeQuickSurvey() when initialize != null:
+        return initialize();
+      case ValidateQ1() when validateQ1 != null:
+        return validateQ1(_that.q1, _that.other);
+      case ValidateQ2() when validateQ2 != null:
+        return validateQ2(_that.q2);
+      case ValidateQ3() when validateQ3 != null:
+        return validateQ3(_that.q3);
+      case Validate() when validate != null:
+        return validate();
+      case Submit() when submit != null:
+        return submit();
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

@@ -6,7 +6,7 @@ part of 'user_api_service.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations,unused_element_parameter
 
 class _UserApiService implements UserApiService {
   _UserApiService(this._dio, {this.baseUrl, this.errorLogger});
@@ -219,9 +219,7 @@ class _UserApiService implements UserApiService {
           (json) => json is List<dynamic>
               ? json
                   .map<TradeHistoryItem>(
-                    (i) => TradeHistoryItem.fromJson(
-                      i as Map<String, dynamic>,
-                    ),
+                    (i) => TradeHistoryItem.fromJson(i as Map<String, dynamic>),
                   )
                   .toList()
               : List.empty(),
@@ -557,7 +555,9 @@ class _UserApiService implements UserApiService {
             queryParameters: queryParameters,
             data: _data,
           )
-          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
+          .copyWith(
+            baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl),
+          ),
     );
     final _result = await _dio.fetch<Map<String, dynamic>>(_options);
     late BaseResponse<BaseListResponse<List<TransactionHistoryItem>>> _value;
@@ -1029,7 +1029,9 @@ class _UserApiService implements UserApiService {
             queryParameters: queryParameters,
             data: _data,
           )
-          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
+          .copyWith(
+            baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl),
+          ),
     );
     final _result = await _dio.fetch<Map<String, dynamic>>(_options);
     late BaseResponse<BaseListResponse<List<PositionHistoryItem>>> _value;

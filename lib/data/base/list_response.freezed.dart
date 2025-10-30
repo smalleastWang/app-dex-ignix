@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -143,6 +142,190 @@ class _$ListResponseCopyWithImpl<T, $Res>
           : totalFeeSaved // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [ListResponse].
+extension ListResponsePatterns<T> on ListResponse<T> {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_ListResponse<T> value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ListResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_ListResponse<T> value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ListResponse():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_ListResponse<T> value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ListResponse() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'page_size') int? pageSize,
+            @JsonKey(name: 'page_num') int? pageNum,
+            @JsonKey(name: 'count') int? count,
+            @JsonKey(name: 'page_count') int? pageCount,
+            @JsonKey(name: 'data') List<T>? data,
+            @JsonKey(name: 'list') List<T>? list,
+            @JsonKey(name: 'total_fee_saved') String? totalFeeSaved)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ListResponse() when $default != null:
+        return $default(_that.pageSize, _that.pageNum, _that.count,
+            _that.pageCount, _that.data, _that.list, _that.totalFeeSaved);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'page_size') int? pageSize,
+            @JsonKey(name: 'page_num') int? pageNum,
+            @JsonKey(name: 'count') int? count,
+            @JsonKey(name: 'page_count') int? pageCount,
+            @JsonKey(name: 'data') List<T>? data,
+            @JsonKey(name: 'list') List<T>? list,
+            @JsonKey(name: 'total_fee_saved') String? totalFeeSaved)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ListResponse():
+        return $default(_that.pageSize, _that.pageNum, _that.count,
+            _that.pageCount, _that.data, _that.list, _that.totalFeeSaved);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'page_size') int? pageSize,
+            @JsonKey(name: 'page_num') int? pageNum,
+            @JsonKey(name: 'count') int? count,
+            @JsonKey(name: 'page_count') int? pageCount,
+            @JsonKey(name: 'data') List<T>? data,
+            @JsonKey(name: 'list') List<T>? list,
+            @JsonKey(name: 'total_fee_saved') String? totalFeeSaved)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ListResponse() when $default != null:
+        return $default(_that.pageSize, _that.pageNum, _that.count,
+            _that.pageCount, _that.data, _that.list, _that.totalFeeSaved);
+      case _:
+        return null;
+    }
   }
 }
 

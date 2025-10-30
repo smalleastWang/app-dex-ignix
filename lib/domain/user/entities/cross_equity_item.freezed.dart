@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -158,6 +157,214 @@ class _$CrossEquityItemCopyWithImpl<$Res>
           : isolatedAvailable // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [CrossEquityItem].
+extension CrossEquityItemPatterns on CrossEquityItem {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_CrossEquityItem value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CrossEquityItem() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_CrossEquityItem value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossEquityItem():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_CrossEquityItem value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossEquityItem() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'cross_equity') String? crossEquity,
+            @JsonKey(name: 'cross_leverage') String? crossLeverage,
+            @JsonKey(name: 'cross_unpnl') String? crossUnpnl,
+            @JsonKey(name: 'cross_health') String? crossHealth,
+            @JsonKey(name: 'cross_prices') List<CrossPrices>? crossPrices,
+            @JsonKey(name: 'cross_available') String? crossAvailable,
+            @JsonKey(name: 'isolated_available') String? isolatedAvailable)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CrossEquityItem() when $default != null:
+        return $default(
+            _that.coinCode,
+            _that.crossEquity,
+            _that.crossLeverage,
+            _that.crossUnpnl,
+            _that.crossHealth,
+            _that.crossPrices,
+            _that.crossAvailable,
+            _that.isolatedAvailable);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'cross_equity') String? crossEquity,
+            @JsonKey(name: 'cross_leverage') String? crossLeverage,
+            @JsonKey(name: 'cross_unpnl') String? crossUnpnl,
+            @JsonKey(name: 'cross_health') String? crossHealth,
+            @JsonKey(name: 'cross_prices') List<CrossPrices>? crossPrices,
+            @JsonKey(name: 'cross_available') String? crossAvailable,
+            @JsonKey(name: 'isolated_available') String? isolatedAvailable)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossEquityItem():
+        return $default(
+            _that.coinCode,
+            _that.crossEquity,
+            _that.crossLeverage,
+            _that.crossUnpnl,
+            _that.crossHealth,
+            _that.crossPrices,
+            _that.crossAvailable,
+            _that.isolatedAvailable);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'cross_equity') String? crossEquity,
+            @JsonKey(name: 'cross_leverage') String? crossLeverage,
+            @JsonKey(name: 'cross_unpnl') String? crossUnpnl,
+            @JsonKey(name: 'cross_health') String? crossHealth,
+            @JsonKey(name: 'cross_prices') List<CrossPrices>? crossPrices,
+            @JsonKey(name: 'cross_available') String? crossAvailable,
+            @JsonKey(name: 'isolated_available') String? isolatedAvailable)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossEquityItem() when $default != null:
+        return $default(
+            _that.coinCode,
+            _that.crossEquity,
+            _that.crossLeverage,
+            _that.crossUnpnl,
+            _that.crossHealth,
+            _that.crossPrices,
+            _that.crossAvailable,
+            _that.isolatedAvailable);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -467,6 +674,190 @@ class _$CrossPricesCopyWithImpl<$Res> implements $CrossPricesCopyWith<$Res> {
           : unpnlUsd // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [CrossPrices].
+extension CrossPricesPatterns on CrossPrices {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_CrossPrices value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CrossPrices() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_CrossPrices value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossPrices():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_CrossPrices value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossPrices() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'liq_price') String? liqPrice,
+            @JsonKey(name: 'bkpt_price') String? bkptPrice,
+            @JsonKey(name: 'margin_type') int? marginType,
+            @JsonKey(name: 'mmr') String? mmr,
+            @JsonKey(name: 'unpnl') String? unpnl,
+            @JsonKey(name: 'unpnlUsd') String? unpnlUsd)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CrossPrices() when $default != null:
+        return $default(_that.id, _that.liqPrice, _that.bkptPrice,
+            _that.marginType, _that.mmr, _that.unpnl, _that.unpnlUsd);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'liq_price') String? liqPrice,
+            @JsonKey(name: 'bkpt_price') String? bkptPrice,
+            @JsonKey(name: 'margin_type') int? marginType,
+            @JsonKey(name: 'mmr') String? mmr,
+            @JsonKey(name: 'unpnl') String? unpnl,
+            @JsonKey(name: 'unpnlUsd') String? unpnlUsd)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossPrices():
+        return $default(_that.id, _that.liqPrice, _that.bkptPrice,
+            _that.marginType, _that.mmr, _that.unpnl, _that.unpnlUsd);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'liq_price') String? liqPrice,
+            @JsonKey(name: 'bkpt_price') String? bkptPrice,
+            @JsonKey(name: 'margin_type') int? marginType,
+            @JsonKey(name: 'mmr') String? mmr,
+            @JsonKey(name: 'unpnl') String? unpnl,
+            @JsonKey(name: 'unpnlUsd') String? unpnlUsd)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossPrices() when $default != null:
+        return $default(_that.id, _that.liqPrice, _that.bkptPrice,
+            _that.marginType, _that.mmr, _that.unpnl, _that.unpnlUsd);
+      case _:
+        return null;
+    }
   }
 }
 

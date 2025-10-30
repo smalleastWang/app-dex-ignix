@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -33,6 +32,382 @@ mixin _$OpenOrderEvent {
 /// @nodoc
 class $OpenOrderEventCopyWith<$Res> {
   $OpenOrderEventCopyWith(OpenOrderEvent _, $Res Function(OpenOrderEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [OpenOrderEvent].
+extension OpenOrderEventPatterns on OpenOrderEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initial value)? initial,
+    TResult Function(UpdateOpenOrders value)? updateOpenOrders,
+    TResult Function(UpdatePairPrice value)? updatePairPrice,
+    TResult Function(Cancel value)? cancel,
+    TResult Function(UpdatePrice value)? updatePrice,
+    TResult Function(UpdateTpSlType value)? updateTpSlType,
+    TResult Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult Function(UpdateStopLoss value)? updateStopLoss,
+    TResult Function(Clear value)? clear,
+    TResult Function(SubmitTpSl value)? submitTpSl,
+    TResult Function(SubmitAdjustPrice value)? submitAdjustPrice,
+    TResult Function(CloseOpenOrder value)? closeOpenOrder,
+    TResult Function(ResetTpsl value)? resetTpsl,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial(_that);
+      case UpdateOpenOrders() when updateOpenOrders != null:
+        return updateOpenOrders(_that);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that);
+      case Cancel() when cancel != null:
+        return cancel(_that);
+      case UpdatePrice() when updatePrice != null:
+        return updatePrice(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case Clear() when clear != null:
+        return clear(_that);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that);
+      case SubmitAdjustPrice() when submitAdjustPrice != null:
+        return submitAdjustPrice(_that);
+      case CloseOpenOrder() when closeOpenOrder != null:
+        return closeOpenOrder(_that);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initial value) initial,
+    required TResult Function(UpdateOpenOrders value) updateOpenOrders,
+    required TResult Function(UpdatePairPrice value) updatePairPrice,
+    required TResult Function(Cancel value) cancel,
+    required TResult Function(UpdatePrice value) updatePrice,
+    required TResult Function(UpdateTpSlType value) updateTpSlType,
+    required TResult Function(UpdateTakeProfit value) updateTakeProfit,
+    required TResult Function(UpdateStopLoss value) updateStopLoss,
+    required TResult Function(Clear value) clear,
+    required TResult Function(SubmitTpSl value) submitTpSl,
+    required TResult Function(SubmitAdjustPrice value) submitAdjustPrice,
+    required TResult Function(CloseOpenOrder value) closeOpenOrder,
+    required TResult Function(ResetTpsl value) resetTpsl,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial():
+        return initial(_that);
+      case UpdateOpenOrders():
+        return updateOpenOrders(_that);
+      case UpdatePairPrice():
+        return updatePairPrice(_that);
+      case Cancel():
+        return cancel(_that);
+      case UpdatePrice():
+        return updatePrice(_that);
+      case UpdateTpSlType():
+        return updateTpSlType(_that);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that);
+      case UpdateStopLoss():
+        return updateStopLoss(_that);
+      case Clear():
+        return clear(_that);
+      case SubmitTpSl():
+        return submitTpSl(_that);
+      case SubmitAdjustPrice():
+        return submitAdjustPrice(_that);
+      case CloseOpenOrder():
+        return closeOpenOrder(_that);
+      case ResetTpsl():
+        return resetTpsl(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initial value)? initial,
+    TResult? Function(UpdateOpenOrders value)? updateOpenOrders,
+    TResult? Function(UpdatePairPrice value)? updatePairPrice,
+    TResult? Function(Cancel value)? cancel,
+    TResult? Function(UpdatePrice value)? updatePrice,
+    TResult? Function(UpdateTpSlType value)? updateTpSlType,
+    TResult? Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult? Function(UpdateStopLoss value)? updateStopLoss,
+    TResult? Function(Clear value)? clear,
+    TResult? Function(SubmitTpSl value)? submitTpSl,
+    TResult? Function(SubmitAdjustPrice value)? submitAdjustPrice,
+    TResult? Function(CloseOpenOrder value)? closeOpenOrder,
+    TResult? Function(ResetTpsl value)? resetTpsl,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial(_that);
+      case UpdateOpenOrders() when updateOpenOrders != null:
+        return updateOpenOrders(_that);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that);
+      case Cancel() when cancel != null:
+        return cancel(_that);
+      case UpdatePrice() when updatePrice != null:
+        return updatePrice(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case Clear() when clear != null:
+        return clear(_that);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that);
+      case SubmitAdjustPrice() when submitAdjustPrice != null:
+        return submitAdjustPrice(_that);
+      case CloseOpenOrder() when closeOpenOrder != null:
+        return closeOpenOrder(_that);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function(List<OpenOrderItem> items)? updateOpenOrders,
+    TResult Function(List<PairListItem> pairs)? updatePairPrice,
+    TResult Function(String pairId, String orderId, int poolId)? cancel,
+    TResult Function(String openOrderId, String price)? updatePrice,
+    TResult Function(String openOrderId, TpSlType tpSlType)? updateTpSlType,
+    TResult Function(String openOrderId, String takeProfit)? updateTakeProfit,
+    TResult Function(String openOrderId, String stopLoss)? updateStopLoss,
+    TResult Function(String openOrderId)? clear,
+    TResult Function(String openOrderId)? submitTpSl,
+    TResult Function(String openOrderId)? submitAdjustPrice,
+    TResult Function(String openOrderId)? closeOpenOrder,
+    TResult Function(String openOrderId)? resetTpsl,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial();
+      case UpdateOpenOrders() when updateOpenOrders != null:
+        return updateOpenOrders(_that.items);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that.pairs);
+      case Cancel() when cancel != null:
+        return cancel(_that.pairId, _that.orderId, _that.poolId);
+      case UpdatePrice() when updatePrice != null:
+        return updatePrice(_that.openOrderId, _that.price);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.openOrderId, _that.tpSlType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.openOrderId, _that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.openOrderId, _that.stopLoss);
+      case Clear() when clear != null:
+        return clear(_that.openOrderId);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that.openOrderId);
+      case SubmitAdjustPrice() when submitAdjustPrice != null:
+        return submitAdjustPrice(_that.openOrderId);
+      case CloseOpenOrder() when closeOpenOrder != null:
+        return closeOpenOrder(_that.openOrderId);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that.openOrderId);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function(List<OpenOrderItem> items) updateOpenOrders,
+    required TResult Function(List<PairListItem> pairs) updatePairPrice,
+    required TResult Function(String pairId, String orderId, int poolId) cancel,
+    required TResult Function(String openOrderId, String price) updatePrice,
+    required TResult Function(String openOrderId, TpSlType tpSlType)
+        updateTpSlType,
+    required TResult Function(String openOrderId, String takeProfit)
+        updateTakeProfit,
+    required TResult Function(String openOrderId, String stopLoss)
+        updateStopLoss,
+    required TResult Function(String openOrderId) clear,
+    required TResult Function(String openOrderId) submitTpSl,
+    required TResult Function(String openOrderId) submitAdjustPrice,
+    required TResult Function(String openOrderId) closeOpenOrder,
+    required TResult Function(String openOrderId) resetTpsl,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial():
+        return initial();
+      case UpdateOpenOrders():
+        return updateOpenOrders(_that.items);
+      case UpdatePairPrice():
+        return updatePairPrice(_that.pairs);
+      case Cancel():
+        return cancel(_that.pairId, _that.orderId, _that.poolId);
+      case UpdatePrice():
+        return updatePrice(_that.openOrderId, _that.price);
+      case UpdateTpSlType():
+        return updateTpSlType(_that.openOrderId, _that.tpSlType);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that.openOrderId, _that.takeProfit);
+      case UpdateStopLoss():
+        return updateStopLoss(_that.openOrderId, _that.stopLoss);
+      case Clear():
+        return clear(_that.openOrderId);
+      case SubmitTpSl():
+        return submitTpSl(_that.openOrderId);
+      case SubmitAdjustPrice():
+        return submitAdjustPrice(_that.openOrderId);
+      case CloseOpenOrder():
+        return closeOpenOrder(_that.openOrderId);
+      case ResetTpsl():
+        return resetTpsl(_that.openOrderId);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function(List<OpenOrderItem> items)? updateOpenOrders,
+    TResult? Function(List<PairListItem> pairs)? updatePairPrice,
+    TResult? Function(String pairId, String orderId, int poolId)? cancel,
+    TResult? Function(String openOrderId, String price)? updatePrice,
+    TResult? Function(String openOrderId, TpSlType tpSlType)? updateTpSlType,
+    TResult? Function(String openOrderId, String takeProfit)? updateTakeProfit,
+    TResult? Function(String openOrderId, String stopLoss)? updateStopLoss,
+    TResult? Function(String openOrderId)? clear,
+    TResult? Function(String openOrderId)? submitTpSl,
+    TResult? Function(String openOrderId)? submitAdjustPrice,
+    TResult? Function(String openOrderId)? closeOpenOrder,
+    TResult? Function(String openOrderId)? resetTpsl,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial();
+      case UpdateOpenOrders() when updateOpenOrders != null:
+        return updateOpenOrders(_that.items);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that.pairs);
+      case Cancel() when cancel != null:
+        return cancel(_that.pairId, _that.orderId, _that.poolId);
+      case UpdatePrice() when updatePrice != null:
+        return updatePrice(_that.openOrderId, _that.price);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.openOrderId, _that.tpSlType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.openOrderId, _that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.openOrderId, _that.stopLoss);
+      case Clear() when clear != null:
+        return clear(_that.openOrderId);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that.openOrderId);
+      case SubmitAdjustPrice() when submitAdjustPrice != null:
+        return submitAdjustPrice(_that.openOrderId);
+      case CloseOpenOrder() when closeOpenOrder != null:
+        return closeOpenOrder(_that.openOrderId);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that.openOrderId);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

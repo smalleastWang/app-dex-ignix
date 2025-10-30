@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -401,6 +400,346 @@ class _$PositionItemCopyWithImpl<$Res> implements $PositionItemCopyWith<$Res> {
     return $FeeConfigCopyWith<$Res>(_self.feeConfig!, (value) {
       return _then(_self.copyWith(feeConfig: value));
     });
+  }
+}
+
+/// Adds pattern-matching-related methods to [PositionItem].
+extension PositionItemPatterns on PositionItem {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_PositionItem value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItem() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_PositionItem value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItem():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_PositionItem value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItem() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'pool_id') int? poolId,
+            @JsonKey(name: 'pair_id') String? pairId,
+            @JsonKey(name: 'symbol') String? symbol,
+            @JsonKey(name: 'pair_logo') String? pairLogo,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_logo') String? coinLogo,
+            @JsonKey(name: 'side') int? side,
+            @JsonKey(name: 'hold_size') String? holdSize,
+            @JsonKey(name: 'hold_av') String? holdAv,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'margin_type') int? marginType,
+            @JsonKey(name: 'im') String? im,
+            @JsonKey(name: 'em') String? em,
+            @JsonKey(name: 'leverage') String? leverage,
+            @JsonKey(name: 'liq_price') String? liqPrice,
+            @JsonKey(name: 'tp_price') String? tpPrice,
+            @JsonKey(name: 'sl_price') String? slPrice,
+            @JsonKey(name: 'tp_size') String? tpSize,
+            @JsonKey(name: 'sl_size') String? slSize,
+            @JsonKey(name: 'fee_config') FeeConfig? feeConfig,
+            @JsonKey(name: 'unpnl') String? unpnl,
+            @JsonKey(name: 'realize_pnl') String? realizePnl,
+            @JsonKey(name: 'status') int? status,
+            @JsonKey(name: 'updated_at') String? updatedAt,
+            @JsonKey(name: 'created_at') String? createdAt,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'pos_mode') int? positionMode,
+            @JsonKey(name: 'acc_ff') String? accFundingFee)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItem() when $default != null:
+        return $default(
+            _that.id,
+            _that.poolId,
+            _that.pairId,
+            _that.symbol,
+            _that.pairLogo,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinLogo,
+            _that.side,
+            _that.holdSize,
+            _that.holdAv,
+            _that.feeMode,
+            _that.marginType,
+            _that.im,
+            _that.em,
+            _that.leverage,
+            _that.liqPrice,
+            _that.tpPrice,
+            _that.slPrice,
+            _that.tpSize,
+            _that.slSize,
+            _that.feeConfig,
+            _that.unpnl,
+            _that.realizePnl,
+            _that.status,
+            _that.updatedAt,
+            _that.createdAt,
+            _that.accountId,
+            _that.positionMode,
+            _that.accFundingFee);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'pool_id') int? poolId,
+            @JsonKey(name: 'pair_id') String? pairId,
+            @JsonKey(name: 'symbol') String? symbol,
+            @JsonKey(name: 'pair_logo') String? pairLogo,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_logo') String? coinLogo,
+            @JsonKey(name: 'side') int? side,
+            @JsonKey(name: 'hold_size') String? holdSize,
+            @JsonKey(name: 'hold_av') String? holdAv,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'margin_type') int? marginType,
+            @JsonKey(name: 'im') String? im,
+            @JsonKey(name: 'em') String? em,
+            @JsonKey(name: 'leverage') String? leverage,
+            @JsonKey(name: 'liq_price') String? liqPrice,
+            @JsonKey(name: 'tp_price') String? tpPrice,
+            @JsonKey(name: 'sl_price') String? slPrice,
+            @JsonKey(name: 'tp_size') String? tpSize,
+            @JsonKey(name: 'sl_size') String? slSize,
+            @JsonKey(name: 'fee_config') FeeConfig? feeConfig,
+            @JsonKey(name: 'unpnl') String? unpnl,
+            @JsonKey(name: 'realize_pnl') String? realizePnl,
+            @JsonKey(name: 'status') int? status,
+            @JsonKey(name: 'updated_at') String? updatedAt,
+            @JsonKey(name: 'created_at') String? createdAt,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'pos_mode') int? positionMode,
+            @JsonKey(name: 'acc_ff') String? accFundingFee)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItem():
+        return $default(
+            _that.id,
+            _that.poolId,
+            _that.pairId,
+            _that.symbol,
+            _that.pairLogo,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinLogo,
+            _that.side,
+            _that.holdSize,
+            _that.holdAv,
+            _that.feeMode,
+            _that.marginType,
+            _that.im,
+            _that.em,
+            _that.leverage,
+            _that.liqPrice,
+            _that.tpPrice,
+            _that.slPrice,
+            _that.tpSize,
+            _that.slSize,
+            _that.feeConfig,
+            _that.unpnl,
+            _that.realizePnl,
+            _that.status,
+            _that.updatedAt,
+            _that.createdAt,
+            _that.accountId,
+            _that.positionMode,
+            _that.accFundingFee);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'pool_id') int? poolId,
+            @JsonKey(name: 'pair_id') String? pairId,
+            @JsonKey(name: 'symbol') String? symbol,
+            @JsonKey(name: 'pair_logo') String? pairLogo,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_logo') String? coinLogo,
+            @JsonKey(name: 'side') int? side,
+            @JsonKey(name: 'hold_size') String? holdSize,
+            @JsonKey(name: 'hold_av') String? holdAv,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'margin_type') int? marginType,
+            @JsonKey(name: 'im') String? im,
+            @JsonKey(name: 'em') String? em,
+            @JsonKey(name: 'leverage') String? leverage,
+            @JsonKey(name: 'liq_price') String? liqPrice,
+            @JsonKey(name: 'tp_price') String? tpPrice,
+            @JsonKey(name: 'sl_price') String? slPrice,
+            @JsonKey(name: 'tp_size') String? tpSize,
+            @JsonKey(name: 'sl_size') String? slSize,
+            @JsonKey(name: 'fee_config') FeeConfig? feeConfig,
+            @JsonKey(name: 'unpnl') String? unpnl,
+            @JsonKey(name: 'realize_pnl') String? realizePnl,
+            @JsonKey(name: 'status') int? status,
+            @JsonKey(name: 'updated_at') String? updatedAt,
+            @JsonKey(name: 'created_at') String? createdAt,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'pos_mode') int? positionMode,
+            @JsonKey(name: 'acc_ff') String? accFundingFee)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PositionItem() when $default != null:
+        return $default(
+            _that.id,
+            _that.poolId,
+            _that.pairId,
+            _that.symbol,
+            _that.pairLogo,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinLogo,
+            _that.side,
+            _that.holdSize,
+            _that.holdAv,
+            _that.feeMode,
+            _that.marginType,
+            _that.im,
+            _that.em,
+            _that.leverage,
+            _that.liqPrice,
+            _that.tpPrice,
+            _that.slPrice,
+            _that.tpSize,
+            _that.slSize,
+            _that.feeConfig,
+            _that.unpnl,
+            _that.realizePnl,
+            _that.status,
+            _that.updatedAt,
+            _that.createdAt,
+            _that.accountId,
+            _that.positionMode,
+            _that.accFundingFee);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -1031,6 +1370,226 @@ class _$FeeConfigCopyWithImpl<$Res> implements $FeeConfigCopyWith<$Res> {
           : hairCut // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [FeeConfig].
+extension FeeConfigPatterns on FeeConfig {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_FeeConfig value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _FeeConfig() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_FeeConfig value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _FeeConfig():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_FeeConfig value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _FeeConfig() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'base_fee_rate') String? baseFeeRate,
+            @JsonKey(name: 'rate_multi') String? rateMulti,
+            @JsonKey(name: 'rate_exp') String? rateExp,
+            @JsonKey(name: 'pos_multi') String? posMulti,
+            @JsonKey(name: 'pnl_base_rate') String? pnlBaseRate,
+            @JsonKey(name: 'max_order_size') String? maxOrderSize,
+            @JsonKey(name: 'max_slippage') String? maxSlippage,
+            @JsonKey(name: 'buffer_rate') String? bufferRate,
+            @JsonKey(name: 'price_factor') String? priceFactor,
+            @JsonKey(name: 'hair_cut') String? hairCut)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _FeeConfig() when $default != null:
+        return $default(
+            _that.baseFeeRate,
+            _that.rateMulti,
+            _that.rateExp,
+            _that.posMulti,
+            _that.pnlBaseRate,
+            _that.maxOrderSize,
+            _that.maxSlippage,
+            _that.bufferRate,
+            _that.priceFactor,
+            _that.hairCut);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'base_fee_rate') String? baseFeeRate,
+            @JsonKey(name: 'rate_multi') String? rateMulti,
+            @JsonKey(name: 'rate_exp') String? rateExp,
+            @JsonKey(name: 'pos_multi') String? posMulti,
+            @JsonKey(name: 'pnl_base_rate') String? pnlBaseRate,
+            @JsonKey(name: 'max_order_size') String? maxOrderSize,
+            @JsonKey(name: 'max_slippage') String? maxSlippage,
+            @JsonKey(name: 'buffer_rate') String? bufferRate,
+            @JsonKey(name: 'price_factor') String? priceFactor,
+            @JsonKey(name: 'hair_cut') String? hairCut)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _FeeConfig():
+        return $default(
+            _that.baseFeeRate,
+            _that.rateMulti,
+            _that.rateExp,
+            _that.posMulti,
+            _that.pnlBaseRate,
+            _that.maxOrderSize,
+            _that.maxSlippage,
+            _that.bufferRate,
+            _that.priceFactor,
+            _that.hairCut);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'base_fee_rate') String? baseFeeRate,
+            @JsonKey(name: 'rate_multi') String? rateMulti,
+            @JsonKey(name: 'rate_exp') String? rateExp,
+            @JsonKey(name: 'pos_multi') String? posMulti,
+            @JsonKey(name: 'pnl_base_rate') String? pnlBaseRate,
+            @JsonKey(name: 'max_order_size') String? maxOrderSize,
+            @JsonKey(name: 'max_slippage') String? maxSlippage,
+            @JsonKey(name: 'buffer_rate') String? bufferRate,
+            @JsonKey(name: 'price_factor') String? priceFactor,
+            @JsonKey(name: 'hair_cut') String? hairCut)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _FeeConfig() when $default != null:
+        return $default(
+            _that.baseFeeRate,
+            _that.rateMulti,
+            _that.rateExp,
+            _that.posMulti,
+            _that.pnlBaseRate,
+            _that.maxOrderSize,
+            _that.maxSlippage,
+            _that.bufferRate,
+            _that.priceFactor,
+            _that.hairCut);
+      case _:
+        return null;
+    }
   }
 }
 

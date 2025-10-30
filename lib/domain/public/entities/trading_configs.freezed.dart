@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -153,6 +152,202 @@ class _$TradingConfigsCopyWithImpl<$Res>
         (value) {
       return _then(_self.copyWith(shareProfitConfigs: value));
     });
+  }
+}
+
+/// Adds pattern-matching-related methods to [TradingConfigs].
+extension TradingConfigsPatterns on TradingConfigs {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_TradingConfigs value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TradingConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_TradingConfigs value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TradingConfigs():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_TradingConfigs value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TradingConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'max_add_margin') String? maxAddMargin,
+            @JsonKey(name: 'min_remove_margin') String? minRemoveMargin,
+            @JsonKey(name: 'liquidate_configs')
+            LiquidateConfigs? liquidateConfigs,
+            @JsonKey(name: 'is_shareprofit_active') bool? isShareProfitActive,
+            @JsonKey(name: 'shareprofit_configs')
+            ShareProfitConfigs? shareProfitConfigs)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TradingConfigs() when $default != null:
+        return $default(
+            _that.maxAddMargin,
+            _that.minRemoveMargin,
+            _that.liquidateConfigs,
+            _that.isShareProfitActive,
+            _that.shareProfitConfigs);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'max_add_margin') String? maxAddMargin,
+            @JsonKey(name: 'min_remove_margin') String? minRemoveMargin,
+            @JsonKey(name: 'liquidate_configs')
+            LiquidateConfigs? liquidateConfigs,
+            @JsonKey(name: 'is_shareprofit_active') bool? isShareProfitActive,
+            @JsonKey(name: 'shareprofit_configs')
+            ShareProfitConfigs? shareProfitConfigs)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TradingConfigs():
+        return $default(
+            _that.maxAddMargin,
+            _that.minRemoveMargin,
+            _that.liquidateConfigs,
+            _that.isShareProfitActive,
+            _that.shareProfitConfigs);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'max_add_margin') String? maxAddMargin,
+            @JsonKey(name: 'min_remove_margin') String? minRemoveMargin,
+            @JsonKey(name: 'liquidate_configs')
+            LiquidateConfigs? liquidateConfigs,
+            @JsonKey(name: 'is_shareprofit_active') bool? isShareProfitActive,
+            @JsonKey(name: 'shareprofit_configs')
+            ShareProfitConfigs? shareProfitConfigs)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TradingConfigs() when $default != null:
+        return $default(
+            _that.maxAddMargin,
+            _that.minRemoveMargin,
+            _that.liquidateConfigs,
+            _that.isShareProfitActive,
+            _that.shareProfitConfigs);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -421,6 +616,181 @@ class _$ShareProfitConfigsCopyWithImpl<$Res>
   }
 }
 
+/// Adds pattern-matching-related methods to [ShareProfitConfigs].
+extension ShareProfitConfigsPatterns on ShareProfitConfigs {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_ShareProfitConfigs value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ShareProfitConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_ShareProfitConfigs value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ShareProfitConfigs():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_ShareProfitConfigs value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ShareProfitConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'start_time') String? startTime,
+            @JsonKey(name: 'end_time') String? endTime,
+            @JsonKey(name: 'pair_configs') List<PairConfigs>? pairConfigs,
+            @JsonKey(name: 'default_threshold') String? defaultThreshold)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _ShareProfitConfigs() when $default != null:
+        return $default(_that.startTime, _that.endTime, _that.pairConfigs,
+            _that.defaultThreshold);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'start_time') String? startTime,
+            @JsonKey(name: 'end_time') String? endTime,
+            @JsonKey(name: 'pair_configs') List<PairConfigs>? pairConfigs,
+            @JsonKey(name: 'default_threshold') String? defaultThreshold)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ShareProfitConfigs():
+        return $default(_that.startTime, _that.endTime, _that.pairConfigs,
+            _that.defaultThreshold);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'start_time') String? startTime,
+            @JsonKey(name: 'end_time') String? endTime,
+            @JsonKey(name: 'pair_configs') List<PairConfigs>? pairConfigs,
+            @JsonKey(name: 'default_threshold') String? defaultThreshold)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _ShareProfitConfigs() when $default != null:
+        return $default(_that.startTime, _that.endTime, _that.pairConfigs,
+            _that.defaultThreshold);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
 class _ShareProfitConfigs implements ShareProfitConfigs {
@@ -624,6 +994,169 @@ class _$PairConfigsCopyWithImpl<$Res> implements $PairConfigsCopyWith<$Res> {
   }
 }
 
+/// Adds pattern-matching-related methods to [PairConfigs].
+extension PairConfigsPatterns on PairConfigs {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_PairConfigs value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PairConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_PairConfigs value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PairConfigs():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_PairConfigs value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PairConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'pair_id') int? pairId,
+            @JsonKey(name: 'threshold') String? threshold)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _PairConfigs() when $default != null:
+        return $default(_that.pairId, _that.threshold);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'pair_id') int? pairId,
+            @JsonKey(name: 'threshold') String? threshold)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PairConfigs():
+        return $default(_that.pairId, _that.threshold);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(@JsonKey(name: 'pair_id') int? pairId,
+            @JsonKey(name: 'threshold') String? threshold)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _PairConfigs() when $default != null:
+        return $default(_that.pairId, _that.threshold);
+      case _:
+        return null;
+    }
+  }
+}
+
 /// @nodoc
 @JsonSerializable()
 class _PairConfigs implements PairConfigs {
@@ -795,6 +1328,170 @@ class _$LiquidateConfigsCopyWithImpl<$Res>
           : crossConfigs // ignore: cast_nullable_to_non_nullable
               as List<CrossConfigs>?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [LiquidateConfigs].
+extension LiquidateConfigsPatterns on LiquidateConfigs {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_LiquidateConfigs value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _LiquidateConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_LiquidateConfigs value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LiquidateConfigs():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_LiquidateConfigs value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LiquidateConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'isolated_configs') dynamic isolatedConfigs,
+            @JsonKey(name: 'cross_configs') List<CrossConfigs>? crossConfigs)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _LiquidateConfigs() when $default != null:
+        return $default(_that.isolatedConfigs, _that.crossConfigs);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'isolated_configs') dynamic isolatedConfigs,
+            @JsonKey(name: 'cross_configs') List<CrossConfigs>? crossConfigs)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LiquidateConfigs():
+        return $default(_that.isolatedConfigs, _that.crossConfigs);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'isolated_configs') dynamic isolatedConfigs,
+            @JsonKey(name: 'cross_configs') List<CrossConfigs>? crossConfigs)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _LiquidateConfigs() when $default != null:
+        return $default(_that.isolatedConfigs, _that.crossConfigs);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -994,6 +1691,178 @@ class _$CrossConfigsCopyWithImpl<$Res> implements $CrossConfigsCopyWith<$Res> {
           : maxSize // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [CrossConfigs].
+extension CrossConfigsPatterns on CrossConfigs {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_CrossConfigs value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CrossConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_CrossConfigs value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossConfigs():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_CrossConfigs value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossConfigs() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'imr') String? imr,
+            @JsonKey(name: 'mmr') String? mmr,
+            @JsonKey(name: 'min_size') String? minSize,
+            @JsonKey(name: 'max_size') String? maxSize)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CrossConfigs() when $default != null:
+        return $default(_that.imr, _that.mmr, _that.minSize, _that.maxSize);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'imr') String? imr,
+            @JsonKey(name: 'mmr') String? mmr,
+            @JsonKey(name: 'min_size') String? minSize,
+            @JsonKey(name: 'max_size') String? maxSize)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossConfigs():
+        return $default(_that.imr, _that.mmr, _that.minSize, _that.maxSize);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'imr') String? imr,
+            @JsonKey(name: 'mmr') String? mmr,
+            @JsonKey(name: 'min_size') String? minSize,
+            @JsonKey(name: 'max_size') String? maxSize)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CrossConfigs() when $default != null:
+        return $default(_that.imr, _that.mmr, _that.minSize, _that.maxSize);
+      case _:
+        return null;
+    }
   }
 }
 

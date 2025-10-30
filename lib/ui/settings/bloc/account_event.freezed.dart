@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -33,6 +32,271 @@ mixin _$AccountEvent {
 /// @nodoc
 class $AccountEventCopyWith<$Res> {
   $AccountEventCopyWith(AccountEvent _, $Res Function(AccountEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [AccountEvent].
+extension AccountEventPatterns on AccountEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initial,
+    TResult Function(RefreshUserAssets value)? refreshUserAssets,
+    TResult Function(UserAssetsUpdated value)? userAssetsUpdated,
+    TResult Function(GetIsLogin value)? getIsLogin,
+    TResult Function(GetAccountInfo value)? getAccountInfo,
+    TResult Function(RefreshAccountInfo value)? refreshAccountInfo,
+    TResult Function(UploadFutureFlag value)? uploadFutureFlag,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initial != null:
+        return initial(_that);
+      case RefreshUserAssets() when refreshUserAssets != null:
+        return refreshUserAssets(_that);
+      case UserAssetsUpdated() when userAssetsUpdated != null:
+        return userAssetsUpdated(_that);
+      case GetIsLogin() when getIsLogin != null:
+        return getIsLogin(_that);
+      case GetAccountInfo() when getAccountInfo != null:
+        return getAccountInfo(_that);
+      case RefreshAccountInfo() when refreshAccountInfo != null:
+        return refreshAccountInfo(_that);
+      case UploadFutureFlag() when uploadFutureFlag != null:
+        return uploadFutureFlag(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initial,
+    required TResult Function(RefreshUserAssets value) refreshUserAssets,
+    required TResult Function(UserAssetsUpdated value) userAssetsUpdated,
+    required TResult Function(GetIsLogin value) getIsLogin,
+    required TResult Function(GetAccountInfo value) getAccountInfo,
+    required TResult Function(RefreshAccountInfo value) refreshAccountInfo,
+    required TResult Function(UploadFutureFlag value) uploadFutureFlag,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initial(_that);
+      case RefreshUserAssets():
+        return refreshUserAssets(_that);
+      case UserAssetsUpdated():
+        return userAssetsUpdated(_that);
+      case GetIsLogin():
+        return getIsLogin(_that);
+      case GetAccountInfo():
+        return getAccountInfo(_that);
+      case RefreshAccountInfo():
+        return refreshAccountInfo(_that);
+      case UploadFutureFlag():
+        return uploadFutureFlag(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initial,
+    TResult? Function(RefreshUserAssets value)? refreshUserAssets,
+    TResult? Function(UserAssetsUpdated value)? userAssetsUpdated,
+    TResult? Function(GetIsLogin value)? getIsLogin,
+    TResult? Function(GetAccountInfo value)? getAccountInfo,
+    TResult? Function(RefreshAccountInfo value)? refreshAccountInfo,
+    TResult? Function(UploadFutureFlag value)? uploadFutureFlag,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initial != null:
+        return initial(_that);
+      case RefreshUserAssets() when refreshUserAssets != null:
+        return refreshUserAssets(_that);
+      case UserAssetsUpdated() when userAssetsUpdated != null:
+        return userAssetsUpdated(_that);
+      case GetIsLogin() when getIsLogin != null:
+        return getIsLogin(_that);
+      case GetAccountInfo() when getAccountInfo != null:
+        return getAccountInfo(_that);
+      case RefreshAccountInfo() when refreshAccountInfo != null:
+        return refreshAccountInfo(_that);
+      case UploadFutureFlag() when uploadFutureFlag != null:
+        return uploadFutureFlag(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? refreshUserAssets,
+    TResult Function(UserAssets userAssets)? userAssetsUpdated,
+    TResult Function()? getIsLogin,
+    TResult Function()? getAccountInfo,
+    TResult Function()? refreshAccountInfo,
+    TResult Function(bool flag)? uploadFutureFlag,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initial != null:
+        return initial();
+      case RefreshUserAssets() when refreshUserAssets != null:
+        return refreshUserAssets();
+      case UserAssetsUpdated() when userAssetsUpdated != null:
+        return userAssetsUpdated(_that.userAssets);
+      case GetIsLogin() when getIsLogin != null:
+        return getIsLogin();
+      case GetAccountInfo() when getAccountInfo != null:
+        return getAccountInfo();
+      case RefreshAccountInfo() when refreshAccountInfo != null:
+        return refreshAccountInfo();
+      case UploadFutureFlag() when uploadFutureFlag != null:
+        return uploadFutureFlag(_that.flag);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() refreshUserAssets,
+    required TResult Function(UserAssets userAssets) userAssetsUpdated,
+    required TResult Function() getIsLogin,
+    required TResult Function() getAccountInfo,
+    required TResult Function() refreshAccountInfo,
+    required TResult Function(bool flag) uploadFutureFlag,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initial();
+      case RefreshUserAssets():
+        return refreshUserAssets();
+      case UserAssetsUpdated():
+        return userAssetsUpdated(_that.userAssets);
+      case GetIsLogin():
+        return getIsLogin();
+      case GetAccountInfo():
+        return getAccountInfo();
+      case RefreshAccountInfo():
+        return refreshAccountInfo();
+      case UploadFutureFlag():
+        return uploadFutureFlag(_that.flag);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? refreshUserAssets,
+    TResult? Function(UserAssets userAssets)? userAssetsUpdated,
+    TResult? Function()? getIsLogin,
+    TResult? Function()? getAccountInfo,
+    TResult? Function()? refreshAccountInfo,
+    TResult? Function(bool flag)? uploadFutureFlag,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initial != null:
+        return initial();
+      case RefreshUserAssets() when refreshUserAssets != null:
+        return refreshUserAssets();
+      case UserAssetsUpdated() when userAssetsUpdated != null:
+        return userAssetsUpdated(_that.userAssets);
+      case GetIsLogin() when getIsLogin != null:
+        return getIsLogin();
+      case GetAccountInfo() when getAccountInfo != null:
+        return getAccountInfo();
+      case RefreshAccountInfo() when refreshAccountInfo != null:
+        return refreshAccountInfo();
+      case UploadFutureFlag() when uploadFutureFlag != null:
+        return uploadFutureFlag(_that.flag);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

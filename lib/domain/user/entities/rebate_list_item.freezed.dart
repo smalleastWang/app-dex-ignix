@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -232,6 +231,256 @@ class _$RebateListItemCopyWithImpl<$Res>
           : createdAt // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [RebateListItem].
+extension RebateListItemPatterns on RebateListItem {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_RebateListItem value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _RebateListItem() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_RebateListItem value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateListItem():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_RebateListItem value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateListItem() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'user_name') String? userName,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_price') String? coinPrice,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'rebate_rate') String? rebateRate,
+            @JsonKey(name: 'trade_size') String? tradeSize,
+            @JsonKey(name: 'trade_pnl') String? tradePnl,
+            @JsonKey(name: 'trade_pnl_share') String? tradePnlShare,
+            @JsonKey(name: 'trade_fee_flat') String? tradeFeeFlat,
+            @JsonKey(name: 'trade_fee_usd') String? tradeFeeUsd,
+            @JsonKey(name: 'rebate') String? rebate,
+            @JsonKey(name: 'created_at') String? createdAt)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _RebateListItem() when $default != null:
+        return $default(
+            _that.id,
+            _that.accountId,
+            _that.userName,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinPrice,
+            _that.feeMode,
+            _that.rebateRate,
+            _that.tradeSize,
+            _that.tradePnl,
+            _that.tradePnlShare,
+            _that.tradeFeeFlat,
+            _that.tradeFeeUsd,
+            _that.rebate,
+            _that.createdAt);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'user_name') String? userName,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_price') String? coinPrice,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'rebate_rate') String? rebateRate,
+            @JsonKey(name: 'trade_size') String? tradeSize,
+            @JsonKey(name: 'trade_pnl') String? tradePnl,
+            @JsonKey(name: 'trade_pnl_share') String? tradePnlShare,
+            @JsonKey(name: 'trade_fee_flat') String? tradeFeeFlat,
+            @JsonKey(name: 'trade_fee_usd') String? tradeFeeUsd,
+            @JsonKey(name: 'rebate') String? rebate,
+            @JsonKey(name: 'created_at') String? createdAt)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateListItem():
+        return $default(
+            _that.id,
+            _that.accountId,
+            _that.userName,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinPrice,
+            _that.feeMode,
+            _that.rebateRate,
+            _that.tradeSize,
+            _that.tradePnl,
+            _that.tradePnlShare,
+            _that.tradeFeeFlat,
+            _that.tradeFeeUsd,
+            _that.rebate,
+            _that.createdAt);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'user_name') String? userName,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_price') String? coinPrice,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'rebate_rate') String? rebateRate,
+            @JsonKey(name: 'trade_size') String? tradeSize,
+            @JsonKey(name: 'trade_pnl') String? tradePnl,
+            @JsonKey(name: 'trade_pnl_share') String? tradePnlShare,
+            @JsonKey(name: 'trade_fee_flat') String? tradeFeeFlat,
+            @JsonKey(name: 'trade_fee_usd') String? tradeFeeUsd,
+            @JsonKey(name: 'rebate') String? rebate,
+            @JsonKey(name: 'created_at') String? createdAt)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _RebateListItem() when $default != null:
+        return $default(
+            _that.id,
+            _that.accountId,
+            _that.userName,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinPrice,
+            _that.feeMode,
+            _that.rebateRate,
+            _that.tradeSize,
+            _that.tradePnl,
+            _that.tradePnlShare,
+            _that.tradeFeeFlat,
+            _that.tradeFeeUsd,
+            _that.rebate,
+            _that.createdAt);
+      case _:
+        return null;
+    }
   }
 }
 

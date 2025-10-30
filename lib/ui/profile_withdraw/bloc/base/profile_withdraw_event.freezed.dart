@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,280 @@ mixin _$ProfileWithdrawEvent {
 class $ProfileWithdrawEventCopyWith<$Res> {
   $ProfileWithdrawEventCopyWith(
       ProfileWithdrawEvent _, $Res Function(ProfileWithdrawEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [ProfileWithdrawEvent].
+extension ProfileWithdrawEventPatterns on ProfileWithdrawEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(UploadChain value)? uploadChain,
+    TResult Function(ValidateAddress value)? validateAddress,
+    TResult Function(ValidateAmount value)? validateAmount,
+    TResult Function(Transfer value)? transfer,
+    TResult Function(SendScanQrResult value)? sendScanQrResult,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UploadChain() when uploadChain != null:
+        return uploadChain(_that);
+      case ValidateAddress() when validateAddress != null:
+        return validateAddress(_that);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(_that);
+      case Transfer() when transfer != null:
+        return transfer(_that);
+      case SendScanQrResult() when sendScanQrResult != null:
+        return sendScanQrResult(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(UploadChain value) uploadChain,
+    required TResult Function(ValidateAddress value) validateAddress,
+    required TResult Function(ValidateAmount value) validateAmount,
+    required TResult Function(Transfer value) transfer,
+    required TResult Function(SendScanQrResult value) sendScanQrResult,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case UploadChain():
+        return uploadChain(_that);
+      case ValidateAddress():
+        return validateAddress(_that);
+      case ValidateAmount():
+        return validateAmount(_that);
+      case Transfer():
+        return transfer(_that);
+      case SendScanQrResult():
+        return sendScanQrResult(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(UploadChain value)? uploadChain,
+    TResult? Function(ValidateAddress value)? validateAddress,
+    TResult? Function(ValidateAmount value)? validateAmount,
+    TResult? Function(Transfer value)? transfer,
+    TResult? Function(SendScanQrResult value)? sendScanQrResult,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UploadChain() when uploadChain != null:
+        return uploadChain(_that);
+      case ValidateAddress() when validateAddress != null:
+        return validateAddress(_that);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(_that);
+      case Transfer() when transfer != null:
+        return transfer(_that);
+      case SendScanQrResult() when sendScanQrResult != null:
+        return sendScanQrResult(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String coinCode)? initialize,
+    TResult Function(int? chainId)? uploadChain,
+    TResult Function(String address, String emptyAddressMessage,
+            String invalidAddressMessage)?
+        validateAddress,
+    TResult Function(String amount, String emptyAmountMessage,
+            String invalidAmountMessage)?
+        validateAmount,
+    TResult Function(String coinCode, String amount, int chainId,
+            String targetAddress, String? comment)?
+        transfer,
+    TResult Function(String result)? sendScanQrResult,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.coinCode);
+      case UploadChain() when uploadChain != null:
+        return uploadChain(_that.chainId);
+      case ValidateAddress() when validateAddress != null:
+        return validateAddress(_that.address, _that.emptyAddressMessage,
+            _that.invalidAddressMessage);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(
+            _that.amount, _that.emptyAmountMessage, _that.invalidAmountMessage);
+      case Transfer() when transfer != null:
+        return transfer(_that.coinCode, _that.amount, _that.chainId,
+            _that.targetAddress, _that.comment);
+      case SendScanQrResult() when sendScanQrResult != null:
+        return sendScanQrResult(_that.result);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(String coinCode) initialize,
+    required TResult Function(int? chainId) uploadChain,
+    required TResult Function(String address, String emptyAddressMessage,
+            String invalidAddressMessage)
+        validateAddress,
+    required TResult Function(String amount, String emptyAmountMessage,
+            String invalidAmountMessage)
+        validateAmount,
+    required TResult Function(String coinCode, String amount, int chainId,
+            String targetAddress, String? comment)
+        transfer,
+    required TResult Function(String result) sendScanQrResult,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that.coinCode);
+      case UploadChain():
+        return uploadChain(_that.chainId);
+      case ValidateAddress():
+        return validateAddress(_that.address, _that.emptyAddressMessage,
+            _that.invalidAddressMessage);
+      case ValidateAmount():
+        return validateAmount(
+            _that.amount, _that.emptyAmountMessage, _that.invalidAmountMessage);
+      case Transfer():
+        return transfer(_that.coinCode, _that.amount, _that.chainId,
+            _that.targetAddress, _that.comment);
+      case SendScanQrResult():
+        return sendScanQrResult(_that.result);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String coinCode)? initialize,
+    TResult? Function(int? chainId)? uploadChain,
+    TResult? Function(String address, String emptyAddressMessage,
+            String invalidAddressMessage)?
+        validateAddress,
+    TResult? Function(String amount, String emptyAmountMessage,
+            String invalidAmountMessage)?
+        validateAmount,
+    TResult? Function(String coinCode, String amount, int chainId,
+            String targetAddress, String? comment)?
+        transfer,
+    TResult? Function(String result)? sendScanQrResult,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.coinCode);
+      case UploadChain() when uploadChain != null:
+        return uploadChain(_that.chainId);
+      case ValidateAddress() when validateAddress != null:
+        return validateAddress(_that.address, _that.emptyAddressMessage,
+            _that.invalidAddressMessage);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(
+            _that.amount, _that.emptyAmountMessage, _that.invalidAmountMessage);
+      case Transfer() when transfer != null:
+        return transfer(_that.coinCode, _that.amount, _that.chainId,
+            _that.targetAddress, _that.comment);
+      case SendScanQrResult() when sendScanQrResult != null:
+        return sendScanQrResult(_that.result);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

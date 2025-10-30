@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -33,6 +32,288 @@ mixin _$ReferralsEvent {
 /// @nodoc
 class $ReferralsEventCopyWith<$Res> {
   $ReferralsEventCopyWith(ReferralsEvent _, $Res Function(ReferralsEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [ReferralsEvent].
+extension ReferralsEventPatterns on ReferralsEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(ReferralsInitial value)? initial,
+    TResult Function(GetInviteeList value)? getInviteeList,
+    TResult Function(GetRebateHistory value)? getRebateHistory,
+    TResult Function(OpenReferralsManagementDashboardWeb value)?
+        openReferralsManagementDashboardWeb,
+    TResult Function(InitialReferralCode value)? initialReferralCode,
+    TResult Function(ValidateReferralCode value)? validateReferralCode,
+    TResult Function(SetReferralCode value)? setReferralCode,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case ReferralsInitial() when initial != null:
+        return initial(_that);
+      case GetInviteeList() when getInviteeList != null:
+        return getInviteeList(_that);
+      case GetRebateHistory() when getRebateHistory != null:
+        return getRebateHistory(_that);
+      case OpenReferralsManagementDashboardWeb()
+          when openReferralsManagementDashboardWeb != null:
+        return openReferralsManagementDashboardWeb(_that);
+      case InitialReferralCode() when initialReferralCode != null:
+        return initialReferralCode(_that);
+      case ValidateReferralCode() when validateReferralCode != null:
+        return validateReferralCode(_that);
+      case SetReferralCode() when setReferralCode != null:
+        return setReferralCode(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(ReferralsInitial value) initial,
+    required TResult Function(GetInviteeList value) getInviteeList,
+    required TResult Function(GetRebateHistory value) getRebateHistory,
+    required TResult Function(OpenReferralsManagementDashboardWeb value)
+        openReferralsManagementDashboardWeb,
+    required TResult Function(InitialReferralCode value) initialReferralCode,
+    required TResult Function(ValidateReferralCode value) validateReferralCode,
+    required TResult Function(SetReferralCode value) setReferralCode,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case ReferralsInitial():
+        return initial(_that);
+      case GetInviteeList():
+        return getInviteeList(_that);
+      case GetRebateHistory():
+        return getRebateHistory(_that);
+      case OpenReferralsManagementDashboardWeb():
+        return openReferralsManagementDashboardWeb(_that);
+      case InitialReferralCode():
+        return initialReferralCode(_that);
+      case ValidateReferralCode():
+        return validateReferralCode(_that);
+      case SetReferralCode():
+        return setReferralCode(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(ReferralsInitial value)? initial,
+    TResult? Function(GetInviteeList value)? getInviteeList,
+    TResult? Function(GetRebateHistory value)? getRebateHistory,
+    TResult? Function(OpenReferralsManagementDashboardWeb value)?
+        openReferralsManagementDashboardWeb,
+    TResult? Function(InitialReferralCode value)? initialReferralCode,
+    TResult? Function(ValidateReferralCode value)? validateReferralCode,
+    TResult? Function(SetReferralCode value)? setReferralCode,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case ReferralsInitial() when initial != null:
+        return initial(_that);
+      case GetInviteeList() when getInviteeList != null:
+        return getInviteeList(_that);
+      case GetRebateHistory() when getRebateHistory != null:
+        return getRebateHistory(_that);
+      case OpenReferralsManagementDashboardWeb()
+          when openReferralsManagementDashboardWeb != null:
+        return openReferralsManagementDashboardWeb(_that);
+      case InitialReferralCode() when initialReferralCode != null:
+        return initialReferralCode(_that);
+      case ValidateReferralCode() when validateReferralCode != null:
+        return validateReferralCode(_that);
+      case SetReferralCode() when setReferralCode != null:
+        return setReferralCode(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? getInviteeList,
+    TResult Function()? getRebateHistory,
+    TResult Function()? openReferralsManagementDashboardWeb,
+    TResult Function()? initialReferralCode,
+    TResult Function(String referralCode, String emptyReferralCodeMessage,
+            String invalidReferralCodeMessage)?
+        validateReferralCode,
+    TResult Function(String code, BuildContext context)? setReferralCode,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case ReferralsInitial() when initial != null:
+        return initial();
+      case GetInviteeList() when getInviteeList != null:
+        return getInviteeList();
+      case GetRebateHistory() when getRebateHistory != null:
+        return getRebateHistory();
+      case OpenReferralsManagementDashboardWeb()
+          when openReferralsManagementDashboardWeb != null:
+        return openReferralsManagementDashboardWeb();
+      case InitialReferralCode() when initialReferralCode != null:
+        return initialReferralCode();
+      case ValidateReferralCode() when validateReferralCode != null:
+        return validateReferralCode(_that.referralCode,
+            _that.emptyReferralCodeMessage, _that.invalidReferralCodeMessage);
+      case SetReferralCode() when setReferralCode != null:
+        return setReferralCode(_that.code, _that.context);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() getInviteeList,
+    required TResult Function() getRebateHistory,
+    required TResult Function() openReferralsManagementDashboardWeb,
+    required TResult Function() initialReferralCode,
+    required TResult Function(String referralCode,
+            String emptyReferralCodeMessage, String invalidReferralCodeMessage)
+        validateReferralCode,
+    required TResult Function(String code, BuildContext context)
+        setReferralCode,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case ReferralsInitial():
+        return initial();
+      case GetInviteeList():
+        return getInviteeList();
+      case GetRebateHistory():
+        return getRebateHistory();
+      case OpenReferralsManagementDashboardWeb():
+        return openReferralsManagementDashboardWeb();
+      case InitialReferralCode():
+        return initialReferralCode();
+      case ValidateReferralCode():
+        return validateReferralCode(_that.referralCode,
+            _that.emptyReferralCodeMessage, _that.invalidReferralCodeMessage);
+      case SetReferralCode():
+        return setReferralCode(_that.code, _that.context);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? getInviteeList,
+    TResult? Function()? getRebateHistory,
+    TResult? Function()? openReferralsManagementDashboardWeb,
+    TResult? Function()? initialReferralCode,
+    TResult? Function(String referralCode, String emptyReferralCodeMessage,
+            String invalidReferralCodeMessage)?
+        validateReferralCode,
+    TResult? Function(String code, BuildContext context)? setReferralCode,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case ReferralsInitial() when initial != null:
+        return initial();
+      case GetInviteeList() when getInviteeList != null:
+        return getInviteeList();
+      case GetRebateHistory() when getRebateHistory != null:
+        return getRebateHistory();
+      case OpenReferralsManagementDashboardWeb()
+          when openReferralsManagementDashboardWeb != null:
+        return openReferralsManagementDashboardWeb();
+      case InitialReferralCode() when initialReferralCode != null:
+        return initialReferralCode();
+      case ValidateReferralCode() when validateReferralCode != null:
+        return validateReferralCode(_that.referralCode,
+            _that.emptyReferralCodeMessage, _that.invalidReferralCodeMessage);
+      case SetReferralCode() when setReferralCode != null:
+        return setReferralCode(_that.code, _that.context);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

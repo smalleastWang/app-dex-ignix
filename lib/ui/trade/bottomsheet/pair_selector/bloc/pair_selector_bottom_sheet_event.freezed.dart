@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -35,6 +34,199 @@ mixin _$PairSelectorBottomSheetEvent {
 class $PairSelectorBottomSheetEventCopyWith<$Res> {
   $PairSelectorBottomSheetEventCopyWith(PairSelectorBottomSheetEvent _,
       $Res Function(PairSelectorBottomSheetEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [PairSelectorBottomSheetEvent].
+extension PairSelectorBottomSheetEventPatterns on PairSelectorBottomSheetEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialized value)? initialized,
+    TResult Function(PairsUpdated value)? pairsUpdated,
+    TResult Function(SearchTermChanged value)? searchTermChanged,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialized() when initialized != null:
+        return initialized(_that);
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that);
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialized value) initialized,
+    required TResult Function(PairsUpdated value) pairsUpdated,
+    required TResult Function(SearchTermChanged value) searchTermChanged,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialized():
+        return initialized(_that);
+      case PairsUpdated():
+        return pairsUpdated(_that);
+      case SearchTermChanged():
+        return searchTermChanged(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialized value)? initialized,
+    TResult? Function(PairsUpdated value)? pairsUpdated,
+    TResult? Function(SearchTermChanged value)? searchTermChanged,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialized() when initialized != null:
+        return initialized(_that);
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that);
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initialized,
+    TResult Function(List<PairListItem> pairs)? pairsUpdated,
+    TResult Function(String searchTerm)? searchTermChanged,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialized() when initialized != null:
+        return initialized();
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that.pairs);
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that.searchTerm);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initialized,
+    required TResult Function(List<PairListItem> pairs) pairsUpdated,
+    required TResult Function(String searchTerm) searchTermChanged,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialized():
+        return initialized();
+      case PairsUpdated():
+        return pairsUpdated(_that.pairs);
+      case SearchTermChanged():
+        return searchTermChanged(_that.searchTerm);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initialized,
+    TResult? Function(List<PairListItem> pairs)? pairsUpdated,
+    TResult? Function(String searchTerm)? searchTermChanged,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialized() when initialized != null:
+        return initialized();
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that.pairs);
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that.searchTerm);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

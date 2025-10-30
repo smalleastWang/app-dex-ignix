@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,217 @@ mixin _$NetworkLineEvent {
 class $NetworkLineEventCopyWith<$Res> {
   $NetworkLineEventCopyWith(
       NetworkLineEvent _, $Res Function(NetworkLineEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [NetworkLineEvent].
+extension NetworkLineEventPatterns on NetworkLineEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(NetworkLineInitial value)? initial,
+    TResult Function(NetworkLine value)? setNetworkLine,
+    TResult Function(PingNetworkLine value)? pingNetworkLine,
+    TResult Function(AutoSwitchToFastest value)? autoSwitchToFastest,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case NetworkLineInitial() when initial != null:
+        return initial(_that);
+      case NetworkLine() when setNetworkLine != null:
+        return setNetworkLine(_that);
+      case PingNetworkLine() when pingNetworkLine != null:
+        return pingNetworkLine(_that);
+      case AutoSwitchToFastest() when autoSwitchToFastest != null:
+        return autoSwitchToFastest(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(NetworkLineInitial value) initial,
+    required TResult Function(NetworkLine value) setNetworkLine,
+    required TResult Function(PingNetworkLine value) pingNetworkLine,
+    required TResult Function(AutoSwitchToFastest value) autoSwitchToFastest,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case NetworkLineInitial():
+        return initial(_that);
+      case NetworkLine():
+        return setNetworkLine(_that);
+      case PingNetworkLine():
+        return pingNetworkLine(_that);
+      case AutoSwitchToFastest():
+        return autoSwitchToFastest(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(NetworkLineInitial value)? initial,
+    TResult? Function(NetworkLine value)? setNetworkLine,
+    TResult? Function(PingNetworkLine value)? pingNetworkLine,
+    TResult? Function(AutoSwitchToFastest value)? autoSwitchToFastest,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case NetworkLineInitial() when initial != null:
+        return initial(_that);
+      case NetworkLine() when setNetworkLine != null:
+        return setNetworkLine(_that);
+      case PingNetworkLine() when pingNetworkLine != null:
+        return pingNetworkLine(_that);
+      case AutoSwitchToFastest() when autoSwitchToFastest != null:
+        return autoSwitchToFastest(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function(String url)? setNetworkLine,
+    TResult Function(List<String> ping)? pingNetworkLine,
+    TResult Function()? autoSwitchToFastest,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case NetworkLineInitial() when initial != null:
+        return initial();
+      case NetworkLine() when setNetworkLine != null:
+        return setNetworkLine(_that.url);
+      case PingNetworkLine() when pingNetworkLine != null:
+        return pingNetworkLine(_that.ping);
+      case AutoSwitchToFastest() when autoSwitchToFastest != null:
+        return autoSwitchToFastest();
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function(String url) setNetworkLine,
+    required TResult Function(List<String> ping) pingNetworkLine,
+    required TResult Function() autoSwitchToFastest,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case NetworkLineInitial():
+        return initial();
+      case NetworkLine():
+        return setNetworkLine(_that.url);
+      case PingNetworkLine():
+        return pingNetworkLine(_that.ping);
+      case AutoSwitchToFastest():
+        return autoSwitchToFastest();
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function(String url)? setNetworkLine,
+    TResult? Function(List<String> ping)? pingNetworkLine,
+    TResult? Function()? autoSwitchToFastest,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case NetworkLineInitial() when initial != null:
+        return initial();
+      case NetworkLine() when setNetworkLine != null:
+        return setNetworkLine(_that.url);
+      case PingNetworkLine() when pingNetworkLine != null:
+        return pingNetworkLine(_that.ping);
+      case AutoSwitchToFastest() when autoSwitchToFastest != null:
+        return autoSwitchToFastest();
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

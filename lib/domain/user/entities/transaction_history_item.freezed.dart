@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -326,6 +325,310 @@ class _$TransactionHistoryItemCopyWithImpl<$Res>
           : orderMode // ignore: cast_nullable_to_non_nullable
               as int?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [TransactionHistoryItem].
+extension TransactionHistoryItemPatterns on TransactionHistoryItem {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_TransactionHistoryItem value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TransactionHistoryItem() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_TransactionHistoryItem value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TransactionHistoryItem():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_TransactionHistoryItem value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TransactionHistoryItem() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'pool_id') int? poolId,
+            @JsonKey(name: 'pair_id') String? pairId,
+            @JsonKey(name: 'order_way') int? orderWay,
+            @JsonKey(name: 'symbol') String? symbol,
+            @JsonKey(name: 'pair_logo') String? pairLogo,
+            @JsonKey(name: 'share_rate') String? shareRate,
+            @JsonKey(name: 'pair_profit_size') String? pairProfitSize,
+            @JsonKey(name: 'size') String? size,
+            @JsonKey(name: 'leverage') String? leverage,
+            @JsonKey(name: 'entry_price') String? entryPrice,
+            @JsonKey(name: 'done_pnl') String? donePnl,
+            @JsonKey(name: 'share_pnl') String? sharePnl,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'action') int? action,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_logo') String? coinLogo,
+            @JsonKey(name: 'coin_price') String? coinPrice,
+            @JsonKey(name: 'amount') String? amount,
+            @JsonKey(name: 'available_balance') String? availableBalance,
+            @JsonKey(name: 'created_at') String? createdAt,
+            @JsonKey(name: 'order_mode') int? orderMode)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _TransactionHistoryItem() when $default != null:
+        return $default(
+            _that.id,
+            _that.poolId,
+            _that.pairId,
+            _that.orderWay,
+            _that.symbol,
+            _that.pairLogo,
+            _that.shareRate,
+            _that.pairProfitSize,
+            _that.size,
+            _that.leverage,
+            _that.entryPrice,
+            _that.donePnl,
+            _that.sharePnl,
+            _that.feeMode,
+            _that.accountId,
+            _that.action,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinLogo,
+            _that.coinPrice,
+            _that.amount,
+            _that.availableBalance,
+            _that.createdAt,
+            _that.orderMode);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'pool_id') int? poolId,
+            @JsonKey(name: 'pair_id') String? pairId,
+            @JsonKey(name: 'order_way') int? orderWay,
+            @JsonKey(name: 'symbol') String? symbol,
+            @JsonKey(name: 'pair_logo') String? pairLogo,
+            @JsonKey(name: 'share_rate') String? shareRate,
+            @JsonKey(name: 'pair_profit_size') String? pairProfitSize,
+            @JsonKey(name: 'size') String? size,
+            @JsonKey(name: 'leverage') String? leverage,
+            @JsonKey(name: 'entry_price') String? entryPrice,
+            @JsonKey(name: 'done_pnl') String? donePnl,
+            @JsonKey(name: 'share_pnl') String? sharePnl,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'action') int? action,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_logo') String? coinLogo,
+            @JsonKey(name: 'coin_price') String? coinPrice,
+            @JsonKey(name: 'amount') String? amount,
+            @JsonKey(name: 'available_balance') String? availableBalance,
+            @JsonKey(name: 'created_at') String? createdAt,
+            @JsonKey(name: 'order_mode') int? orderMode)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TransactionHistoryItem():
+        return $default(
+            _that.id,
+            _that.poolId,
+            _that.pairId,
+            _that.orderWay,
+            _that.symbol,
+            _that.pairLogo,
+            _that.shareRate,
+            _that.pairProfitSize,
+            _that.size,
+            _that.leverage,
+            _that.entryPrice,
+            _that.donePnl,
+            _that.sharePnl,
+            _that.feeMode,
+            _that.accountId,
+            _that.action,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinLogo,
+            _that.coinPrice,
+            _that.amount,
+            _that.availableBalance,
+            _that.createdAt,
+            _that.orderMode);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'id') String? id,
+            @JsonKey(name: 'pool_id') int? poolId,
+            @JsonKey(name: 'pair_id') String? pairId,
+            @JsonKey(name: 'order_way') int? orderWay,
+            @JsonKey(name: 'symbol') String? symbol,
+            @JsonKey(name: 'pair_logo') String? pairLogo,
+            @JsonKey(name: 'share_rate') String? shareRate,
+            @JsonKey(name: 'pair_profit_size') String? pairProfitSize,
+            @JsonKey(name: 'size') String? size,
+            @JsonKey(name: 'leverage') String? leverage,
+            @JsonKey(name: 'entry_price') String? entryPrice,
+            @JsonKey(name: 'done_pnl') String? donePnl,
+            @JsonKey(name: 'share_pnl') String? sharePnl,
+            @JsonKey(name: 'fee_mode') int? feeMode,
+            @JsonKey(name: 'account_id') String? accountId,
+            @JsonKey(name: 'action') int? action,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_logo') String? coinLogo,
+            @JsonKey(name: 'coin_price') String? coinPrice,
+            @JsonKey(name: 'amount') String? amount,
+            @JsonKey(name: 'available_balance') String? availableBalance,
+            @JsonKey(name: 'created_at') String? createdAt,
+            @JsonKey(name: 'order_mode') int? orderMode)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _TransactionHistoryItem() when $default != null:
+        return $default(
+            _that.id,
+            _that.poolId,
+            _that.pairId,
+            _that.orderWay,
+            _that.symbol,
+            _that.pairLogo,
+            _that.shareRate,
+            _that.pairProfitSize,
+            _that.size,
+            _that.leverage,
+            _that.entryPrice,
+            _that.donePnl,
+            _that.sharePnl,
+            _that.feeMode,
+            _that.accountId,
+            _that.action,
+            _that.coinCode,
+            _that.coinName,
+            _that.coinLogo,
+            _that.coinPrice,
+            _that.amount,
+            _that.availableBalance,
+            _that.createdAt,
+            _that.orderMode);
+      case _:
+        return null;
+    }
   }
 }
 

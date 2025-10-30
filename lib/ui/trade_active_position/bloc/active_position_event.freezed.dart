@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,512 @@ mixin _$ActivePositionEvent {
 class $ActivePositionEventCopyWith<$Res> {
   $ActivePositionEventCopyWith(
       ActivePositionEvent _, $Res Function(ActivePositionEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [ActivePositionEvent].
+extension ActivePositionEventPatterns on ActivePositionEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initial value)? initial,
+    TResult Function(Reverse value)? reverse,
+    TResult Function(Close value)? close,
+    TResult Function(SaveDontShowCloseOrderConfirm value)?
+        saveDontShowCloseOrderConfirm,
+    TResult Function(UpdateTpSlType value)? updateTpSlType,
+    TResult Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult Function(UpdateStopLoss value)? updateStopLoss,
+    TResult Function(ClearTpSl value)? clearTpSl,
+    TResult Function(SubmitTpSl value)? submitTpSl,
+    TResult Function(UpdateCollateral value)? updateCollateral,
+    TResult Function(SubmitCollateral value)? submitCollateral,
+    TResult Function(UpdatePairPrice value)? updatePairPrice,
+    TResult Function(UpdatePositions value)? updatePositions,
+    TResult Function(UpdateSinglePosition value)? updateSinglePosition,
+    TResult Function(ResetTpsl value)? resetTpsl,
+    TResult Function(UpdateTargetPositionSize value)? updateTargetPositionSize,
+    TResult Function(UpdateTargetPositionSizeByPercentage value)?
+        updateTargetPositionSizeByPercentage,
+    TResult Function(UpdateCrossEquity value)? updateCrossEquity,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial(_that);
+      case Reverse() when reverse != null:
+        return reverse(_that);
+      case Close() when close != null:
+        return close(_that);
+      case SaveDontShowCloseOrderConfirm()
+          when saveDontShowCloseOrderConfirm != null:
+        return saveDontShowCloseOrderConfirm(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl(_that);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that);
+      case UpdateSinglePosition() when updateSinglePosition != null:
+        return updateSinglePosition(_that);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that);
+      case UpdateTargetPositionSize() when updateTargetPositionSize != null:
+        return updateTargetPositionSize(_that);
+      case UpdateTargetPositionSizeByPercentage()
+          when updateTargetPositionSizeByPercentage != null:
+        return updateTargetPositionSizeByPercentage(_that);
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initial value) initial,
+    required TResult Function(Reverse value) reverse,
+    required TResult Function(Close value) close,
+    required TResult Function(SaveDontShowCloseOrderConfirm value)
+        saveDontShowCloseOrderConfirm,
+    required TResult Function(UpdateTpSlType value) updateTpSlType,
+    required TResult Function(UpdateTakeProfit value) updateTakeProfit,
+    required TResult Function(UpdateStopLoss value) updateStopLoss,
+    required TResult Function(ClearTpSl value) clearTpSl,
+    required TResult Function(SubmitTpSl value) submitTpSl,
+    required TResult Function(UpdateCollateral value) updateCollateral,
+    required TResult Function(SubmitCollateral value) submitCollateral,
+    required TResult Function(UpdatePairPrice value) updatePairPrice,
+    required TResult Function(UpdatePositions value) updatePositions,
+    required TResult Function(UpdateSinglePosition value) updateSinglePosition,
+    required TResult Function(ResetTpsl value) resetTpsl,
+    required TResult Function(UpdateTargetPositionSize value)
+        updateTargetPositionSize,
+    required TResult Function(UpdateTargetPositionSizeByPercentage value)
+        updateTargetPositionSizeByPercentage,
+    required TResult Function(UpdateCrossEquity value) updateCrossEquity,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial():
+        return initial(_that);
+      case Reverse():
+        return reverse(_that);
+      case Close():
+        return close(_that);
+      case SaveDontShowCloseOrderConfirm():
+        return saveDontShowCloseOrderConfirm(_that);
+      case UpdateTpSlType():
+        return updateTpSlType(_that);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that);
+      case UpdateStopLoss():
+        return updateStopLoss(_that);
+      case ClearTpSl():
+        return clearTpSl(_that);
+      case SubmitTpSl():
+        return submitTpSl(_that);
+      case UpdateCollateral():
+        return updateCollateral(_that);
+      case SubmitCollateral():
+        return submitCollateral(_that);
+      case UpdatePairPrice():
+        return updatePairPrice(_that);
+      case UpdatePositions():
+        return updatePositions(_that);
+      case UpdateSinglePosition():
+        return updateSinglePosition(_that);
+      case ResetTpsl():
+        return resetTpsl(_that);
+      case UpdateTargetPositionSize():
+        return updateTargetPositionSize(_that);
+      case UpdateTargetPositionSizeByPercentage():
+        return updateTargetPositionSizeByPercentage(_that);
+      case UpdateCrossEquity():
+        return updateCrossEquity(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initial value)? initial,
+    TResult? Function(Reverse value)? reverse,
+    TResult? Function(Close value)? close,
+    TResult? Function(SaveDontShowCloseOrderConfirm value)?
+        saveDontShowCloseOrderConfirm,
+    TResult? Function(UpdateTpSlType value)? updateTpSlType,
+    TResult? Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult? Function(UpdateStopLoss value)? updateStopLoss,
+    TResult? Function(ClearTpSl value)? clearTpSl,
+    TResult? Function(SubmitTpSl value)? submitTpSl,
+    TResult? Function(UpdateCollateral value)? updateCollateral,
+    TResult? Function(SubmitCollateral value)? submitCollateral,
+    TResult? Function(UpdatePairPrice value)? updatePairPrice,
+    TResult? Function(UpdatePositions value)? updatePositions,
+    TResult? Function(UpdateSinglePosition value)? updateSinglePosition,
+    TResult? Function(ResetTpsl value)? resetTpsl,
+    TResult? Function(UpdateTargetPositionSize value)? updateTargetPositionSize,
+    TResult? Function(UpdateTargetPositionSizeByPercentage value)?
+        updateTargetPositionSizeByPercentage,
+    TResult? Function(UpdateCrossEquity value)? updateCrossEquity,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial(_that);
+      case Reverse() when reverse != null:
+        return reverse(_that);
+      case Close() when close != null:
+        return close(_that);
+      case SaveDontShowCloseOrderConfirm()
+          when saveDontShowCloseOrderConfirm != null:
+        return saveDontShowCloseOrderConfirm(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl(_that);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that);
+      case UpdateSinglePosition() when updateSinglePosition != null:
+        return updateSinglePosition(_that);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that);
+      case UpdateTargetPositionSize() when updateTargetPositionSize != null:
+        return updateTargetPositionSize(_that);
+      case UpdateTargetPositionSizeByPercentage()
+          when updateTargetPositionSizeByPercentage != null:
+        return updateTargetPositionSizeByPercentage(_that);
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function(String positionId)? reverse,
+    TResult Function(PositionItem positionItem, String? closePositionSize)?
+        close,
+    TResult Function()? saveDontShowCloseOrderConfirm,
+    TResult Function(String positionId, TpSlType tpSlType)? updateTpSlType,
+    TResult Function(String positionId, String takeProfit)? updateTakeProfit,
+    TResult Function(String positionId, String stopLoss)? updateStopLoss,
+    TResult Function(String positionId)? clearTpSl,
+    TResult Function(String positionId)? submitTpSl,
+    TResult Function(String positionId, bool isAdd, String collateral)?
+        updateCollateral,
+    TResult Function(String positionId, bool isAdd)? submitCollateral,
+    TResult Function(List<PairListItem> pairs)? updatePairPrice,
+    TResult Function(List<PositionItem> positions)? updatePositions,
+    TResult Function(PositionItem position)? updateSinglePosition,
+    TResult Function(String positionId)? resetTpsl,
+    TResult Function(String positionId, String targetPositionSize)?
+        updateTargetPositionSize,
+    TResult Function(String positionId, String percentage)?
+        updateTargetPositionSizeByPercentage,
+    TResult Function(Map<String, CrossEquityItem> crossEquity)?
+        updateCrossEquity,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial();
+      case Reverse() when reverse != null:
+        return reverse(_that.positionId);
+      case Close() when close != null:
+        return close(_that.positionItem, _that.closePositionSize);
+      case SaveDontShowCloseOrderConfirm()
+          when saveDontShowCloseOrderConfirm != null:
+        return saveDontShowCloseOrderConfirm();
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.positionId, _that.tpSlType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.positionId, _that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.positionId, _that.stopLoss);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl(_that.positionId);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that.positionId);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(
+            _that.positionId, _that.isAdd, _that.collateral);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that.positionId, _that.isAdd);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that.pairs);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that.positions);
+      case UpdateSinglePosition() when updateSinglePosition != null:
+        return updateSinglePosition(_that.position);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that.positionId);
+      case UpdateTargetPositionSize() when updateTargetPositionSize != null:
+        return updateTargetPositionSize(
+            _that.positionId, _that.targetPositionSize);
+      case UpdateTargetPositionSizeByPercentage()
+          when updateTargetPositionSizeByPercentage != null:
+        return updateTargetPositionSizeByPercentage(
+            _that.positionId, _that.percentage);
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that.crossEquity);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function(String positionId) reverse,
+    required TResult Function(
+            PositionItem positionItem, String? closePositionSize)
+        close,
+    required TResult Function() saveDontShowCloseOrderConfirm,
+    required TResult Function(String positionId, TpSlType tpSlType)
+        updateTpSlType,
+    required TResult Function(String positionId, String takeProfit)
+        updateTakeProfit,
+    required TResult Function(String positionId, String stopLoss)
+        updateStopLoss,
+    required TResult Function(String positionId) clearTpSl,
+    required TResult Function(String positionId) submitTpSl,
+    required TResult Function(String positionId, bool isAdd, String collateral)
+        updateCollateral,
+    required TResult Function(String positionId, bool isAdd) submitCollateral,
+    required TResult Function(List<PairListItem> pairs) updatePairPrice,
+    required TResult Function(List<PositionItem> positions) updatePositions,
+    required TResult Function(PositionItem position) updateSinglePosition,
+    required TResult Function(String positionId) resetTpsl,
+    required TResult Function(String positionId, String targetPositionSize)
+        updateTargetPositionSize,
+    required TResult Function(String positionId, String percentage)
+        updateTargetPositionSizeByPercentage,
+    required TResult Function(Map<String, CrossEquityItem> crossEquity)
+        updateCrossEquity,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial():
+        return initial();
+      case Reverse():
+        return reverse(_that.positionId);
+      case Close():
+        return close(_that.positionItem, _that.closePositionSize);
+      case SaveDontShowCloseOrderConfirm():
+        return saveDontShowCloseOrderConfirm();
+      case UpdateTpSlType():
+        return updateTpSlType(_that.positionId, _that.tpSlType);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that.positionId, _that.takeProfit);
+      case UpdateStopLoss():
+        return updateStopLoss(_that.positionId, _that.stopLoss);
+      case ClearTpSl():
+        return clearTpSl(_that.positionId);
+      case SubmitTpSl():
+        return submitTpSl(_that.positionId);
+      case UpdateCollateral():
+        return updateCollateral(
+            _that.positionId, _that.isAdd, _that.collateral);
+      case SubmitCollateral():
+        return submitCollateral(_that.positionId, _that.isAdd);
+      case UpdatePairPrice():
+        return updatePairPrice(_that.pairs);
+      case UpdatePositions():
+        return updatePositions(_that.positions);
+      case UpdateSinglePosition():
+        return updateSinglePosition(_that.position);
+      case ResetTpsl():
+        return resetTpsl(_that.positionId);
+      case UpdateTargetPositionSize():
+        return updateTargetPositionSize(
+            _that.positionId, _that.targetPositionSize);
+      case UpdateTargetPositionSizeByPercentage():
+        return updateTargetPositionSizeByPercentage(
+            _that.positionId, _that.percentage);
+      case UpdateCrossEquity():
+        return updateCrossEquity(_that.crossEquity);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function(String positionId)? reverse,
+    TResult? Function(PositionItem positionItem, String? closePositionSize)?
+        close,
+    TResult? Function()? saveDontShowCloseOrderConfirm,
+    TResult? Function(String positionId, TpSlType tpSlType)? updateTpSlType,
+    TResult? Function(String positionId, String takeProfit)? updateTakeProfit,
+    TResult? Function(String positionId, String stopLoss)? updateStopLoss,
+    TResult? Function(String positionId)? clearTpSl,
+    TResult? Function(String positionId)? submitTpSl,
+    TResult? Function(String positionId, bool isAdd, String collateral)?
+        updateCollateral,
+    TResult? Function(String positionId, bool isAdd)? submitCollateral,
+    TResult? Function(List<PairListItem> pairs)? updatePairPrice,
+    TResult? Function(List<PositionItem> positions)? updatePositions,
+    TResult? Function(PositionItem position)? updateSinglePosition,
+    TResult? Function(String positionId)? resetTpsl,
+    TResult? Function(String positionId, String targetPositionSize)?
+        updateTargetPositionSize,
+    TResult? Function(String positionId, String percentage)?
+        updateTargetPositionSizeByPercentage,
+    TResult? Function(Map<String, CrossEquityItem> crossEquity)?
+        updateCrossEquity,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initial() when initial != null:
+        return initial();
+      case Reverse() when reverse != null:
+        return reverse(_that.positionId);
+      case Close() when close != null:
+        return close(_that.positionItem, _that.closePositionSize);
+      case SaveDontShowCloseOrderConfirm()
+          when saveDontShowCloseOrderConfirm != null:
+        return saveDontShowCloseOrderConfirm();
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.positionId, _that.tpSlType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.positionId, _that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.positionId, _that.stopLoss);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl(_that.positionId);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that.positionId);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(
+            _that.positionId, _that.isAdd, _that.collateral);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that.positionId, _that.isAdd);
+      case UpdatePairPrice() when updatePairPrice != null:
+        return updatePairPrice(_that.pairs);
+      case UpdatePositions() when updatePositions != null:
+        return updatePositions(_that.positions);
+      case UpdateSinglePosition() when updateSinglePosition != null:
+        return updateSinglePosition(_that.position);
+      case ResetTpsl() when resetTpsl != null:
+        return resetTpsl(_that.positionId);
+      case UpdateTargetPositionSize() when updateTargetPositionSize != null:
+        return updateTargetPositionSize(
+            _that.positionId, _that.targetPositionSize);
+      case UpdateTargetPositionSizeByPercentage()
+          when updateTargetPositionSizeByPercentage != null:
+        return updateTargetPositionSizeByPercentage(
+            _that.positionId, _that.percentage);
+      case UpdateCrossEquity() when updateCrossEquity != null:
+        return updateCrossEquity(_that.crossEquity);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

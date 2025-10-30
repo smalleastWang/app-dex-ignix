@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,217 @@ mixin _$ProfileDepositEvent {
 class $ProfileDepositEventCopyWith<$Res> {
   $ProfileDepositEventCopyWith(
       ProfileDepositEvent _, $Res Function(ProfileDepositEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [ProfileDepositEvent].
+extension ProfileDepositEventPatterns on ProfileDepositEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(SelectedOfCoinChain value)? selected,
+    TResult Function(CopyAddress value)? copyAddress,
+    TResult Function(GetDepositWallet value)? getDepositWallet,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that);
+      case CopyAddress() when copyAddress != null:
+        return copyAddress(_that);
+      case GetDepositWallet() when getDepositWallet != null:
+        return getDepositWallet(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(SelectedOfCoinChain value) selected,
+    required TResult Function(CopyAddress value) copyAddress,
+    required TResult Function(GetDepositWallet value) getDepositWallet,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case SelectedOfCoinChain():
+        return selected(_that);
+      case CopyAddress():
+        return copyAddress(_that);
+      case GetDepositWallet():
+        return getDepositWallet(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(SelectedOfCoinChain value)? selected,
+    TResult? Function(CopyAddress value)? copyAddress,
+    TResult? Function(GetDepositWallet value)? getDepositWallet,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that);
+      case CopyAddress() when copyAddress != null:
+        return copyAddress(_that);
+      case GetDepositWallet() when getDepositWallet != null:
+        return getDepositWallet(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String coinCode)? initialize,
+    TResult Function(CoinChainItem value)? selected,
+    TResult Function(bool isCopyAddress)? copyAddress,
+    TResult Function(CoinChainItem chain)? getDepositWallet,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.coinCode);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that.value);
+      case CopyAddress() when copyAddress != null:
+        return copyAddress(_that.isCopyAddress);
+      case GetDepositWallet() when getDepositWallet != null:
+        return getDepositWallet(_that.chain);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(String coinCode) initialize,
+    required TResult Function(CoinChainItem value) selected,
+    required TResult Function(bool isCopyAddress) copyAddress,
+    required TResult Function(CoinChainItem chain) getDepositWallet,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that.coinCode);
+      case SelectedOfCoinChain():
+        return selected(_that.value);
+      case CopyAddress():
+        return copyAddress(_that.isCopyAddress);
+      case GetDepositWallet():
+        return getDepositWallet(_that.chain);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String coinCode)? initialize,
+    TResult? Function(CoinChainItem value)? selected,
+    TResult? Function(bool isCopyAddress)? copyAddress,
+    TResult? Function(CoinChainItem chain)? getDepositWallet,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.coinCode);
+      case SelectedOfCoinChain() when selected != null:
+        return selected(_that.value);
+      case CopyAddress() when copyAddress != null:
+        return copyAddress(_that.isCopyAddress);
+      case GetDepositWallet() when getDepositWallet != null:
+        return getDepositWallet(_that.chain);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,365 @@ mixin _$PositionDetailEvent {
 class $PositionDetailEventCopyWith<$Res> {
   $PositionDetailEventCopyWith(
       PositionDetailEvent _, $Res Function(PositionDetailEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [PositionDetailEvent].
+extension PositionDetailEventPatterns on PositionDetailEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(UpdateTicker value)? updateTicker,
+    TResult Function(UpdateTpSlType value)? updateTpSlType,
+    TResult Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult Function(UpdateStopLoss value)? updateStopLoss,
+    TResult Function(ClearTpSl value)? clearTpSl,
+    TResult Function(SubmitTpSl value)? submitTpSl,
+    TResult Function(UpdateCollateral value)? updateCollateral,
+    TResult Function(SubmitCollateral value)? submitCollateral,
+    TResult Function(Reverse value)? reverse,
+    TResult Function(ClosePosition value)? closePosition,
+    TResult Function(DisableShowOrderConfirm value)? disableShowOrderConfirm,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl(_that);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that);
+      case Reverse() when reverse != null:
+        return reverse(_that);
+      case ClosePosition() when closePosition != null:
+        return closePosition(_that);
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(UpdateTicker value) updateTicker,
+    required TResult Function(UpdateTpSlType value) updateTpSlType,
+    required TResult Function(UpdateTakeProfit value) updateTakeProfit,
+    required TResult Function(UpdateStopLoss value) updateStopLoss,
+    required TResult Function(ClearTpSl value) clearTpSl,
+    required TResult Function(SubmitTpSl value) submitTpSl,
+    required TResult Function(UpdateCollateral value) updateCollateral,
+    required TResult Function(SubmitCollateral value) submitCollateral,
+    required TResult Function(Reverse value) reverse,
+    required TResult Function(ClosePosition value) closePosition,
+    required TResult Function(DisableShowOrderConfirm value)
+        disableShowOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case UpdateTicker():
+        return updateTicker(_that);
+      case UpdateTpSlType():
+        return updateTpSlType(_that);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that);
+      case UpdateStopLoss():
+        return updateStopLoss(_that);
+      case ClearTpSl():
+        return clearTpSl(_that);
+      case SubmitTpSl():
+        return submitTpSl(_that);
+      case UpdateCollateral():
+        return updateCollateral(_that);
+      case SubmitCollateral():
+        return submitCollateral(_that);
+      case Reverse():
+        return reverse(_that);
+      case ClosePosition():
+        return closePosition(_that);
+      case DisableShowOrderConfirm():
+        return disableShowOrderConfirm(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(UpdateTicker value)? updateTicker,
+    TResult? Function(UpdateTpSlType value)? updateTpSlType,
+    TResult? Function(UpdateTakeProfit value)? updateTakeProfit,
+    TResult? Function(UpdateStopLoss value)? updateStopLoss,
+    TResult? Function(ClearTpSl value)? clearTpSl,
+    TResult? Function(SubmitTpSl value)? submitTpSl,
+    TResult? Function(UpdateCollateral value)? updateCollateral,
+    TResult? Function(SubmitCollateral value)? submitCollateral,
+    TResult? Function(Reverse value)? reverse,
+    TResult? Function(ClosePosition value)? closePosition,
+    TResult? Function(DisableShowOrderConfirm value)? disableShowOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl(_that);
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl(_that);
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that);
+      case Reverse() when reverse != null:
+        return reverse(_that);
+      case ClosePosition() when closePosition != null:
+        return closePosition(_that);
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String positionId, PositionItem? newPositionItem)?
+        initialize,
+    TResult Function(SingleTicker singleTicker)? updateTicker,
+    TResult Function(TpSlType tpSlType)? updateTpSlType,
+    TResult Function(String takeProfit)? updateTakeProfit,
+    TResult Function(String stopLoss)? updateStopLoss,
+    TResult Function()? clearTpSl,
+    TResult Function()? submitTpSl,
+    TResult Function(bool isAdd, String collateral)? updateCollateral,
+    TResult Function(bool isAdd)? submitCollateral,
+    TResult Function()? reverse,
+    TResult Function(String? percentage)? closePosition,
+    TResult Function()? disableShowOrderConfirm,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.positionId, _that.newPositionItem);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that.singleTicker);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.tpSlType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.stopLoss);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl();
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl();
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that.isAdd, _that.collateral);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that.isAdd);
+      case Reverse() when reverse != null:
+        return reverse();
+      case ClosePosition() when closePosition != null:
+        return closePosition(_that.percentage);
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm();
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(String positionId, PositionItem? newPositionItem)
+        initialize,
+    required TResult Function(SingleTicker singleTicker) updateTicker,
+    required TResult Function(TpSlType tpSlType) updateTpSlType,
+    required TResult Function(String takeProfit) updateTakeProfit,
+    required TResult Function(String stopLoss) updateStopLoss,
+    required TResult Function() clearTpSl,
+    required TResult Function() submitTpSl,
+    required TResult Function(bool isAdd, String collateral) updateCollateral,
+    required TResult Function(bool isAdd) submitCollateral,
+    required TResult Function() reverse,
+    required TResult Function(String? percentage) closePosition,
+    required TResult Function() disableShowOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that.positionId, _that.newPositionItem);
+      case UpdateTicker():
+        return updateTicker(_that.singleTicker);
+      case UpdateTpSlType():
+        return updateTpSlType(_that.tpSlType);
+      case UpdateTakeProfit():
+        return updateTakeProfit(_that.takeProfit);
+      case UpdateStopLoss():
+        return updateStopLoss(_that.stopLoss);
+      case ClearTpSl():
+        return clearTpSl();
+      case SubmitTpSl():
+        return submitTpSl();
+      case UpdateCollateral():
+        return updateCollateral(_that.isAdd, _that.collateral);
+      case SubmitCollateral():
+        return submitCollateral(_that.isAdd);
+      case Reverse():
+        return reverse();
+      case ClosePosition():
+        return closePosition(_that.percentage);
+      case DisableShowOrderConfirm():
+        return disableShowOrderConfirm();
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String positionId, PositionItem? newPositionItem)?
+        initialize,
+    TResult? Function(SingleTicker singleTicker)? updateTicker,
+    TResult? Function(TpSlType tpSlType)? updateTpSlType,
+    TResult? Function(String takeProfit)? updateTakeProfit,
+    TResult? Function(String stopLoss)? updateStopLoss,
+    TResult? Function()? clearTpSl,
+    TResult? Function()? submitTpSl,
+    TResult? Function(bool isAdd, String collateral)? updateCollateral,
+    TResult? Function(bool isAdd)? submitCollateral,
+    TResult? Function()? reverse,
+    TResult? Function(String? percentage)? closePosition,
+    TResult? Function()? disableShowOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.positionId, _that.newPositionItem);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that.singleTicker);
+      case UpdateTpSlType() when updateTpSlType != null:
+        return updateTpSlType(_that.tpSlType);
+      case UpdateTakeProfit() when updateTakeProfit != null:
+        return updateTakeProfit(_that.takeProfit);
+      case UpdateStopLoss() when updateStopLoss != null:
+        return updateStopLoss(_that.stopLoss);
+      case ClearTpSl() when clearTpSl != null:
+        return clearTpSl();
+      case SubmitTpSl() when submitTpSl != null:
+        return submitTpSl();
+      case UpdateCollateral() when updateCollateral != null:
+        return updateCollateral(_that.isAdd, _that.collateral);
+      case SubmitCollateral() when submitCollateral != null:
+        return submitCollateral(_that.isAdd);
+      case Reverse() when reverse != null:
+        return reverse();
+      case ClosePosition() when closePosition != null:
+        return closePosition(_that.percentage);
+      case DisableShowOrderConfirm() when disableShowOrderConfirm != null:
+        return disableShowOrderConfirm();
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

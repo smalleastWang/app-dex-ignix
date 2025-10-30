@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -35,6 +34,244 @@ mixin _$ProfileWithdrawInternalEvent {
 class $ProfileWithdrawInternalEventCopyWith<$Res> {
   $ProfileWithdrawInternalEventCopyWith(ProfileWithdrawInternalEvent _,
       $Res Function(ProfileWithdrawInternalEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [ProfileWithdrawInternalEvent].
+extension ProfileWithdrawInternalEventPatterns on ProfileWithdrawInternalEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(ValidateUserId value)? validateUserId,
+    TResult Function(ValidateAmount value)? validateAmount,
+    TResult Function(Transfer value)? transfer,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case ValidateUserId() when validateUserId != null:
+        return validateUserId(_that);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(_that);
+      case Transfer() when transfer != null:
+        return transfer(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(ValidateUserId value) validateUserId,
+    required TResult Function(ValidateAmount value) validateAmount,
+    required TResult Function(Transfer value) transfer,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case ValidateUserId():
+        return validateUserId(_that);
+      case ValidateAmount():
+        return validateAmount(_that);
+      case Transfer():
+        return transfer(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(ValidateUserId value)? validateUserId,
+    TResult? Function(ValidateAmount value)? validateAmount,
+    TResult? Function(Transfer value)? transfer,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case ValidateUserId() when validateUserId != null:
+        return validateUserId(_that);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(_that);
+      case Transfer() when transfer != null:
+        return transfer(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String coinCode)? initialize,
+    TResult Function(String userId, String emptyUserIdMessage,
+            String invalidUserIdMessage)?
+        validateUserId,
+    TResult Function(String amount, String emptyAmountMessage,
+            String invalidAmountMessage)?
+        validateAmount,
+    TResult Function(String accountId, String coinCode, String amount,
+            String toAccountId)?
+        transfer,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.coinCode);
+      case ValidateUserId() when validateUserId != null:
+        return validateUserId(
+            _that.userId, _that.emptyUserIdMessage, _that.invalidUserIdMessage);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(
+            _that.amount, _that.emptyAmountMessage, _that.invalidAmountMessage);
+      case Transfer() when transfer != null:
+        return transfer(
+            _that.accountId, _that.coinCode, _that.amount, _that.toAccountId);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(String coinCode) initialize,
+    required TResult Function(String userId, String emptyUserIdMessage,
+            String invalidUserIdMessage)
+        validateUserId,
+    required TResult Function(String amount, String emptyAmountMessage,
+            String invalidAmountMessage)
+        validateAmount,
+    required TResult Function(String accountId, String coinCode, String amount,
+            String toAccountId)
+        transfer,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that.coinCode);
+      case ValidateUserId():
+        return validateUserId(
+            _that.userId, _that.emptyUserIdMessage, _that.invalidUserIdMessage);
+      case ValidateAmount():
+        return validateAmount(
+            _that.amount, _that.emptyAmountMessage, _that.invalidAmountMessage);
+      case Transfer():
+        return transfer(
+            _that.accountId, _that.coinCode, _that.amount, _that.toAccountId);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String coinCode)? initialize,
+    TResult? Function(String userId, String emptyUserIdMessage,
+            String invalidUserIdMessage)?
+        validateUserId,
+    TResult? Function(String amount, String emptyAmountMessage,
+            String invalidAmountMessage)?
+        validateAmount,
+    TResult? Function(String accountId, String coinCode, String amount,
+            String toAccountId)?
+        transfer,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.coinCode);
+      case ValidateUserId() when validateUserId != null:
+        return validateUserId(
+            _that.userId, _that.emptyUserIdMessage, _that.invalidUserIdMessage);
+      case ValidateAmount() when validateAmount != null:
+        return validateAmount(
+            _that.amount, _that.emptyAmountMessage, _that.invalidAmountMessage);
+      case Transfer() when transfer != null:
+        return transfer(
+            _that.accountId, _that.coinCode, _that.amount, _that.toAccountId);
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

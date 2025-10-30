@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -76,6 +75,166 @@ class _$UserAssetsCopyWithImpl<$Res> implements $UserAssetsCopyWith<$Res> {
           : list // ignore: cast_nullable_to_non_nullable
               as List<UserAssetsItem>?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [UserAssets].
+extension UserAssetsPatterns on UserAssets {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_UserAssets value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssets() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_UserAssets value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssets():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_UserAssets value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssets() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'list') List<UserAssetsItem>? list)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssets() when $default != null:
+        return $default(_that.list);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'list') List<UserAssetsItem>? list)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssets():
+        return $default(_that.list);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(@JsonKey(name: 'list') List<UserAssetsItem>? list)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssets() when $default != null:
+        return $default(_that.list);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -379,6 +538,244 @@ class _$UserAssetsItemCopyWithImpl<$Res>
     return $CoinSubInfoCopyWith<$Res>(_self.coinSubInfo!, (value) {
       return _then(_self.copyWith(coinSubInfo: value));
     });
+  }
+}
+
+/// Adds pattern-matching-related methods to [UserAssetsItem].
+extension UserAssetsItemPatterns on UserAssetsItem {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_UserAssetsItem value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssetsItem() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_UserAssetsItem value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssetsItem():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_UserAssetsItem value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssetsItem() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'coin_address') String? coinAddress,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'available_balance') String? availableBalance,
+            @JsonKey(name: 'freeze_balance') String? freezeBalance,
+            @JsonKey(name: 'max_withdraw_amount') String? maxWithdrawAmount,
+            @JsonKey(name: 'simulation_balance') String? simulationBalance,
+            @JsonKey(name: 'un_pnl') String? unPnl,
+            @JsonKey(name: 'wd_frz') String? wdFrz,
+            @JsonKey(name: 'cro_un_pnl') String? croUnPnl,
+            @JsonKey(name: 'isol_un_pnl') String? isolUnPnl,
+            @JsonKey(name: 'isol_frz') String? isolFrz,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_sub_info') CoinSubInfo? coinSubInfo)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssetsItem() when $default != null:
+        return $default(
+            _that.coinAddress,
+            _that.coinCode,
+            _that.availableBalance,
+            _that.freezeBalance,
+            _that.maxWithdrawAmount,
+            _that.simulationBalance,
+            _that.unPnl,
+            _that.wdFrz,
+            _that.croUnPnl,
+            _that.isolUnPnl,
+            _that.isolFrz,
+            _that.coinName,
+            _that.coinSubInfo);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(
+            @JsonKey(name: 'coin_address') String? coinAddress,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'available_balance') String? availableBalance,
+            @JsonKey(name: 'freeze_balance') String? freezeBalance,
+            @JsonKey(name: 'max_withdraw_amount') String? maxWithdrawAmount,
+            @JsonKey(name: 'simulation_balance') String? simulationBalance,
+            @JsonKey(name: 'un_pnl') String? unPnl,
+            @JsonKey(name: 'wd_frz') String? wdFrz,
+            @JsonKey(name: 'cro_un_pnl') String? croUnPnl,
+            @JsonKey(name: 'isol_un_pnl') String? isolUnPnl,
+            @JsonKey(name: 'isol_frz') String? isolFrz,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_sub_info') CoinSubInfo? coinSubInfo)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssetsItem():
+        return $default(
+            _that.coinAddress,
+            _that.coinCode,
+            _that.availableBalance,
+            _that.freezeBalance,
+            _that.maxWithdrawAmount,
+            _that.simulationBalance,
+            _that.unPnl,
+            _that.wdFrz,
+            _that.croUnPnl,
+            _that.isolUnPnl,
+            _that.isolFrz,
+            _that.coinName,
+            _that.coinSubInfo);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(
+            @JsonKey(name: 'coin_address') String? coinAddress,
+            @JsonKey(name: 'coin_code') String? coinCode,
+            @JsonKey(name: 'available_balance') String? availableBalance,
+            @JsonKey(name: 'freeze_balance') String? freezeBalance,
+            @JsonKey(name: 'max_withdraw_amount') String? maxWithdrawAmount,
+            @JsonKey(name: 'simulation_balance') String? simulationBalance,
+            @JsonKey(name: 'un_pnl') String? unPnl,
+            @JsonKey(name: 'wd_frz') String? wdFrz,
+            @JsonKey(name: 'cro_un_pnl') String? croUnPnl,
+            @JsonKey(name: 'isol_un_pnl') String? isolUnPnl,
+            @JsonKey(name: 'isol_frz') String? isolFrz,
+            @JsonKey(name: 'coin_name') String? coinName,
+            @JsonKey(name: 'coin_sub_info') CoinSubInfo? coinSubInfo)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _UserAssetsItem() when $default != null:
+        return $default(
+            _that.coinAddress,
+            _that.coinCode,
+            _that.availableBalance,
+            _that.freezeBalance,
+            _that.maxWithdrawAmount,
+            _that.simulationBalance,
+            _that.unPnl,
+            _that.wdFrz,
+            _that.croUnPnl,
+            _that.isolUnPnl,
+            _that.isolFrz,
+            _that.coinName,
+            _that.coinSubInfo);
+      case _:
+        return null;
+    }
   }
 }
 
@@ -709,6 +1106,169 @@ class _$CoinSubInfoCopyWithImpl<$Res> implements $CoinSubInfoCopyWith<$Res> {
           : logo // ignore: cast_nullable_to_non_nullable
               as String?,
     ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [CoinSubInfo].
+extension CoinSubInfoPatterns on CoinSubInfo {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_CoinSubInfo value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CoinSubInfo() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_CoinSubInfo value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CoinSubInfo():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_CoinSubInfo value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CoinSubInfo() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'price') String? price,
+            @JsonKey(name: 'logo') String? logo)?
+        $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _CoinSubInfo() when $default != null:
+        return $default(_that.price, _that.logo);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(@JsonKey(name: 'price') String? price,
+            @JsonKey(name: 'logo') String? logo)
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CoinSubInfo():
+        return $default(_that.price, _that.logo);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(@JsonKey(name: 'price') String? price,
+            @JsonKey(name: 'logo') String? logo)?
+        $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _CoinSubInfo() when $default != null:
+        return $default(_that.price, _that.logo);
+      case _:
+        return null;
+    }
   }
 }
 

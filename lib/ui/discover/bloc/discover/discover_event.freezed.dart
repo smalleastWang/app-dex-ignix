@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -33,6 +32,490 @@ mixin _$DiscoverEvent {
 /// @nodoc
 class $DiscoverEventCopyWith<$Res> {
   $DiscoverEventCopyWith(DiscoverEvent _, $Res Function(DiscoverEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [DiscoverEvent].
+extension DiscoverEventPatterns on DiscoverEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(AuthSwitchAmount value)? authSwitchAmount,
+    TResult Function(HiddenAdv value)? hiddenAdv,
+    TResult Function(MergeAdv value)? mergeAdv,
+    TResult Function(HiddenTradingCurve value)? hiddenTradingCurve,
+    TResult Function(InnovationConfirmAlert value)? innovationConfirmAlert,
+    TResult Function(PairsUpdated value)? pairsUpdated,
+    TResult Function(FavoritesUpdated value)? favoritesUpdated,
+    TResult Function(NewListingsUpdated value)? newListingsUpdated,
+    TResult Function(MemesUpdated value)? memesUpdated,
+    TResult Function(InnovationsUpdated value)? innovationsUpdated,
+    TResult Function(ReloadAllPairs value)? reloadAllPairs,
+    TResult Function(ReloadPairs value)? reloadPairs,
+    TResult Function(ReloadNewListings value)? reloadNewListings,
+    TResult Function(ReloadMemes value)? reloadMemes,
+    TResult Function(ReloadInnovations value)? reloadInnovations,
+    TResult Function(SearchTermChanged value)? searchTermChanged,
+    TResult Function(GetHomePairs value)? getHomePairs,
+    TResult Function(GetNotices value)? getNotices,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case AuthSwitchAmount() when authSwitchAmount != null:
+        return authSwitchAmount(_that);
+      case HiddenAdv() when hiddenAdv != null:
+        return hiddenAdv(_that);
+      case MergeAdv() when mergeAdv != null:
+        return mergeAdv(_that);
+      case HiddenTradingCurve() when hiddenTradingCurve != null:
+        return hiddenTradingCurve(_that);
+      case InnovationConfirmAlert() when innovationConfirmAlert != null:
+        return innovationConfirmAlert(_that);
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that);
+      case FavoritesUpdated() when favoritesUpdated != null:
+        return favoritesUpdated(_that);
+      case NewListingsUpdated() when newListingsUpdated != null:
+        return newListingsUpdated(_that);
+      case MemesUpdated() when memesUpdated != null:
+        return memesUpdated(_that);
+      case InnovationsUpdated() when innovationsUpdated != null:
+        return innovationsUpdated(_that);
+      case ReloadAllPairs() when reloadAllPairs != null:
+        return reloadAllPairs(_that);
+      case ReloadPairs() when reloadPairs != null:
+        return reloadPairs(_that);
+      case ReloadNewListings() when reloadNewListings != null:
+        return reloadNewListings(_that);
+      case ReloadMemes() when reloadMemes != null:
+        return reloadMemes(_that);
+      case ReloadInnovations() when reloadInnovations != null:
+        return reloadInnovations(_that);
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that);
+      case GetHomePairs() when getHomePairs != null:
+        return getHomePairs(_that);
+      case GetNotices() when getNotices != null:
+        return getNotices(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(AuthSwitchAmount value) authSwitchAmount,
+    required TResult Function(HiddenAdv value) hiddenAdv,
+    required TResult Function(MergeAdv value) mergeAdv,
+    required TResult Function(HiddenTradingCurve value) hiddenTradingCurve,
+    required TResult Function(InnovationConfirmAlert value)
+        innovationConfirmAlert,
+    required TResult Function(PairsUpdated value) pairsUpdated,
+    required TResult Function(FavoritesUpdated value) favoritesUpdated,
+    required TResult Function(NewListingsUpdated value) newListingsUpdated,
+    required TResult Function(MemesUpdated value) memesUpdated,
+    required TResult Function(InnovationsUpdated value) innovationsUpdated,
+    required TResult Function(ReloadAllPairs value) reloadAllPairs,
+    required TResult Function(ReloadPairs value) reloadPairs,
+    required TResult Function(ReloadNewListings value) reloadNewListings,
+    required TResult Function(ReloadMemes value) reloadMemes,
+    required TResult Function(ReloadInnovations value) reloadInnovations,
+    required TResult Function(SearchTermChanged value) searchTermChanged,
+    required TResult Function(GetHomePairs value) getHomePairs,
+    required TResult Function(GetNotices value) getNotices,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case AuthSwitchAmount():
+        return authSwitchAmount(_that);
+      case HiddenAdv():
+        return hiddenAdv(_that);
+      case MergeAdv():
+        return mergeAdv(_that);
+      case HiddenTradingCurve():
+        return hiddenTradingCurve(_that);
+      case InnovationConfirmAlert():
+        return innovationConfirmAlert(_that);
+      case PairsUpdated():
+        return pairsUpdated(_that);
+      case FavoritesUpdated():
+        return favoritesUpdated(_that);
+      case NewListingsUpdated():
+        return newListingsUpdated(_that);
+      case MemesUpdated():
+        return memesUpdated(_that);
+      case InnovationsUpdated():
+        return innovationsUpdated(_that);
+      case ReloadAllPairs():
+        return reloadAllPairs(_that);
+      case ReloadPairs():
+        return reloadPairs(_that);
+      case ReloadNewListings():
+        return reloadNewListings(_that);
+      case ReloadMemes():
+        return reloadMemes(_that);
+      case ReloadInnovations():
+        return reloadInnovations(_that);
+      case SearchTermChanged():
+        return searchTermChanged(_that);
+      case GetHomePairs():
+        return getHomePairs(_that);
+      case GetNotices():
+        return getNotices(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(AuthSwitchAmount value)? authSwitchAmount,
+    TResult? Function(HiddenAdv value)? hiddenAdv,
+    TResult? Function(MergeAdv value)? mergeAdv,
+    TResult? Function(HiddenTradingCurve value)? hiddenTradingCurve,
+    TResult? Function(InnovationConfirmAlert value)? innovationConfirmAlert,
+    TResult? Function(PairsUpdated value)? pairsUpdated,
+    TResult? Function(FavoritesUpdated value)? favoritesUpdated,
+    TResult? Function(NewListingsUpdated value)? newListingsUpdated,
+    TResult? Function(MemesUpdated value)? memesUpdated,
+    TResult? Function(InnovationsUpdated value)? innovationsUpdated,
+    TResult? Function(ReloadAllPairs value)? reloadAllPairs,
+    TResult? Function(ReloadPairs value)? reloadPairs,
+    TResult? Function(ReloadNewListings value)? reloadNewListings,
+    TResult? Function(ReloadMemes value)? reloadMemes,
+    TResult? Function(ReloadInnovations value)? reloadInnovations,
+    TResult? Function(SearchTermChanged value)? searchTermChanged,
+    TResult? Function(GetHomePairs value)? getHomePairs,
+    TResult? Function(GetNotices value)? getNotices,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case AuthSwitchAmount() when authSwitchAmount != null:
+        return authSwitchAmount(_that);
+      case HiddenAdv() when hiddenAdv != null:
+        return hiddenAdv(_that);
+      case MergeAdv() when mergeAdv != null:
+        return mergeAdv(_that);
+      case HiddenTradingCurve() when hiddenTradingCurve != null:
+        return hiddenTradingCurve(_that);
+      case InnovationConfirmAlert() when innovationConfirmAlert != null:
+        return innovationConfirmAlert(_that);
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that);
+      case FavoritesUpdated() when favoritesUpdated != null:
+        return favoritesUpdated(_that);
+      case NewListingsUpdated() when newListingsUpdated != null:
+        return newListingsUpdated(_that);
+      case MemesUpdated() when memesUpdated != null:
+        return memesUpdated(_that);
+      case InnovationsUpdated() when innovationsUpdated != null:
+        return innovationsUpdated(_that);
+      case ReloadAllPairs() when reloadAllPairs != null:
+        return reloadAllPairs(_that);
+      case ReloadPairs() when reloadPairs != null:
+        return reloadPairs(_that);
+      case ReloadNewListings() when reloadNewListings != null:
+        return reloadNewListings(_that);
+      case ReloadMemes() when reloadMemes != null:
+        return reloadMemes(_that);
+      case ReloadInnovations() when reloadInnovations != null:
+        return reloadInnovations(_that);
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that);
+      case GetHomePairs() when getHomePairs != null:
+        return getHomePairs(_that);
+      case GetNotices() when getNotices != null:
+        return getNotices(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initialize,
+    TResult Function()? authSwitchAmount,
+    TResult Function(bool? isHidden)? hiddenAdv,
+    TResult Function(bool? isMerge)? mergeAdv,
+    TResult Function(bool? isTradingCurve)? hiddenTradingCurve,
+    TResult Function(bool isDontShowAgain)? innovationConfirmAlert,
+    TResult Function(List<PairListItem> pairs)? pairsUpdated,
+    TResult Function(List<PairListItem> favorites)? favoritesUpdated,
+    TResult Function(List<PairListItem> newListings)? newListingsUpdated,
+    TResult Function(List<PairListItem> memes)? memesUpdated,
+    TResult Function(List<PairListItem> innovations)? innovationsUpdated,
+    TResult Function()? reloadAllPairs,
+    TResult Function()? reloadPairs,
+    TResult Function()? reloadNewListings,
+    TResult Function()? reloadMemes,
+    TResult Function()? reloadInnovations,
+    TResult Function(String searchTerm)? searchTermChanged,
+    TResult Function()? getHomePairs,
+    TResult Function()? getNotices,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize();
+      case AuthSwitchAmount() when authSwitchAmount != null:
+        return authSwitchAmount();
+      case HiddenAdv() when hiddenAdv != null:
+        return hiddenAdv(_that.isHidden);
+      case MergeAdv() when mergeAdv != null:
+        return mergeAdv(_that.isMerge);
+      case HiddenTradingCurve() when hiddenTradingCurve != null:
+        return hiddenTradingCurve(_that.isTradingCurve);
+      case InnovationConfirmAlert() when innovationConfirmAlert != null:
+        return innovationConfirmAlert(_that.isDontShowAgain);
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that.pairs);
+      case FavoritesUpdated() when favoritesUpdated != null:
+        return favoritesUpdated(_that.favorites);
+      case NewListingsUpdated() when newListingsUpdated != null:
+        return newListingsUpdated(_that.newListings);
+      case MemesUpdated() when memesUpdated != null:
+        return memesUpdated(_that.memes);
+      case InnovationsUpdated() when innovationsUpdated != null:
+        return innovationsUpdated(_that.innovations);
+      case ReloadAllPairs() when reloadAllPairs != null:
+        return reloadAllPairs();
+      case ReloadPairs() when reloadPairs != null:
+        return reloadPairs();
+      case ReloadNewListings() when reloadNewListings != null:
+        return reloadNewListings();
+      case ReloadMemes() when reloadMemes != null:
+        return reloadMemes();
+      case ReloadInnovations() when reloadInnovations != null:
+        return reloadInnovations();
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that.searchTerm);
+      case GetHomePairs() when getHomePairs != null:
+        return getHomePairs();
+      case GetNotices() when getNotices != null:
+        return getNotices();
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initialize,
+    required TResult Function() authSwitchAmount,
+    required TResult Function(bool? isHidden) hiddenAdv,
+    required TResult Function(bool? isMerge) mergeAdv,
+    required TResult Function(bool? isTradingCurve) hiddenTradingCurve,
+    required TResult Function(bool isDontShowAgain) innovationConfirmAlert,
+    required TResult Function(List<PairListItem> pairs) pairsUpdated,
+    required TResult Function(List<PairListItem> favorites) favoritesUpdated,
+    required TResult Function(List<PairListItem> newListings)
+        newListingsUpdated,
+    required TResult Function(List<PairListItem> memes) memesUpdated,
+    required TResult Function(List<PairListItem> innovations)
+        innovationsUpdated,
+    required TResult Function() reloadAllPairs,
+    required TResult Function() reloadPairs,
+    required TResult Function() reloadNewListings,
+    required TResult Function() reloadMemes,
+    required TResult Function() reloadInnovations,
+    required TResult Function(String searchTerm) searchTermChanged,
+    required TResult Function() getHomePairs,
+    required TResult Function() getNotices,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize();
+      case AuthSwitchAmount():
+        return authSwitchAmount();
+      case HiddenAdv():
+        return hiddenAdv(_that.isHidden);
+      case MergeAdv():
+        return mergeAdv(_that.isMerge);
+      case HiddenTradingCurve():
+        return hiddenTradingCurve(_that.isTradingCurve);
+      case InnovationConfirmAlert():
+        return innovationConfirmAlert(_that.isDontShowAgain);
+      case PairsUpdated():
+        return pairsUpdated(_that.pairs);
+      case FavoritesUpdated():
+        return favoritesUpdated(_that.favorites);
+      case NewListingsUpdated():
+        return newListingsUpdated(_that.newListings);
+      case MemesUpdated():
+        return memesUpdated(_that.memes);
+      case InnovationsUpdated():
+        return innovationsUpdated(_that.innovations);
+      case ReloadAllPairs():
+        return reloadAllPairs();
+      case ReloadPairs():
+        return reloadPairs();
+      case ReloadNewListings():
+        return reloadNewListings();
+      case ReloadMemes():
+        return reloadMemes();
+      case ReloadInnovations():
+        return reloadInnovations();
+      case SearchTermChanged():
+        return searchTermChanged(_that.searchTerm);
+      case GetHomePairs():
+        return getHomePairs();
+      case GetNotices():
+        return getNotices();
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initialize,
+    TResult? Function()? authSwitchAmount,
+    TResult? Function(bool? isHidden)? hiddenAdv,
+    TResult? Function(bool? isMerge)? mergeAdv,
+    TResult? Function(bool? isTradingCurve)? hiddenTradingCurve,
+    TResult? Function(bool isDontShowAgain)? innovationConfirmAlert,
+    TResult? Function(List<PairListItem> pairs)? pairsUpdated,
+    TResult? Function(List<PairListItem> favorites)? favoritesUpdated,
+    TResult? Function(List<PairListItem> newListings)? newListingsUpdated,
+    TResult? Function(List<PairListItem> memes)? memesUpdated,
+    TResult? Function(List<PairListItem> innovations)? innovationsUpdated,
+    TResult? Function()? reloadAllPairs,
+    TResult? Function()? reloadPairs,
+    TResult? Function()? reloadNewListings,
+    TResult? Function()? reloadMemes,
+    TResult? Function()? reloadInnovations,
+    TResult? Function(String searchTerm)? searchTermChanged,
+    TResult? Function()? getHomePairs,
+    TResult? Function()? getNotices,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize();
+      case AuthSwitchAmount() when authSwitchAmount != null:
+        return authSwitchAmount();
+      case HiddenAdv() when hiddenAdv != null:
+        return hiddenAdv(_that.isHidden);
+      case MergeAdv() when mergeAdv != null:
+        return mergeAdv(_that.isMerge);
+      case HiddenTradingCurve() when hiddenTradingCurve != null:
+        return hiddenTradingCurve(_that.isTradingCurve);
+      case InnovationConfirmAlert() when innovationConfirmAlert != null:
+        return innovationConfirmAlert(_that.isDontShowAgain);
+      case PairsUpdated() when pairsUpdated != null:
+        return pairsUpdated(_that.pairs);
+      case FavoritesUpdated() when favoritesUpdated != null:
+        return favoritesUpdated(_that.favorites);
+      case NewListingsUpdated() when newListingsUpdated != null:
+        return newListingsUpdated(_that.newListings);
+      case MemesUpdated() when memesUpdated != null:
+        return memesUpdated(_that.memes);
+      case InnovationsUpdated() when innovationsUpdated != null:
+        return innovationsUpdated(_that.innovations);
+      case ReloadAllPairs() when reloadAllPairs != null:
+        return reloadAllPairs();
+      case ReloadPairs() when reloadPairs != null:
+        return reloadPairs();
+      case ReloadNewListings() when reloadNewListings != null:
+        return reloadNewListings();
+      case ReloadMemes() when reloadMemes != null:
+        return reloadMemes();
+      case ReloadInnovations() when reloadInnovations != null:
+        return reloadInnovations();
+      case SearchTermChanged() when searchTermChanged != null:
+        return searchTermChanged(_that.searchTerm);
+      case GetHomePairs() when getHomePairs != null:
+        return getHomePairs();
+      case GetNotices() when getNotices != null:
+        return getNotices();
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

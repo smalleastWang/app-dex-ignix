@@ -1,6 +1,5 @@
-// dart format width=80
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -34,6 +33,243 @@ mixin _$ReverseOrderConfirmEvent {
 class $ReverseOrderConfirmEventCopyWith<$Res> {
   $ReverseOrderConfirmEventCopyWith(
       ReverseOrderConfirmEvent _, $Res Function(ReverseOrderConfirmEvent) __);
+}
+
+/// Adds pattern-matching-related methods to [ReverseOrderConfirmEvent].
+extension ReverseOrderConfirmEventPatterns on ReverseOrderConfirmEvent {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(Initialize value)? initialize,
+    TResult Function(UpdateTicker value)? updateTicker,
+    TResult Function(SubmitReverseOrder value)? submitReverseOrder,
+    TResult Function(PositionClosed value)? positionClosed,
+    TResult Function(SaveDontShowReverseOrderConfirm value)?
+        saveDontShowReverseOrderConfirm,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that);
+      case SubmitReverseOrder() when submitReverseOrder != null:
+        return submitReverseOrder(_that);
+      case PositionClosed() when positionClosed != null:
+        return positionClosed(_that);
+      case SaveDontShowReverseOrderConfirm()
+          when saveDontShowReverseOrderConfirm != null:
+        return saveDontShowReverseOrderConfirm(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(Initialize value) initialize,
+    required TResult Function(UpdateTicker value) updateTicker,
+    required TResult Function(SubmitReverseOrder value) submitReverseOrder,
+    required TResult Function(PositionClosed value) positionClosed,
+    required TResult Function(SaveDontShowReverseOrderConfirm value)
+        saveDontShowReverseOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that);
+      case UpdateTicker():
+        return updateTicker(_that);
+      case SubmitReverseOrder():
+        return submitReverseOrder(_that);
+      case PositionClosed():
+        return positionClosed(_that);
+      case SaveDontShowReverseOrderConfirm():
+        return saveDontShowReverseOrderConfirm(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(Initialize value)? initialize,
+    TResult? Function(UpdateTicker value)? updateTicker,
+    TResult? Function(SubmitReverseOrder value)? submitReverseOrder,
+    TResult? Function(PositionClosed value)? positionClosed,
+    TResult? Function(SaveDontShowReverseOrderConfirm value)?
+        saveDontShowReverseOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that);
+      case SubmitReverseOrder() when submitReverseOrder != null:
+        return submitReverseOrder(_that);
+      case PositionClosed() when positionClosed != null:
+        return positionClosed(_that);
+      case SaveDontShowReverseOrderConfirm()
+          when saveDontShowReverseOrderConfirm != null:
+        return saveDontShowReverseOrderConfirm(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(String positionId, String positionSize)? initialize,
+    TResult Function(SingleTicker singleTicker)? updateTicker,
+    TResult Function(String positionId)? submitReverseOrder,
+    TResult Function(String positionId)? positionClosed,
+    TResult Function()? saveDontShowReverseOrderConfirm,
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.positionId, _that.positionSize);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that.singleTicker);
+      case SubmitReverseOrder() when submitReverseOrder != null:
+        return submitReverseOrder(_that.positionId);
+      case PositionClosed() when positionClosed != null:
+        return positionClosed(_that.positionId);
+      case SaveDontShowReverseOrderConfirm()
+          when saveDontShowReverseOrderConfirm != null:
+        return saveDontShowReverseOrderConfirm();
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(String positionId, String positionSize)
+        initialize,
+    required TResult Function(SingleTicker singleTicker) updateTicker,
+    required TResult Function(String positionId) submitReverseOrder,
+    required TResult Function(String positionId) positionClosed,
+    required TResult Function() saveDontShowReverseOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize():
+        return initialize(_that.positionId, _that.positionSize);
+      case UpdateTicker():
+        return updateTicker(_that.singleTicker);
+      case SubmitReverseOrder():
+        return submitReverseOrder(_that.positionId);
+      case PositionClosed():
+        return positionClosed(_that.positionId);
+      case SaveDontShowReverseOrderConfirm():
+        return saveDontShowReverseOrderConfirm();
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(String positionId, String positionSize)? initialize,
+    TResult? Function(SingleTicker singleTicker)? updateTicker,
+    TResult? Function(String positionId)? submitReverseOrder,
+    TResult? Function(String positionId)? positionClosed,
+    TResult? Function()? saveDontShowReverseOrderConfirm,
+  }) {
+    final _that = this;
+    switch (_that) {
+      case Initialize() when initialize != null:
+        return initialize(_that.positionId, _that.positionSize);
+      case UpdateTicker() when updateTicker != null:
+        return updateTicker(_that.singleTicker);
+      case SubmitReverseOrder() when submitReverseOrder != null:
+        return submitReverseOrder(_that.positionId);
+      case PositionClosed() when positionClosed != null:
+        return positionClosed(_that.positionId);
+      case SaveDontShowReverseOrderConfirm()
+          when saveDontShowReverseOrderConfirm != null:
+        return saveDontShowReverseOrderConfirm();
+      case _:
+        return null;
+    }
+  }
 }
 
 /// @nodoc

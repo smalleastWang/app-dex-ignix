@@ -9,7 +9,7 @@
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>one.surf.protocol.prod</string>
+	<string>one.surf.protocol.sit</string>
 	<key>PROJECT_ID</key>
 	<string>surf-protocol</string>
 	<key>STORAGE_BUCKET</key>
@@ -25,6 +25,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:1098666815663:ios:e3afb704d9c0ad6c35a45a</string>
+	<string>1:1098666815663:ios:8c785bb7315ba41c35a45a</string>
 </dict>
 </plist>
