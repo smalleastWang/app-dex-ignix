@@ -1,11 +1,5 @@
 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <g id="Frame 2085662043">
-        <g id="Group 1321320142">
-            <circle id="Ellipse 2159" cx="8" cy="8" r="6.3" stroke="white" stroke-width="1.4" />
-            <path id="Vector 664" d="M7 6V10L5 8.66667" stroke="white" stroke-width="1.2"
-                stroke-linecap="round" />
-            <path id="Vector 665" d="M9.25 10V6L11.25 7.33333" stroke="white" stroke-width="1.2"
-                stroke-linecap="round" />
-        </g>
-    </g>
+<path d="M8.0002 14.3C11.4796 14.3 14.3002 11.4793 14.3002 7.99995C14.3002 4.52056 11.4796 1.69995 8.0002 1.69995C4.5208 1.69995 1.7002 4.52056 1.7002 7.99995C1.7002 11.4793 4.5208 14.3 8.0002 14.3Z" stroke="white" stroke-width="1.4"/>
+<path d="M7 6V10L5 8.66667" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.25 10V6L11.25 7.33333" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
 </svg>

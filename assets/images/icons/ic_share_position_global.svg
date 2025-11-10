@@ -1,9 +1,14 @@
 <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="ic_globe" clip-path="url(#clip0_16797_11186)">
-<path id="Icon" d="M9.375 5C9.375 7.41625 7.41625 9.375 5 9.375M9.375 5C9.375 2.58375 7.41625 0.625 5 0.625M9.375 5H0.625M5 9.375C2.58375 9.375 0.625 7.41625 0.625 5M5 9.375C5.80542 9.375 6.45833 7.41625 6.45833 5C6.45833 2.58375 5.80542 0.625 5 0.625M5 9.375C4.19458 9.375 3.54167 7.41625 3.54167 5C3.54167 2.58375 4.19458 0.625 5 0.625M0.625 5C0.625 2.58375 2.58375 0.625 5 0.625" stroke="white" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#clip0_7_405)">
+<mask id="mask0_7_405" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="10" height="10">
+<path d="M10 0H0V10H10V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_7_405)">
+<path d="M9.375 5C9.375 7.41625 7.41625 9.375 5 9.375M9.375 5C9.375 2.58375 7.41625 0.625 5 0.625M9.375 5H0.625M5 9.375C2.58375 9.375 0.625 7.41625 0.625 5M5 9.375C5.80542 9.375 6.45833 7.41625 6.45833 5C6.45833 2.58375 5.80542 0.625 5 0.625M5 9.375C4.19458 9.375 3.54167 7.41625 3.54167 5C3.54167 2.58375 4.19458 0.625 5 0.625M5 0.625C2.58375 0.625 0.625 2.58375 0.625 5" stroke="white" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 </g>
 <defs>
-<clipPath id="clip0_16797_11186">
+<clipPath id="clip0_7_405">
 <rect width="10" height="10" fill="white"/>
 </clipPath>
 </defs>

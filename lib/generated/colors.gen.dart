@@ -296,14 +296,14 @@ class ColorName {
   /// Color: #FF111111
   static const Color labelValueLight = Color(0xFF111111);
 
-  /// Color: #FF0ABAB5
-  static const Color main = Color(0xFF0ABAB5);
+  /// Color: #FF6740E9
+  static const Color main = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color mainDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color mainDark = Color(0xFF6740E9);
 
-  /// Color: #FF0ABAB5
-  static const Color mainLight = Color(0xFF0ABAB5);
+  /// Color: #FF6740E9
+  static const Color mainLight = Color(0xFF6740E9);
 
   /// Color: #FF1F2024
   static const Color popupBgDark = Color(0xFF1F2024);

@@ -1,26 +1,23 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="30px" height="16px" viewBox="0 0 30 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <title>ic_switch_on</title>
-    <defs>
-        <linearGradient x1="-1.10774194%" y1="-1.61290323%" x2="-1.10774194%" y2="100.602581%" id="linearGradient-1">
-            <stop stop-color="#000000" stop-opacity="0.01" offset="0%"></stop>
-            <stop stop-color="#000000" stop-opacity="0.02" offset="80%"></stop>
-            <stop stop-color="#000000" stop-opacity="0.04" offset="100%"></stop>
-        </linearGradient>
-        <linearGradient x1="-1.61290323%" y1="-1.61290323%" x2="-1.61290323%" y2="101.612903%" id="linearGradient-2">
-            <stop stop-color="#FFFFFF" stop-opacity="0.12" offset="0%"></stop>
-            <stop stop-color="#FFFFFF" stop-opacity="0.06" offset="20%"></stop>
-            <stop stop-color="#FFFFFF" stop-opacity="0.01" offset="100%"></stop>
-        </linearGradient>
-    </defs>
-    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="ic_switch_on">
-            <path d="M29.2,8.00039 C29.2,11.1204 26.72,13.6004 23.6,13.6004 L7.6,13.6004 C4.48,13.6004 2,11.1204 2,8.00039 C2,4.88039 4.48,2.40039 7.6,2.40039 L23.6,2.40039 C26.72,2.40039 29.2,4.88039 29.2,8.00039 Z" id="Path" fill="#A0A3A8"></path>
-            <g id="Group">
-                <path d="M8,16 C12.4183,16 16,12.4183 16,8 C16,3.58172 12.4183,0 8,0 C3.5817,0 0,3.58172 0,8 C0,12.4183 3.5817,16 8,16 Z" id="Path" fill="#FFFFFF"></path>
-                <path d="M8,0.25 C12.2802,0.25 15.75,3.71979 15.75,8 C15.75,12.2802 12.2802,15.75 8,15.75 C3.7198,15.75 0.25,12.2802 0.25,8 C0.25,3.71979 3.7198,0.25 8,0.25 Z" id="Path" stroke="url(#linearGradient-1)" stroke-width="0.5"></path>
-                <path d="M8,0.25 C12.2802,0.25 15.75,3.71979 15.75,8 C15.75,12.2802 12.2802,15.75 8,15.75 C3.7198,15.75 0.25,12.2802 0.25,8 C0.25,3.71979 3.7198,0.25 8,0.25 Z" id="Path" stroke="url(#linearGradient-2)" stroke-width="0.5"></path>
-            </g>
-        </g>
-    </g>
+<svg width="30" height="16" viewBox="0 0 30 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_7_437)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.2 8.00039C29.2 11.1204 26.72 13.6004 23.6 13.6004H7.6C4.48 13.6004 2 11.1204 2 8.00039C2 4.88039 4.48 2.40039 7.6 2.40039H23.6C26.72 2.40039 29.2 4.88039 29.2 8.00039Z" fill="#A0A3A8"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.5817 0 0 3.58172 0 8C0 12.4183 3.5817 16 8 16Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8 0.25C12.2802 0.25 15.75 3.71979 15.75 8C15.75 12.2802 12.2802 15.75 8 15.75C3.7198 15.75 0.25 12.2802 0.25 8C0.25 3.71979 3.7198 0.25 8 0.25Z" stroke="url(#paint0_linear_7_437)" stroke-width="0.5"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8 0.25C12.2802 0.25 15.75 3.71979 15.75 8C15.75 12.2802 12.2802 15.75 8 15.75C3.7198 15.75 0.25 12.2802 0.25 8C0.25 3.71979 3.7198 0.25 8 0.25Z" stroke="url(#paint1_linear_7_437)" stroke-width="0.5"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_7_437" x1="-16.92" y1="-24.75" x2="-16.92" y2="1559.59" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0.01"/>
+<stop offset="0.8" stop-opacity="0.02"/>
+<stop offset="1" stop-opacity="0.04"/>
+</linearGradient>
+<linearGradient id="paint1_linear_7_437" x1="-24.75" y1="-24.75" x2="-24.75" y2="1575.25" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.12"/>
+<stop offset="0.2" stop-color="white" stop-opacity="0.06"/>
+<stop offset="1" stop-color="white" stop-opacity="0.01"/>
+</linearGradient>
+<clipPath id="clip0_7_437">
+<rect width="30" height="16" fill="white"/>
+</clipPath>
+</defs>
 </svg>

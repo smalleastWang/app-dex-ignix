@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="main_dark">#FF01ACA7</color>
-    <color name="main_light">#FF0ABAB5</color>
+    <color name="main_dark">#FF6740E9</color>
+    <color name="main_light">#FF6740E9</color>
 
     <color name="red_dark">#FFF54C5F</color>
     <color name="red_light">#FFE72E2E</color>
@@ -174,7 +174,7 @@
     <color name="kline_candlestick_style_surf_up">#FF01ACA7</color>
     <color name="kline_candlestick_style_surf_down">#FFE72E2E</color>
 
-    <color name="main">#FF0ABAB5</color>    
+    <color name="main">#FF6740E9</color>    
     <color name="red">#FFFF4949</color>
     <color name="white">#FFFFFFFF</color>
     <color name="black">#FF000000</color>
