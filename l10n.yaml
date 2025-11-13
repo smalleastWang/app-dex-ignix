@@ -2,7 +2,7 @@ arb-dir: lib/l10n
 template-arb-file: app_en.arb
 output-localization-file: app_localizations.dart
 output-dir: lib/generated
-synthetic-package: false
+# synthetic-package: false
 nullable-getter: false
 untranslated-messages-file: un_localizations_text_field.txt
 

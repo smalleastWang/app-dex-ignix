@@ -30,6 +30,9 @@ https://fvm.app/documentation/getting-started/installation
 iPhone 13 Pro Max
 
 ## Build Script
+### 生成APP图标和启动图
+flutter pub run flutter_native_splash:create
+
 Clean & Build & ReGenerate code / l10n 
 ```shell
 fvm flutter clean && fvm flutter pub get && fvm dart run build_runner build --delete-conflicting-outputs && fvm flutter gen-l10n
