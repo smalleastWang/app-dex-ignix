@@ -1,7 +1,7 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/domain/user/entities/rebate_list_item.dart';
-import 'package:Surf/ui/common/shared/ui_data_table.dart';
-import 'package:Surf/ui/common/shared/ui_loading.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/domain/user/entities/rebate_list_item.dart';
+import 'package:iginx/ui/common/shared/ui_data_table.dart';
+import 'package:iginx/ui/common/shared/ui_loading.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

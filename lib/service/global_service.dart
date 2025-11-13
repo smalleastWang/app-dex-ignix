@@ -1,5 +1,5 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/service/websocket_dispatch_service.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/service/websocket_dispatch_service.dart';
 
 typedef HeartbeatUpdateCallback<T> = Function(T);
 

@@ -1,5 +1,5 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/ui/trade/widget/k_line/painters/overlay_crosshair_painter.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/ui/trade/widget/k_line/painters/overlay_crosshair_painter.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

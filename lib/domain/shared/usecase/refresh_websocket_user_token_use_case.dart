@@ -1,5 +1,5 @@
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/shared/repositories/websocket_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
 
 class RefreshWebsocketUserTokenUseCase implements UseCase<Future<void>, String> {
   final WebSocketRepository _repository;

@@ -1,6 +1,6 @@
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
-import 'package:Surf/domain/public/entities/home_pairs_item.dart';
-import 'package:Surf/domain/public/entities/notices_info.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/domain/public/entities/home_pairs_item.dart';
+import 'package:iginx/domain/public/entities/notices_info.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'discover_state.freezed.dart';

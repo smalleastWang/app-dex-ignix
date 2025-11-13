@@ -1,4 +1,4 @@
-import 'package:Surf/domain/transfer/entities/withdraw_data.dart';
+import 'package:iginx/domain/transfer/entities/withdraw_data.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'profile_withdraw_internal_state.freezed.dart';

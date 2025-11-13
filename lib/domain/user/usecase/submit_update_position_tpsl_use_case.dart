@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/data/user/models/submit_update_position_tp_sl_request.dart';
-import 'package:Surf/domain/user/entities/submit_update_position_tp_sl_result.dart';
-import 'package:Surf/domain/user/repositories/user_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/data/user/models/submit_update_position_tp_sl_request.dart';
+import 'package:iginx/domain/user/entities/submit_update_position_tp_sl_result.dart';
+import 'package:iginx/domain/user/repositories/user_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class SubmitUpdatePositionTpslUseCase

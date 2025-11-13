@@ -1,15 +1,15 @@
 import 'dart:convert';
 
-import 'package:Surf/core/constants.dart';
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/core/local_storage/preference_helper.dart';
-import 'package:Surf/core/utils/network_utils.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/data/pool/sources/pool_api_service.dart';
-import 'package:Surf/domain/pool/entities/collateral_list_item.dart';
-import 'package:Surf/domain/pool/entities/pair_config.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
-import 'package:Surf/domain/pool/repositories/pool_repository.dart';
+import 'package:iginx/core/constants.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/core/local_storage/preference_helper.dart';
+import 'package:iginx/core/utils/network_utils.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/data/pool/sources/pool_api_service.dart';
+import 'package:iginx/domain/pool/entities/collateral_list_item.dart';
+import 'package:iginx/domain/pool/entities/pair_config.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/domain/pool/repositories/pool_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class PoolRepositoryImpl implements PoolRepository {

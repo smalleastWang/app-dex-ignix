@@ -1,11 +1,11 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/core/utils/number_utils.dart';
-import 'package:Surf/domain/user/entities/position_history_item.dart';
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/ui/common/shared/ui_popup.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/common/widgets/price_text.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/core/utils/number_utils.dart';
+import 'package:iginx/domain/user/entities/position_history_item.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/ui/common/shared/ui_popup.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/common/widgets/price_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

@@ -1,4 +1,4 @@
-import 'package:Surf/domain/shared/entities/single_ticker.dart';
+import 'package:iginx/domain/shared/entities/single_ticker.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'reverse_order_confirm_event.freezed.dart';

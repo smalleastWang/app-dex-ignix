@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/local_storage/preference_helper.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/local_storage/preference_helper.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

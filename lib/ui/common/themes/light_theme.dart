@@ -1,9 +1,9 @@
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/generated/fonts.gen.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/common/themes/colors/app_colors.dart';
-import 'package:Surf/ui/common/themes/image/app_img_styles.dart';
-import 'package:Surf/ui/common/themes/text/app_text_styles.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/generated/fonts.gen.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/common/themes/colors/app_colors.dart';
+import 'package:iginx/ui/common/themes/image/app_img_styles.dart';
+import 'package:iginx/ui/common/themes/text/app_text_styles.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

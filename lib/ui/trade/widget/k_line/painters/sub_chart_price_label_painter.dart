@@ -1,9 +1,9 @@
 import 'dart:math' as math;
 
-import 'package:Surf/domain/market/entities/k_line_item.dart';
-import 'package:Surf/ui/trade/widget/k_line/models/indicator_data.dart';
-import 'package:Surf/ui/trade/widget/k_line/types/sub_chart_type.dart';
-import 'package:Surf/ui/trade/widget/k_line/utils/price_formatter.dart';
+import 'package:iginx/domain/market/entities/k_line_item.dart';
+import 'package:iginx/ui/trade/widget/k_line/models/indicator_data.dart';
+import 'package:iginx/ui/trade/widget/k_line/types/sub_chart_type.dart';
+import 'package:iginx/ui/trade/widget/k_line/utils/price_formatter.dart';
 import 'package:flutter/material.dart';
 
 /// 副图固定价格标签绘制器

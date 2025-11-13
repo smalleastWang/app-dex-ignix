@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:Surf/core/env.dart';
+import 'package:iginx/core/env.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

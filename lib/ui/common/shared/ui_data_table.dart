@@ -1,9 +1,9 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/ui/common/shared/ui_data_list.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/common/widgets/empty_data_widget.dart';
-import 'package:Surf/ui/trade/dialog/roi_calculator_dialog.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/ui/common/shared/ui_data_list.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/common/widgets/empty_data_widget.dart';
+import 'package:iginx/ui/trade/dialog/roi_calculator_dialog.dart';
 import 'package:flex_grid/flex_grid.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

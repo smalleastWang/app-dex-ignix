@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:Surf/core/network/socket/websocket_manager.dart';
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/shared/repositories/websocket_repository.dart';
+import 'package:iginx/core/network/socket/websocket_manager.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
 
 class GetWebsocketStateStreamUseCase extends UseCase<Stream<WebSocketState>, void> {
   final WebSocketRepository _repository;

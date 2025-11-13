@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:Surf/core/di/domain/use_case_module.dart';
+import 'package:iginx/core/di/domain/use_case_module.dart';
 
 class DomainLayerInjection {
   static Future<void> configureDomainLayerInjection() async {

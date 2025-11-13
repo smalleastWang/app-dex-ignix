@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/public/repositories/public_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/public/repositories/public_repository.dart';
 
 class SetFutureFlagEndUseCase extends UseCase<bool, void> {
   final PublicRepository _repository;

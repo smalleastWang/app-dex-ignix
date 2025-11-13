@@ -1,11 +1,11 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/di/ui/build_context_service.dart';
-import 'package:Surf/core/wrapper/surf_talker_wrapper.dart';
-import 'package:Surf/ui/error/error_screen.dart';
-import 'package:Surf/ui/routes/app_routes.dart';
-import 'package:Surf/ui/routes/redirect/main_auto_discover_redirect_handler.dart';
-import 'package:Surf/ui/routes/redirect/login_redirect_handler.dart';
-import 'package:Surf/ui/routes/redirect/redirect_handler_manager.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/di/ui/build_context_service.dart';
+import 'package:iginx/core/wrapper/surf_talker_wrapper.dart';
+import 'package:iginx/ui/error/error_screen.dart';
+import 'package:iginx/ui/routes/app_routes.dart';
+import 'package:iginx/ui/routes/redirect/main_auto_discover_redirect_handler.dart';
+import 'package:iginx/ui/routes/redirect/login_redirect_handler.dart';
+import 'package:iginx/ui/routes/redirect/redirect_handler_manager.dart';
 import 'package:flutter/foundation.dart';
 import 'package:go_router/go_router.dart';
 

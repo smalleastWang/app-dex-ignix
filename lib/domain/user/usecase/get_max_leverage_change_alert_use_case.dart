@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/user/repositories/user_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/user/repositories/user_repository.dart';
 
 class GetMaxLeverageChangeAlertUseCase extends UseCase<bool, void> {
   final UserRepository userRepository;

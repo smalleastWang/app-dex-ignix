@@ -1,16 +1,16 @@
 import 'dart:convert';
 
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/core/extensions/image_ext.dart';
-import 'package:Surf/domain/public/entities/notices_info.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/discover/bloc/discover/discover_bloc.dart';
-import 'package:Surf/ui/discover/bloc/discover/discover_event.dart';
-import 'package:Surf/ui/discover/bloc/discover/discover_state.dart';
-import 'package:Surf/ui/trade/bloc/innovation/innovation_bloc.dart';
-import 'package:Surf/ui/trade/bloc/innovation/innovation_event.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/core/extensions/image_ext.dart';
+import 'package:iginx/domain/public/entities/notices_info.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/discover/bloc/discover/discover_bloc.dart';
+import 'package:iginx/ui/discover/bloc/discover/discover_event.dart';
+import 'package:iginx/ui/discover/bloc/discover/discover_state.dart';
+import 'package:iginx/ui/trade/bloc/innovation/innovation_bloc.dart';
+import 'package:iginx/ui/trade/bloc/innovation/innovation_event.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

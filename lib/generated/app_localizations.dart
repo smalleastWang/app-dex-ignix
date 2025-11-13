@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'Surf'**
+  /// **'IGINX'**
   String get appName;
 
   /// No description provided for @welcome_tips_1.
@@ -815,7 +815,7 @@ abstract class AppLocalizations {
   /// No description provided for @profile_withdraw_mode_withdraw_coins.
   ///
   /// In en, this message translates to:
-  /// **'Withdraw Coins from Surf to other Exchanges / Wallet. Withdrawal fees required.'**
+  /// **'Withdraw Coins from IGINX to other Exchanges / Wallet. Withdrawal fees required.'**
   String get profile_withdraw_mode_withdraw_coins;
 
   /// No description provided for @profile_withdraw_mode_internal_withdrawal.
@@ -827,7 +827,7 @@ abstract class AppLocalizations {
   /// No description provided for @profile_withdraw_mode_surf_internal_transfer.
   ///
   /// In en, this message translates to:
-  /// **'Surf internal transfer, send via Surf User ID. No withdrawal fees.'**
+  /// **'IGINX internal transfer, send via IGINX User ID. No withdrawal fees.'**
   String get profile_withdraw_mode_surf_internal_transfer;
 
   /// No description provided for @profile_withdraw_send.
@@ -845,7 +845,7 @@ abstract class AppLocalizations {
   /// No description provided for @profile_withdraw_send_enter_surf_user_id.
   ///
   /// In en, this message translates to:
-  /// **'Enter Surf User ID'**
+  /// **'Enter IGINX User ID'**
   String get profile_withdraw_send_enter_surf_user_id;
 
   /// No description provided for @profile_withdraw_send_withdrawal_amount.
@@ -1013,7 +1013,7 @@ abstract class AppLocalizations {
   /// No description provided for @profile_transfer_choose_network_deposit_info.
   ///
   /// In en, this message translates to:
-  /// **'Please note that only supported networks on Surf platform are shown, if you deposit via another network your assets may be lost.'**
+  /// **'Please note that only supported networks on IGINX platform are shown, if you deposit via another network your assets may be lost.'**
   String get profile_transfer_choose_network_deposit_info;
 
   /// No description provided for @profile_transfer_deposit_address.
@@ -1205,7 +1205,7 @@ abstract class AppLocalizations {
   /// No description provided for @settings_surf_address.
   ///
   /// In en, this message translates to:
-  /// **'Surf Address:'**
+  /// **'IGINX Address:'**
   String get settings_surf_address;
 
   /// No description provided for @settings_wallet.
@@ -1619,7 +1619,7 @@ abstract class AppLocalizations {
   /// No description provided for @settings_notification_settings_new_listing_info.
   ///
   /// In en, this message translates to:
-  /// **'Notifications for new listings on Surf'**
+  /// **'Notifications for new listings on IGINX'**
   String get settings_notification_settings_new_listing_info;
 
   /// No description provided for @settings_support_telegram.
@@ -2447,7 +2447,7 @@ abstract class AppLocalizations {
   /// No description provided for @welcome_welcome_to_surf.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Surf'**
+  /// **'Welcome to IGINX'**
   String get welcome_welcome_to_surf;
 
   /// No description provided for @welcome_email_login.
@@ -2915,7 +2915,7 @@ abstract class AppLocalizations {
   /// No description provided for @trade_share_position_trade_with_0_fees_on_surf.
   ///
   /// In en, this message translates to:
-  /// **'Trade with 0 fees on Surf!'**
+  /// **'Trade with 0 fees on IGINX!'**
   String get trade_share_position_trade_with_0_fees_on_surf;
 
   /// No description provided for @trade_share_position_download.
@@ -3679,7 +3679,7 @@ abstract class AppLocalizations {
   /// No description provided for @adv_surf_trading_competition.
   ///
   /// In en, this message translates to:
-  /// **'Surf Trading Competition'**
+  /// **'IGINX Trading Competition'**
   String get adv_surf_trading_competition;
 
   /// No description provided for @adv_surf_trading_competition_info.
@@ -3697,13 +3697,13 @@ abstract class AppLocalizations {
   /// No description provided for @adv_surf_rewards_campagin.
   ///
   /// In en, this message translates to:
-  /// **'Surf Rewards Campagin'**
+  /// **'IGINX Rewards Campagin'**
   String get adv_surf_rewards_campagin;
 
   /// No description provided for @adv_surf_rewards_campagin_info.
   ///
   /// In en, this message translates to:
-  /// **'Surf’s Rewards Campaign Are Live! Complete tasks to earn up {value} USDT in trial funds.'**
+  /// **'IGINX’s Rewards Campaign Are Live! Complete tasks to earn up {value} USDT in trial funds.'**
   String adv_surf_rewards_campagin_info(String value);
 
   /// No description provided for @adv_my_tasks.
@@ -3793,7 +3793,7 @@ abstract class AppLocalizations {
   /// No description provided for @adv_eligibility_info.
   ///
   /// In en, this message translates to:
-  /// **'All Surf User.'**
+  /// **'All IGINX User.'**
   String get adv_eligibility_info;
 
   /// No description provided for @adv_trial_funds_distribution_info.
@@ -4063,13 +4063,13 @@ abstract class AppLocalizations {
   /// No description provided for @quick_survey_title.
   ///
   /// In en, this message translates to:
-  /// **'Surf Quick Survey & Get Rewarded'**
+  /// **'IGINX Quick Survey & Get Rewarded'**
   String get quick_survey_title;
 
   /// No description provided for @quick_survey_info.
   ///
   /// In en, this message translates to:
-  /// **'Complete Surf’s quick survey to earn 50 USDT in trial bonus as a reward.'**
+  /// **'Complete IGINX’s quick survey to earn 50 USDT in trial bonus as a reward.'**
   String get quick_survey_info;
 
   /// No description provided for @quick_survey_join_now.
@@ -4093,7 +4093,7 @@ abstract class AppLocalizations {
   /// No description provided for @quick_survey_q1.
   ///
   /// In en, this message translates to:
-  /// **'Q1. How did you hear about Surf?'**
+  /// **'Q1. How did you hear about IGINX?'**
   String get quick_survey_q1;
 
   /// No description provided for @quick_survey_og_nft.
@@ -4129,7 +4129,7 @@ abstract class AppLocalizations {
   /// No description provided for @quick_survey_q2.
   ///
   /// In en, this message translates to:
-  /// **'Q2. Do you use the Web version or the App version of Surf more often?'**
+  /// **'Q2. Do you use the Web version or the App version of IGINX more often?'**
   String get quick_survey_q2;
 
   /// No description provided for @quick_survey_web.
@@ -5121,7 +5121,7 @@ abstract class AppLocalizations {
   /// No description provided for @trade_share_position_trade_with_0_fees_on_surf_3.
   ///
   /// In en, this message translates to:
-  /// **' on Surf!'**
+  /// **' on IGINX!'**
   String get trade_share_position_trade_with_0_fees_on_surf_3;
 
   /// No description provided for @trade_position_history_realized_pnl_popup_title.
@@ -5169,7 +5169,7 @@ abstract class AppLocalizations {
   /// No description provided for @trade_kline_candlestick_style_surf.
   ///
   /// In en, this message translates to:
-  /// **'Surf Theme Color'**
+  /// **'IGINX Theme Color'**
   String get trade_kline_candlestick_style_surf;
 }
 

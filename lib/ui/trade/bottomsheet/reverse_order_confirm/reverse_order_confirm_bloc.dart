@@ -1,22 +1,22 @@
 import 'dart:async';
 
-import 'package:Surf/calculator/unrealized_pnl.dart';
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/core/utils/fee_mode_utils.dart';
-import 'package:Surf/core/utils/number_utils.dart';
-import 'package:Surf/core/utils/order_way_utils.dart';
-import 'package:Surf/domain/shared/entities/single_ticker.dart';
-import 'package:Surf/domain/shared/usecase/subscribe_ticker_no_cancel_other_ticker_use_case.dart';
-import 'package:Surf/domain/user/entities/position_item.dart';
-import 'package:Surf/domain/user/usecase/reverse_order_use_case.dart';
-import 'package:Surf/domain/user/usecase/save_show_order_confirm_use_case.dart';
-import 'package:Surf/service/account_position_service.dart';
-import 'package:Surf/service/pair_service.dart';
-import 'package:Surf/service/trading_config_service.dart';
-import 'package:Surf/service/websocket_dispatch_service.dart';
-import 'package:Surf/ui/common/bloc/toast/message.dart';
-import 'package:Surf/ui/trade/bottomsheet/reverse_order_confirm/reverse_order_confirm_event.dart';
-import 'package:Surf/ui/trade/bottomsheet/reverse_order_confirm/reverse_order_confirm_state.dart';
+import 'package:iginx/calculator/unrealized_pnl.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/core/utils/fee_mode_utils.dart';
+import 'package:iginx/core/utils/number_utils.dart';
+import 'package:iginx/core/utils/order_way_utils.dart';
+import 'package:iginx/domain/shared/entities/single_ticker.dart';
+import 'package:iginx/domain/shared/usecase/subscribe_ticker_no_cancel_other_ticker_use_case.dart';
+import 'package:iginx/domain/user/entities/position_item.dart';
+import 'package:iginx/domain/user/usecase/reverse_order_use_case.dart';
+import 'package:iginx/domain/user/usecase/save_show_order_confirm_use_case.dart';
+import 'package:iginx/service/account_position_service.dart';
+import 'package:iginx/service/pair_service.dart';
+import 'package:iginx/service/trading_config_service.dart';
+import 'package:iginx/service/websocket_dispatch_service.dart';
+import 'package:iginx/ui/common/bloc/toast/message.dart';
+import 'package:iginx/ui/trade/bottomsheet/reverse_order_confirm/reverse_order_confirm_event.dart';
+import 'package:iginx/ui/trade/bottomsheet/reverse_order_confirm/reverse_order_confirm_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ReverseOrderConfirmBloc extends Bloc<ReverseOrderConfirmEvent, ReverseOrderConfirmState> {

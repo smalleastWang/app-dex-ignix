@@ -1,4 +1,4 @@
-import 'package:Surf/core/utils/number_utils.dart';
+import 'package:iginx/core/utils/number_utils.dart';
 
 class FlatFee {
   static String getFlatFee(

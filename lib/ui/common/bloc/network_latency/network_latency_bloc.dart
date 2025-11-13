@@ -1,7 +1,7 @@
-import 'package:Surf/domain/settings/usecase/get_network_latency_reminder_status_use_case.dart';
-import 'package:Surf/domain/settings/usecase/save_network_latency_reminder_state_use_case.dart';
-import 'package:Surf/ui/common/bloc/network_latency/network_latency_event.dart';
-import 'package:Surf/ui/common/bloc/network_latency/network_latency_state.dart';
+import 'package:iginx/domain/settings/usecase/get_network_latency_reminder_status_use_case.dart';
+import 'package:iginx/domain/settings/usecase/save_network_latency_reminder_state_use_case.dart';
+import 'package:iginx/ui/common/bloc/network_latency/network_latency_event.dart';
+import 'package:iginx/ui/common/bloc/network_latency/network_latency_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class NetworkLatencyBloc extends Bloc<NetworkLatencyEvent, NetworkLatencyState> {

@@ -1,9 +1,9 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/domain/user/entities/rebate_list_item.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/common/utils/string_utils.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/domain/user/entities/rebate_list_item.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/common/utils/string_utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

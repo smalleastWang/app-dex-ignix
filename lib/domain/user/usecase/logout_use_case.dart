@@ -1,12 +1,12 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/shared/repositories/websocket_repository.dart';
-import 'package:Surf/domain/user/repositories/user_repository.dart';
-import 'package:Surf/service/account_cross_equity_service.dart';
-import 'package:Surf/service/account_position_service.dart';
-import 'package:Surf/service/account_trade_service.dart';
-import 'package:Surf/service/user_assets_service.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
+import 'package:iginx/domain/user/repositories/user_repository.dart';
+import 'package:iginx/service/account_cross_equity_service.dart';
+import 'package:iginx/service/account_position_service.dart';
+import 'package:iginx/service/account_trade_service.dart';
+import 'package:iginx/service/user_assets_service.dart';
 import 'package:privy_flutter/privy_flutter.dart';
 
 class LogoutUseCase extends UseCase<void, void> {

@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/pool/entities/collateral_list_item.dart';
-import 'package:Surf/domain/pool/entities/pair_config.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/pool/entities/collateral_list_item.dart';
+import 'package:iginx/domain/pool/entities/pair_config.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
 import 'package:dartz/dartz.dart';
 
 abstract class PoolRepository {

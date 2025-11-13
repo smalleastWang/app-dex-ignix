@@ -1,6 +1,6 @@
-import 'package:Surf/core/utils/tpsl_type_utils.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
-import 'package:Surf/domain/user/entities/open_order_item.dart';
+import 'package:iginx/core/utils/tpsl_type_utils.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/domain/user/entities/open_order_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'open_order_event.freezed.dart';

@@ -1,6 +1,6 @@
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/shared/entities/websocket_topics_constants.dart';
-import 'package:Surf/domain/shared/repositories/websocket_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/shared/entities/websocket_topics_constants.dart';
+import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
 
 class SubscribeTickerCancelOtherTickerUseCase implements UseCase<Future<bool>, String> {
   final WebSocketRepository _repository;

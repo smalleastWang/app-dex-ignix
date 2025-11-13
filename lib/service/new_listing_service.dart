@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
-import 'package:Surf/domain/pool/usecase/get_pool_pair_new_listing_list_use_case.dart';
-import 'package:Surf/domain/shared/entities/simple_ticker.dart';
-import 'package:Surf/service/global_service.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/domain/pool/usecase/get_pool_pair_new_listing_list_use_case.dart';
+import 'package:iginx/domain/shared/entities/simple_ticker.dart';
+import 'package:iginx/service/global_service.dart';
 import 'package:dartz/dartz.dart';
 
 class NewListingsService {

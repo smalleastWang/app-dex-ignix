@@ -1,8 +1,8 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/extensions/dynamic_ext.dart';
-import 'package:Surf/data/base/base_response.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/settings/usecase/get_language_use_case.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/extensions/dynamic_ext.dart';
+import 'package:iginx/data/base/base_response.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/settings/usecase/get_language_use_case.dart';
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 

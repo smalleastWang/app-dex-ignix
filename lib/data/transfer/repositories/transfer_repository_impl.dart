@@ -1,18 +1,18 @@
-import 'package:Surf/core/local_storage/preference_helper.dart';
-import 'package:Surf/core/utils/network_utils.dart';
-import 'package:Surf/data/base/list_response.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/data/transfer/sources/transfer_api_service.dart';
-import 'package:Surf/domain/transfer/entities/coin_chain_item.dart';
-import 'package:Surf/domain/transfer/entities/deposit_wallet_item.dart';
-import 'package:Surf/domain/transfer/entities/public_coin_item.dart';
-import 'package:Surf/domain/transfer/entities/withdraw_data.dart';
-import 'package:Surf/domain/transfer/repositories/transfer_repository.dart';
-import 'package:Surf/domain/transfer/req/deposit_submit_req.dart';
-import 'package:Surf/domain/transfer/req/transfer_action_type.dart';
-import 'package:Surf/domain/transfer/req/transfer_req.dart';
-import 'package:Surf/domain/transfer/req/withdraw_submit_req.dart';
-import 'package:Surf/domain/user/entities/position_item.dart';
+import 'package:iginx/core/local_storage/preference_helper.dart';
+import 'package:iginx/core/utils/network_utils.dart';
+import 'package:iginx/data/base/list_response.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/data/transfer/sources/transfer_api_service.dart';
+import 'package:iginx/domain/transfer/entities/coin_chain_item.dart';
+import 'package:iginx/domain/transfer/entities/deposit_wallet_item.dart';
+import 'package:iginx/domain/transfer/entities/public_coin_item.dart';
+import 'package:iginx/domain/transfer/entities/withdraw_data.dart';
+import 'package:iginx/domain/transfer/repositories/transfer_repository.dart';
+import 'package:iginx/domain/transfer/req/deposit_submit_req.dart';
+import 'package:iginx/domain/transfer/req/transfer_action_type.dart';
+import 'package:iginx/domain/transfer/req/transfer_req.dart';
+import 'package:iginx/domain/transfer/req/withdraw_submit_req.dart';
+import 'package:iginx/domain/user/entities/position_item.dart';
 import 'package:dartz/dartz.dart';
 
 class TransferRepositoryImpl implements TransferRepository {

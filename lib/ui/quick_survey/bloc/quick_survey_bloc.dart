@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:Surf/domain/user/req/quick_survey_answer.dart';
-import 'package:Surf/domain/user/usecase/submit_quick_survey_use_case.dart';
+import 'package:iginx/domain/user/req/quick_survey_answer.dart';
+import 'package:iginx/domain/user/usecase/submit_quick_survey_use_case.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'quick_survey_event.dart';

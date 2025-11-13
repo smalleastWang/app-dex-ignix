@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:Surf/domain/transfer/entities/public_coin_item.dart';
-import 'package:Surf/domain/transfer/req/transfer_action_type.dart';
-import 'package:Surf/domain/transfer/usecase/get_public_coin_list_use_case.dart';
+import 'package:iginx/domain/transfer/entities/public_coin_item.dart';
+import 'package:iginx/domain/transfer/req/transfer_action_type.dart';
+import 'package:iginx/domain/transfer/usecase/get_public_coin_list_use_case.dart';
 
 class CoinService {
   final GetPublicCoinListUseCase _getPublicCoinListUseCase;

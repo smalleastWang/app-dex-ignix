@@ -1,9 +1,9 @@
-import 'package:Surf/core/constants.dart';
-import 'package:Surf/core/di/ui/build_context_service.dart';
-import 'package:Surf/core/env.dart';
-import 'package:Surf/core/local_storage/preference_helper.dart';
-import 'package:Surf/domain/settings/entities/k_line_color_model.dart';
-import 'package:Surf/domain/settings/repositories/settings_repository.dart';
+import 'package:iginx/core/constants.dart';
+import 'package:iginx/core/di/ui/build_context_service.dart';
+import 'package:iginx/core/env.dart';
+import 'package:iginx/core/local_storage/preference_helper.dart';
+import 'package:iginx/domain/settings/entities/k_line_color_model.dart';
+import 'package:iginx/domain/settings/repositories/settings_repository.dart';
 import 'package:flutter/material.dart';
 
 class SettingsRepositoryImpl implements SettingsRepository {

@@ -1,10 +1,10 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/login_with_enter_email/login_with_enter_email_screen.dart';
-import 'package:Surf/ui/routes/app_routes.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/login_with_enter_email/login_with_enter_email_screen.dart';
+import 'package:iginx/ui/routes/app_routes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';

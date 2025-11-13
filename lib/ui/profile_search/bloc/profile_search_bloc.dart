@@ -1,15 +1,15 @@
 import 'dart:async';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/domain/pool/usecase/profile_search_history_delete_use_case.dart';
-import 'package:Surf/domain/pool/usecase/profile_search_history_get_use_case.dart';
-import 'package:Surf/domain/pool/usecase/profile_search_history_save_use_case.dart';
-import 'package:Surf/domain/transfer/entities/public_coin_item.dart';
-import 'package:Surf/domain/transfer/req/transfer_action_type.dart';
-import 'package:Surf/domain/user/entities/user_assets.dart';
-import 'package:Surf/service/coin_service.dart';
-import 'package:Surf/ui/profile_search/bloc/profile_search_event.dart';
-import 'package:Surf/ui/profile_search/bloc/profile_search_state.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/domain/pool/usecase/profile_search_history_delete_use_case.dart';
+import 'package:iginx/domain/pool/usecase/profile_search_history_get_use_case.dart';
+import 'package:iginx/domain/pool/usecase/profile_search_history_save_use_case.dart';
+import 'package:iginx/domain/transfer/entities/public_coin_item.dart';
+import 'package:iginx/domain/transfer/req/transfer_action_type.dart';
+import 'package:iginx/domain/user/entities/user_assets.dart';
+import 'package:iginx/service/coin_service.dart';
+import 'package:iginx/ui/profile_search/bloc/profile_search_event.dart';
+import 'package:iginx/ui/profile_search/bloc/profile_search_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ProfileSearchBloc extends Bloc<ProfileSearchEvent, ProfileSearchState> {

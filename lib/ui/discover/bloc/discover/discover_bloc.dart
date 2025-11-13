@@ -1,20 +1,20 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
-import 'package:Surf/domain/pool/usecase/get_innovation_confirm_alert_use_case.dart';
-import 'package:Surf/domain/pool/usecase/set_innovation_confirm_alert_use_case.dart';
-import 'package:Surf/domain/public/entities/home_pairs_item.dart';
-import 'package:Surf/domain/public/entities/notices_info.dart';
-import 'package:Surf/domain/public/usecase/get_home_pairs_use_case.dart';
-import 'package:Surf/domain/public/usecase/get_notice_use_case.dart';
-import 'package:Surf/domain/user/usecase/get_campaign_conf_use_case.dart';
-import 'package:Surf/service/favorite_service.dart';
-import 'package:Surf/service/innovation_service.dart';
-import 'package:Surf/service/meme_service.dart';
-import 'package:Surf/service/new_listing_service.dart';
-import 'package:Surf/service/pair_service.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/domain/pool/usecase/get_innovation_confirm_alert_use_case.dart';
+import 'package:iginx/domain/pool/usecase/set_innovation_confirm_alert_use_case.dart';
+import 'package:iginx/domain/public/entities/home_pairs_item.dart';
+import 'package:iginx/domain/public/entities/notices_info.dart';
+import 'package:iginx/domain/public/usecase/get_home_pairs_use_case.dart';
+import 'package:iginx/domain/public/usecase/get_notice_use_case.dart';
+import 'package:iginx/domain/user/usecase/get_campaign_conf_use_case.dart';
+import 'package:iginx/service/favorite_service.dart';
+import 'package:iginx/service/innovation_service.dart';
+import 'package:iginx/service/meme_service.dart';
+import 'package:iginx/service/new_listing_service.dart';
+import 'package:iginx/service/pair_service.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

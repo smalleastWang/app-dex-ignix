@@ -1,5 +1,5 @@
-import 'package:Surf/core/utils/tpsl_type_utils.dart';
-import 'package:Surf/domain/shared/entities/single_ticker.dart';
+import 'package:iginx/core/utils/tpsl_type_utils.dart';
+import 'package:iginx/domain/shared/entities/single_ticker.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'open_order_detail_event.freezed.dart';

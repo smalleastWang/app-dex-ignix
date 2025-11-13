@@ -1,10 +1,10 @@
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/generated/app_localizations.dart';
-import 'package:Surf/ui/common/bloc/toast/message.dart';
-import 'package:Surf/ui/common/themes/colors/app_colors.dart';
-import 'package:Surf/ui/common/themes/image/app_img_styles.dart';
-import 'package:Surf/ui/common/themes/text/app_text_styles.dart';
-import 'package:Surf/ui/common/themes/text/text_style_builder.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/generated/app_localizations.dart';
+import 'package:iginx/ui/common/bloc/toast/message.dart';
+import 'package:iginx/ui/common/themes/colors/app_colors.dart';
+import 'package:iginx/ui/common/themes/image/app_img_styles.dart';
+import 'package:iginx/ui/common/themes/text/app_text_styles.dart';
+import 'package:iginx/ui/common/themes/text/text_style_builder.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:toastification/toastification.dart';

@@ -1,24 +1,24 @@
 import 'dart:async';
 
-import 'package:Surf/core/local_storage/preference_helper.dart';
-import 'package:Surf/core/utils/network_utils.dart';
-import 'package:Surf/core/utils/request_headers_utils.dart';
-import 'package:Surf/data/base/list_response.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/data/public/sources/public_api_service.dart';
-import 'package:Surf/domain/public/entities/home_pairs_item.dart';
-import 'package:Surf/domain/public/entities/notices_info.dart';
-import 'package:Surf/domain/public/entities/pair_profit_item.dart';
-import 'package:Surf/domain/public/entities/public_app_info.dart';
-import 'package:Surf/domain/public/entities/public_daily_status_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_account_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_contest_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_position_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_rebate_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_trade_item.dart';
-import 'package:Surf/domain/public/entities/public_trade_item.dart';
-import 'package:Surf/domain/public/entities/trading_configs.dart';
-import 'package:Surf/domain/public/repositories/public_repository.dart';
+import 'package:iginx/core/local_storage/preference_helper.dart';
+import 'package:iginx/core/utils/network_utils.dart';
+import 'package:iginx/core/utils/request_headers_utils.dart';
+import 'package:iginx/data/base/list_response.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/data/public/sources/public_api_service.dart';
+import 'package:iginx/domain/public/entities/home_pairs_item.dart';
+import 'package:iginx/domain/public/entities/notices_info.dart';
+import 'package:iginx/domain/public/entities/pair_profit_item.dart';
+import 'package:iginx/domain/public/entities/public_app_info.dart';
+import 'package:iginx/domain/public/entities/public_daily_status_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_account_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_contest_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_position_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_rebate_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_trade_item.dart';
+import 'package:iginx/domain/public/entities/public_trade_item.dart';
+import 'package:iginx/domain/public/entities/trading_configs.dart';
+import 'package:iginx/domain/public/repositories/public_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class PublicRepositoryImpl implements PublicRepository {

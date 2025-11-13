@@ -1,6 +1,6 @@
-import 'package:Surf/core/network/socket/websocket_manager.dart';
-import 'package:Surf/domain/shared/entities/websocket_message.dart';
-import 'package:Surf/domain/shared/repositories/websocket_repository.dart';
+import 'package:iginx/core/network/socket/websocket_manager.dart';
+import 'package:iginx/domain/shared/entities/websocket_message.dart';
+import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
 
 class WebSocketRepositoryImpl implements WebSocketRepository {
   final WebsocketManager _manager;

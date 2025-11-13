@@ -1,7 +1,7 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/extensions/dynamic_ext.dart';
-import 'package:Surf/ui/settings_network_line/bloc/network_line_bloc.dart';
-import 'package:Surf/ui/settings_network_line/bloc/network_line_event.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/extensions/dynamic_ext.dart';
+import 'package:iginx/ui/settings_network_line/bloc/network_line_bloc.dart';
+import 'package:iginx/ui/settings_network_line/bloc/network_line_event.dart';
 import 'package:dio/dio.dart';
 
 /// 自动网络切换拦截器

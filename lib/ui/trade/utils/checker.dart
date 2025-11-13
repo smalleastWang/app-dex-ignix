@@ -1,7 +1,7 @@
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/core/utils/number_utils.dart';
-import 'package:Surf/core/utils/order_type_utils.dart';
-import 'package:Surf/ui/trade/bloc/trade_state.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/core/utils/number_utils.dart';
+import 'package:iginx/core/utils/order_type_utils.dart';
+import 'package:iginx/ui/trade/bloc/trade_state.dart';
 
 class Checker {
   Checker._();

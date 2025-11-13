@@ -1,7 +1,7 @@
-import 'package:Surf/core/utils/tpsl_type_utils.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
-import 'package:Surf/domain/user/entities/cross_equity_item.dart';
-import 'package:Surf/domain/user/entities/position_item.dart';
+import 'package:iginx/core/utils/tpsl_type_utils.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/domain/user/entities/cross_equity_item.dart';
+import 'package:iginx/domain/user/entities/position_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'active_position_event.freezed.dart';

@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/shared/repositories/websocket_repository.dart';
-import 'package:Surf/domain/user/repositories/user_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
+import 'package:iginx/domain/user/repositories/user_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class LoginFixedCodeUseCase implements UseCase<Either<Failure, String>, void> {

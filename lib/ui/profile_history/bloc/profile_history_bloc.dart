@@ -1,6 +1,6 @@
-import 'package:Surf/domain/user/entities/assets_record_type.dart';
-import 'package:Surf/domain/user/usecase/get_assets_record_by_actions_use_case.dart';
-import 'package:Surf/domain/user/usecase/get_assets_record_use_case.dart';
+import 'package:iginx/domain/user/entities/assets_record_type.dart';
+import 'package:iginx/domain/user/usecase/get_assets_record_by_actions_use_case.dart';
+import 'package:iginx/domain/user/usecase/get_assets_record_use_case.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'profile_history_event.dart';

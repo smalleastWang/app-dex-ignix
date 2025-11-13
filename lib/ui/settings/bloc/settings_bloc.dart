@@ -1,14 +1,14 @@
 import 'dart:async';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/domain/user/usecase/logout_use_case.dart';
-import 'package:Surf/domain/user/usecase/save_has_seen_welcome_use_case.dart';
-import 'package:Surf/domain/user/usecase/update_user_name_use_case.dart';
-import 'package:Surf/ui/common/bloc/auth/auth_bloc.dart';
-import 'package:Surf/ui/common/bloc/auth/auth_event.dart';
-import 'package:Surf/ui/settings/bloc/account_event.dart';
-import 'package:Surf/ui/settings/bloc/settings_event.dart';
-import 'package:Surf/ui/settings/bloc/settings_state.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/domain/user/usecase/logout_use_case.dart';
+import 'package:iginx/domain/user/usecase/save_has_seen_welcome_use_case.dart';
+import 'package:iginx/domain/user/usecase/update_user_name_use_case.dart';
+import 'package:iginx/ui/common/bloc/auth/auth_bloc.dart';
+import 'package:iginx/ui/common/bloc/auth/auth_event.dart';
+import 'package:iginx/ui/settings/bloc/account_event.dart';
+import 'package:iginx/ui/settings/bloc/settings_event.dart';
+import 'package:iginx/ui/settings/bloc/settings_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:package_info_plus/package_info_plus.dart';

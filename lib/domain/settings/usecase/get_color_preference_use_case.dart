@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/settings/entities/k_line_color_model.dart';
-import 'package:Surf/domain/settings/repositories/settings_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/settings/entities/k_line_color_model.dart';
+import 'package:iginx/domain/settings/repositories/settings_repository.dart';
 
 class GetColorPreferenceUseCase implements UseCase<KLineColorModel, void> {
   final SettingsRepository repository;

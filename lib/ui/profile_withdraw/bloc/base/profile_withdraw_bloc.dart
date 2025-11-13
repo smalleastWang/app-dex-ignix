@@ -1,16 +1,16 @@
 import 'dart:async';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/domain/shared/entities/decimal_config_item.dart';
-import 'package:Surf/domain/transfer/entities/withdraw_data.dart';
-import 'package:Surf/domain/transfer/req/withdraw_submit_req.dart';
-import 'package:Surf/domain/transfer/usecase/get_withdraw_param_use_case.dart';
-import 'package:Surf/domain/transfer/usecase/withdraw_submit_use_case.dart';
-import 'package:Surf/service/decimal_config_service.dart';
-import 'package:Surf/service/user_assets_service.dart';
-import 'package:Surf/ui/common/utils/string_utils.dart';
-import 'package:Surf/ui/profile_withdraw/bloc/base/profile_withdraw_event.dart';
-import 'package:Surf/ui/profile_withdraw/bloc/base/profile_withdraw_state.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/domain/shared/entities/decimal_config_item.dart';
+import 'package:iginx/domain/transfer/entities/withdraw_data.dart';
+import 'package:iginx/domain/transfer/req/withdraw_submit_req.dart';
+import 'package:iginx/domain/transfer/usecase/get_withdraw_param_use_case.dart';
+import 'package:iginx/domain/transfer/usecase/withdraw_submit_use_case.dart';
+import 'package:iginx/service/decimal_config_service.dart';
+import 'package:iginx/service/user_assets_service.dart';
+import 'package:iginx/ui/common/utils/string_utils.dart';
+import 'package:iginx/ui/profile_withdraw/bloc/base/profile_withdraw_event.dart';
+import 'package:iginx/ui/profile_withdraw/bloc/base/profile_withdraw_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ProfileWithdrawBloc extends Bloc<ProfileWithdrawEvent, ProfileWithdrawState> {

@@ -1,6 +1,6 @@
 import 'dart:async';
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/domain/settings/repositories/settings_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/domain/settings/repositories/settings_repository.dart';
 
 class SetLanguageCodeUseCase implements UseCase<void, String> {
   final SettingsRepository repository;

@@ -1,4 +1,4 @@
-import 'package:Surf/core/wrapper/surf_talker_wrapper.dart';
+import 'package:iginx/core/wrapper/surf_talker_wrapper.dart';
 import 'package:flutter/foundation.dart';
 import 'package:talker/talker.dart';
 

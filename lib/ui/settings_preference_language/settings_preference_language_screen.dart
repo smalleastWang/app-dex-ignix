@@ -1,10 +1,10 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/ui/common/shared/ui_list_item.dart';
-import 'package:Surf/ui/common/shared/ui_size.dart';
-import 'package:Surf/ui/settings_preference/bloc/language/language_bloc.dart';
-import 'package:Surf/ui/settings_preference/bloc/language/language_event.dart';
-import 'package:Surf/ui/settings_preference/bloc/language/language_state.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/ui/common/shared/ui_list_item.dart';
+import 'package:iginx/ui/common/shared/ui_size.dart';
+import 'package:iginx/ui/settings_preference/bloc/language/language_bloc.dart';
+import 'package:iginx/ui/settings_preference/bloc/language/language_event.dart';
+import 'package:iginx/ui/settings_preference/bloc/language/language_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';

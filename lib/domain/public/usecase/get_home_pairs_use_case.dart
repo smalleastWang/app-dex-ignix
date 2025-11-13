@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/data/base/list_response.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/public/entities/home_pairs_item.dart';
-import 'package:Surf/domain/public/repositories/public_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/data/base/list_response.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/public/entities/home_pairs_item.dart';
+import 'package:iginx/domain/public/repositories/public_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class GetHomePairsUseCase implements UseCase<Either<Failure, List<HomePairsItem>>, void> {

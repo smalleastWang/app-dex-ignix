@@ -1,6 +1,6 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/core/utils/number_utils.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/core/utils/number_utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

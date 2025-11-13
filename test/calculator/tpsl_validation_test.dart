@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:Surf/calculator/tpsl.dart';
-import 'package:Surf/core/utils/fee_mode_utils.dart';
-import 'package:Surf/core/utils/tpsl_type_utils.dart';
-import 'package:Surf/core/surf_app.dart';
+import 'package:iginx/calculator/tpsl.dart';
+import 'package:iginx/core/utils/fee_mode_utils.dart';
+import 'package:iginx/core/utils/tpsl_type_utils.dart';
+import 'package:iginx/core/surf_app.dart';
 
 /// TPSL 校验器集成测试
 ///

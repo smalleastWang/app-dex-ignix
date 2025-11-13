@@ -1,7 +1,7 @@
-import 'package:Surf/domain/user/usecase/login_use_case.dart';
-import 'package:Surf/domain/user/usecase/nonce_for_login_use_case.dart';
-import 'package:Surf/domain/user/usecase/save_has_seen_welcome_use_case.dart';
-import 'package:Surf/domain/user/usecase/save_user_token_use_case.dart';
+import 'package:iginx/domain/user/usecase/login_use_case.dart';
+import 'package:iginx/domain/user/usecase/nonce_for_login_use_case.dart';
+import 'package:iginx/domain/user/usecase/save_has_seen_welcome_use_case.dart';
+import 'package:iginx/domain/user/usecase/save_user_token_use_case.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'welcome_event.dart';

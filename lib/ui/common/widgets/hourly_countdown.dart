@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/generated/colors.gen.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/generated/colors.gen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

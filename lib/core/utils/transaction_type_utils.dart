@@ -1,5 +1,5 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/core/utils/order_mode_utils.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/core/utils/order_mode_utils.dart';
 import 'package:flutter/cupertino.dart';
 
 enum TransactionType {

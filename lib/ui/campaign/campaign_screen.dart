@@ -1,9 +1,9 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/ui/campaign/bloc/campaign_event.dart';
-import 'package:Surf/ui/common/shared/ui_size.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/ui/campaign/bloc/campaign_event.dart';
+import 'package:iginx/ui/common/shared/ui_size.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

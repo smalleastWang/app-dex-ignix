@@ -1,10 +1,10 @@
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/core/utils/order_type_utils.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/ui/common/shared/ui_bottom_sheet.dart';
-import 'package:Surf/ui/trade/bloc/trade_bloc.dart';
-import 'package:Surf/ui/trade/bloc/trade_event.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/core/utils/order_type_utils.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/ui/common/shared/ui_bottom_sheet.dart';
+import 'package:iginx/ui/trade/bloc/trade_bloc.dart';
+import 'package:iginx/ui/trade/bloc/trade_event.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

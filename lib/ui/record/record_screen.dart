@@ -1,9 +1,9 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/record_position_history/record_position_history_screen.dart';
-import 'package:Surf/ui/record_transaction_history/record_transaction_history_screen.dart';
-import 'package:Surf/ui/recorde_trade_history/recorde_trade_history_screen.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/record_position_history/record_position_history_screen.dart';
+import 'package:iginx/ui/record_transaction_history/record_transaction_history_screen.dart';
+import 'package:iginx/ui/recorde_trade_history/recorde_trade_history_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';

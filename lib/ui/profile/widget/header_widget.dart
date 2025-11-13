@@ -1,8 +1,8 @@
-import 'package:Surf/domain/user/entities/account_info.dart';
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/settings/bloc/account_bloc.dart';
-import 'package:Surf/ui/settings/bloc/account_state.dart';
+import 'package:iginx/domain/user/entities/account_info.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/settings/bloc/account_bloc.dart';
+import 'package:iginx/ui/settings/bloc/account_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

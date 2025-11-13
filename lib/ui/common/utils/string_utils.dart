@@ -1,4 +1,4 @@
-import 'package:Surf/core/extensions/double_ext.dart';
+import 'package:iginx/core/extensions/double_ext.dart';
 import 'package:intl/intl.dart';
 
 extension StringUtils on String? {

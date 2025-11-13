@@ -1,4 +1,4 @@
-import 'package:Surf/ui/profile/bloc/profile_state.dart';
+import 'package:iginx/ui/profile/bloc/profile_state.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'profile_event.freezed.dart';

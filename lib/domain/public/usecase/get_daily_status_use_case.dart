@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/public/entities/public_daily_status_item.dart';
-import 'package:Surf/domain/public/repositories/public_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/public/entities/public_daily_status_item.dart';
+import 'package:iginx/domain/public/repositories/public_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class GetDailyStatusUseCase implements UseCase<Either<Failure, PublicDailyStatus>, void> {

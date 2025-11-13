@@ -1,8 +1,8 @@
-import 'package:Surf/core/utils/network_utils.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/data/market/sources/market_api_service.dart';
-import 'package:Surf/domain/market/entities/k_line_item.dart';
-import 'package:Surf/domain/market/repositories/market_repository.dart';
+import 'package:iginx/core/utils/network_utils.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/data/market/sources/market_api_service.dart';
+import 'package:iginx/domain/market/entities/k_line_item.dart';
+import 'package:iginx/domain/market/repositories/market_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class MarketRepositoryImpl implements MarketRepository {

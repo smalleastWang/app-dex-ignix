@@ -1,7 +1,7 @@
-import 'package:Surf/data/base/base_response.dart';
-import 'package:Surf/domain/pool/entities/collateral_list_item.dart';
-import 'package:Surf/domain/pool/entities/pair_config.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/data/base/base_response.dart';
+import 'package:iginx/domain/pool/entities/collateral_list_item.dart';
+import 'package:iginx/domain/pool/entities/pair_config.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
 import 'package:dio/dio.dart';
 import 'package:retrofit/error_logger.dart';
 import 'package:retrofit/http.dart';

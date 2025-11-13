@@ -1,8 +1,8 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/common/shared/ui_tab_bar.dart';
-import 'package:Surf/ui/discover/widget/pairs_widget.dart';
-import 'package:Surf/ui/discover/widget/trade_widget.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/common/shared/ui_tab_bar.dart';
+import 'package:iginx/ui/discover/widget/pairs_widget.dart';
+import 'package:iginx/ui/discover/widget/trade_widget.dart';
 import 'package:extended_tabs/extended_tabs.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

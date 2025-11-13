@@ -1,8 +1,8 @@
-import 'package:Surf/core/utils/number_utils.dart';
-import 'package:Surf/core/utils/fee_mode_utils.dart';
-import 'package:Surf/core/utils/order_way_utils.dart';
-import 'package:Surf/core/utils/tpsl_type_utils.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
+import 'package:iginx/core/utils/number_utils.dart';
+import 'package:iginx/core/utils/fee_mode_utils.dart';
+import 'package:iginx/core/utils/order_way_utils.dart';
+import 'package:iginx/core/utils/tpsl_type_utils.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
 import 'package:decimal/decimal.dart';
 import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';

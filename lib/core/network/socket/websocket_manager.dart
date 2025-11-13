@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
-import 'package:Surf/domain/shared/usecase/network_latency_checker_use_case.dart';
+import 'package:iginx/domain/shared/usecase/network_latency_checker_use_case.dart';
 
-import 'package:Surf/core/extensions/dynamic_ext.dart';
-import 'package:Surf/core/network/network_constants.dart';
-import 'package:Surf/core/utils/request_headers_utils.dart';
-import 'package:Surf/domain/shared/entities/websocket_message.dart';
+import 'package:iginx/core/extensions/dynamic_ext.dart';
+import 'package:iginx/core/network/network_constants.dart';
+import 'package:iginx/core/utils/request_headers_utils.dart';
+import 'package:iginx/domain/shared/entities/websocket_message.dart';
 import 'package:web_socket_channel/io.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 

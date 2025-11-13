@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:Surf/core/env.dart';
-import 'package:Surf/domain/user/usecase/send_email_verification_code_use_case.dart';
-import 'package:Surf/ui/login_with_enter_email/bloc/login_with_enter_email_event.dart';
-import 'package:Surf/ui/login_with_enter_email/bloc/login_with_enter_email_state.dart';
+import 'package:iginx/core/env.dart';
+import 'package:iginx/domain/user/usecase/send_email_verification_code_use_case.dart';
+import 'package:iginx/ui/login_with_enter_email/bloc/login_with_enter_email_event.dart';
+import 'package:iginx/ui/login_with_enter_email/bloc/login_with_enter_email_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class LoginWithEnterEmailBloc extends Bloc<LoginWithEnterEmailEvent, LoginWithEnterEmailState> {

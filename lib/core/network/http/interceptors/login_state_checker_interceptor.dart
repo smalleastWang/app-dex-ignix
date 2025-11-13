@@ -1,12 +1,12 @@
-import 'package:Surf/core/constants.dart';
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/domain/shared/usecase/refresh_websocket_user_token_use_case.dart';
-import 'package:Surf/domain/user/usecase/is_login_use_case.dart';
-import 'package:Surf/domain/user/usecase/logout_use_case.dart';
-import 'package:Surf/ui/common/bloc/auth/auth_bloc.dart';
-import 'package:Surf/ui/common/bloc/auth/auth_event.dart';
-import 'package:Surf/ui/settings/bloc/account_bloc.dart';
-import 'package:Surf/ui/settings/bloc/account_event.dart';
+import 'package:iginx/core/constants.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/domain/shared/usecase/refresh_websocket_user_token_use_case.dart';
+import 'package:iginx/domain/user/usecase/is_login_use_case.dart';
+import 'package:iginx/domain/user/usecase/logout_use_case.dart';
+import 'package:iginx/ui/common/bloc/auth/auth_bloc.dart';
+import 'package:iginx/ui/common/bloc/auth/auth_event.dart';
+import 'package:iginx/ui/settings/bloc/account_bloc.dart';
+import 'package:iginx/ui/settings/bloc/account_event.dart';
 import 'package:dio/dio.dart';
 
 class LoginStateCheckerInterceptor extends Interceptor {

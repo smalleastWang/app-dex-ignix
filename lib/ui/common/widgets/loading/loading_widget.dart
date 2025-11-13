@@ -1,6 +1,6 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

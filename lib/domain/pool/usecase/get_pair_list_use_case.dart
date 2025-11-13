@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/pool/entities/pair_list_item.dart';
-import 'package:Surf/domain/pool/repositories/pool_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:iginx/domain/pool/repositories/pool_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class GetPairListUseCase extends UseCase<Either<Failure, List<PairListItem>>, void> {

@@ -1,9 +1,9 @@
-import 'package:Surf/core/env.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/ui/common/shared/ui_button.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/webview/webview_nonav.dart';
+import 'package:iginx/core/env.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/ui/common/shared/ui_button.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/webview/webview_nonav.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';

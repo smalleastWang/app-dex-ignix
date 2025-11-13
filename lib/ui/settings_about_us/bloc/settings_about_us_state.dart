@@ -1,4 +1,4 @@
-import 'package:Surf/domain/public/entities/public_app_info.dart';
+import 'package:iginx/domain/public/entities/public_app_info.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'settings_about_us_state.freezed.dart';

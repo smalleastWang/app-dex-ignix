@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
+import 'package:iginx/core/usecase/use_case.dart';
 import 'package:dartz/dartz.dart';
 import 'package:privy_flutter/privy_flutter.dart';
 

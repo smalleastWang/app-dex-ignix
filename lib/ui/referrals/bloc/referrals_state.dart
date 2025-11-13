@@ -1,6 +1,6 @@
-import 'package:Surf/domain/user/entities/invitee_list_item.dart';
-import 'package:Surf/domain/user/entities/rebate_info_item.dart';
-import 'package:Surf/domain/user/entities/rebate_list_item.dart';
+import 'package:iginx/domain/user/entities/invitee_list_item.dart';
+import 'package:iginx/domain/user/entities/rebate_info_item.dart';
+import 'package:iginx/domain/user/entities/rebate_list_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'referrals_state.freezed.dart';

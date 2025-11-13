@@ -1,6 +1,6 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/domain/user/entities/position_item.dart';
-import 'package:Surf/ui/common/bloc/toast/message.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/domain/user/entities/position_item.dart';
+import 'package:iginx/ui/common/bloc/toast/message.dart';
 import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 

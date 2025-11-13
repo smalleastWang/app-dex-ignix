@@ -1,9 +1,9 @@
 import 'dart:math' as math;
 
-import 'package:Surf/core/extensions/double_ext.dart';
-import 'package:Surf/domain/market/entities/k_line_item.dart';
-import 'package:Surf/ui/trade/widget/k_line/models/indicator_data.dart';
-import 'package:Surf/ui/trade/widget/k_line/types/sub_chart_type.dart';
+import 'package:iginx/core/extensions/double_ext.dart';
+import 'package:iginx/domain/market/entities/k_line_item.dart';
+import 'package:iginx/ui/trade/widget/k_line/models/indicator_data.dart';
+import 'package:iginx/ui/trade/widget/k_line/types/sub_chart_type.dart';
 import 'package:flutter/material.dart';
 
 /// 副图内容绘制器

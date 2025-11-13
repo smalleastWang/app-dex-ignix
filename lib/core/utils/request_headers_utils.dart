@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/domain/settings/usecase/get_language_use_case.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/domain/settings/usecase/get_language_use_case.dart';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 

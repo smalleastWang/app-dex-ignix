@@ -1,6 +1,6 @@
-import 'package:Surf/core/utils/order_type_utils.dart';
-import 'package:Surf/core/utils/order_way_utils.dart';
-import 'package:Surf/domain/shared/entities/single_ticker.dart';
+import 'package:iginx/core/utils/order_type_utils.dart';
+import 'package:iginx/core/utils/order_way_utils.dart';
+import 'package:iginx/domain/shared/entities/single_ticker.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'close_order_confirm_event.freezed.dart';

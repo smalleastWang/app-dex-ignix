@@ -1,8 +1,8 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/ui/webview/bloc/webview_event.dart';
-import 'package:Surf/ui/webview/bloc/webview_state.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/ui/webview/bloc/webview_event.dart';
+import 'package:iginx/ui/webview/bloc/webview_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';

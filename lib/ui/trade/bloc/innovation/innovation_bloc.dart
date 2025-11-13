@@ -1,16 +1,16 @@
 import 'dart:async';
 
-import 'package:Surf/core/constants.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/domain/user/usecase/get_user_selected_innovation_use_case.dart';
-import 'package:Surf/domain/user/usecase/get_user_selected_pair_id_use_case.dart';
-import 'package:Surf/domain/user/usecase/save_user_selected_innovation_use_case.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/service/innovation_service.dart';
-import 'package:Surf/ui/common/shared/ui_alert_dialog.dart';
-import 'package:Surf/ui/common/shared/ui_size_box.dart';
-import 'package:Surf/ui/common/shared/ui_text.dart';
-import 'package:Surf/ui/routes/app_routes.dart';
+import 'package:iginx/core/constants.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/domain/user/usecase/get_user_selected_innovation_use_case.dart';
+import 'package:iginx/domain/user/usecase/get_user_selected_pair_id_use_case.dart';
+import 'package:iginx/domain/user/usecase/save_user_selected_innovation_use_case.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/service/innovation_service.dart';
+import 'package:iginx/ui/common/shared/ui_alert_dialog.dart';
+import 'package:iginx/ui/common/shared/ui_size_box.dart';
+import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:iginx/ui/routes/app_routes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

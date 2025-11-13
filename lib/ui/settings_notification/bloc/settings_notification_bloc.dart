@@ -1,11 +1,11 @@
 import 'dart:async';
 
-import 'package:Surf/domain/settings/usecase/get_new_listing_use_case.dart';
-import 'package:Surf/domain/settings/usecase/get_position_status_use_case.dart';
-import 'package:Surf/domain/settings/usecase/set_new_listing_use_case.dart';
-import 'package:Surf/domain/settings/usecase/set_position_status_use_case.dart';
-import 'package:Surf/ui/settings_notification/bloc/settings_notification_event.dart';
-import 'package:Surf/ui/settings_notification/bloc/settings_notification_state.dart';
+import 'package:iginx/domain/settings/usecase/get_new_listing_use_case.dart';
+import 'package:iginx/domain/settings/usecase/get_position_status_use_case.dart';
+import 'package:iginx/domain/settings/usecase/set_new_listing_use_case.dart';
+import 'package:iginx/domain/settings/usecase/set_position_status_use_case.dart';
+import 'package:iginx/ui/settings_notification/bloc/settings_notification_event.dart';
+import 'package:iginx/ui/settings_notification/bloc/settings_notification_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SettingsNotificationBloc extends Bloc<SettingsNotificationEvent, SettingsNotificationState> {

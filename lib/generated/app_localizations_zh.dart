@@ -9,7 +9,7 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appName => 'Surf';
+  String get appName => 'IGINX';
 
   @override
   String get welcome_tips_1 => '省到极致，赚到颠覆';
@@ -375,14 +375,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get profile_withdraw_mode_withdraw_coins =>
-      '从Surf提现到其他交易所/钱包。需要支付手续费。';
+      '从IGINX提现到其他交易所/钱包。需要支付手续费。';
 
   @override
   String get profile_withdraw_mode_internal_withdrawal => '内部转账';
 
   @override
   String get profile_withdraw_mode_surf_internal_transfer =>
-      'Surf内部转账，通过Surf用户ID发送，无需手续费。';
+      'IGINX内部转账，通过IGINX用户ID发送，无需手续费。';
 
   @override
   String profile_withdraw_send(String value) {
@@ -393,7 +393,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get profile_withdraw_send_user_id => '用户ID';
 
   @override
-  String get profile_withdraw_send_enter_surf_user_id => '输入Surf用户ID';
+  String get profile_withdraw_send_enter_surf_user_id => '输入IGINX用户ID';
 
   @override
   String get profile_withdraw_send_withdrawal_amount => '提现金额';
@@ -486,7 +486,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get profile_transfer_choose_network_deposit_info =>
-      '请注意，仅显示Surf平台支持的网络，如果您通过其他网络存币，您的资产可能会丢失。';
+      '请注意，仅显示IGINX平台支持的网络，如果您通过其他网络存币，您的资产可能会丢失。';
 
   @override
   String get profile_transfer_deposit_address => '存币地址';
@@ -587,7 +587,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_account_wallet => '钱包:';
 
   @override
-  String get settings_surf_address => 'Surf地址:';
+  String get settings_surf_address => 'IGINX地址:';
 
   @override
   String get settings_wallet => 'Wallet';
@@ -1228,7 +1228,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_settings => '设置';
 
   @override
-  String get welcome_welcome_to_surf => '欢迎来到 Surf';
+  String get welcome_welcome_to_surf => '欢迎来到 IGINX';
 
   @override
   String get welcome_email_login => '邮箱登录';
@@ -1464,7 +1464,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_share_position_referral_code => '推荐码: ';
 
   @override
-  String get trade_share_position_trade_with_0_fees_on_surf => '在Surf 0手续费交易!';
+  String get trade_share_position_trade_with_0_fees_on_surf => '在IGINX 0手续费交易!';
 
   @override
   String get trade_share_position_download => '下载';
@@ -1866,7 +1866,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get transaction_history_learn_more => '了解更多 >';
 
   @override
-  String get adv_surf_trading_competition => 'Surf 交易比赛';
+  String get adv_surf_trading_competition => 'IGINX 交易比赛';
 
   @override
   String get adv_surf_trading_competition_info =>
@@ -1876,11 +1876,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get adv_campaign => '活动';
 
   @override
-  String get adv_surf_rewards_campagin => 'Surf 奖励活动';
+  String get adv_surf_rewards_campagin => 'IGINX 奖励活动';
 
   @override
   String adv_surf_rewards_campagin_info(String value) {
-    return 'Surf 奖励活动现已开启！完成任务，最高可获得 $value USDT 体验金。';
+    return 'IGINX 奖励活动现已开启！完成任务，最高可获得 $value USDT 体验金。';
   }
 
   @override
@@ -1932,7 +1932,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get adv_trial_funds_usage => '体验金使用说明：';
 
   @override
-  String get adv_eligibility_info => '所有Surf用户。';
+  String get adv_eligibility_info => '所有IGINX用户。';
 
   @override
   String get adv_trial_funds_distribution_info =>
@@ -2074,10 +2074,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_close_order_confirm_success_submit_close_order => '平仓成功';
 
   @override
-  String get quick_survey_title => 'Surf 问卷奖励';
+  String get quick_survey_title => 'IGINX 问卷奖励';
 
   @override
-  String get quick_survey_info => '完成Surf 问卷查，即可获得50 USDT体验金作为奖励';
+  String get quick_survey_info => '完成IGINX 问卷查，即可获得50 USDT体验金作为奖励';
 
   @override
   String get quick_survey_join_now => '立即参与';
@@ -2089,7 +2089,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get quick_survey_questions => '问题';
 
   @override
-  String get quick_survey_q1 => '问题1：您是如何了解到Surf的？';
+  String get quick_survey_q1 => '问题1：您是如何了解到IGINX的？';
 
   @override
   String get quick_survey_og_nft => 'OG俱乐部/NFT社区';
@@ -2107,7 +2107,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get quick_survey_short_answer => '简短回答（可选）';
 
   @override
-  String get quick_survey_q2 => '问题2：您使用Surf  网页版还是App版更多？';
+  String get quick_survey_q2 => '问题2：您使用IGINX  网页版还是App版更多？';
 
   @override
   String get quick_survey_web => '网站';
@@ -2128,7 +2128,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get quick_survey_congrats => '恭喜';
 
   @override
-  String get quick_survey_congrats_info => '恭喜！您已完成快Surf 问卷。50 USDT体验金已计入您的账户';
+  String get quick_survey_congrats_info => '恭喜！您已完成快IGINX 问卷。50 USDT体验金已计入您的账户';
 
   @override
   String get trade_failure_position_mode_no_switch_with_cross_position_type =>
@@ -2690,7 +2690,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_position_share_roe => '收益率%';
 
   @override
-  String get trade_share_position_trade_with_0_fees_on_surf_1 => '在 Surf 上享受';
+  String get trade_share_position_trade_with_0_fees_on_surf_1 => '在 IGINX 上享受';
 
   @override
   String get trade_share_position_trade_with_0_fees_on_surf_2 => '0手续费';
@@ -2720,5 +2720,5 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_kline_candlestick_style_classic => '经典色';
 
   @override
-  String get trade_kline_candlestick_style_surf => 'Surf 主题色';
+  String get trade_kline_candlestick_style_surf => 'IGINX 主题色';
 }

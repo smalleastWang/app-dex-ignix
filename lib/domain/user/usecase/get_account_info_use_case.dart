@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/user/entities/account_info.dart';
-import 'package:Surf/domain/user/repositories/user_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/user/entities/account_info.dart';
+import 'package:iginx/domain/user/repositories/user_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class GetAccountInfoUseCase implements UseCase<Either<Failure, AccountInfo>, void> {

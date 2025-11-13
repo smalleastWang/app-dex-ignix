@@ -1,13 +1,13 @@
 import 'dart:async';
 
-import 'package:Surf/core/extensions/dynamic_ext.dart';
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/domain/shared/entities/websocket_message.dart';
-import 'package:Surf/domain/shared/repositories/link_desktop_wallet_repository.dart';
-import 'package:Surf/domain/shared/usecase/get_login_app_grant_data_stream_use_case.dart';
-import 'package:Surf/domain/shared/usecase/subscribe_login_app_grant_use_case.dart';
-import 'package:Surf/domain/shared/usecase/unsubscribe_login_app_grant_use_case.dart';
-import 'package:Surf/domain/user/entities/login_app_grant.dart';
+import 'package:iginx/core/extensions/dynamic_ext.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/domain/shared/entities/websocket_message.dart';
+import 'package:iginx/domain/shared/repositories/link_desktop_wallet_repository.dart';
+import 'package:iginx/domain/shared/usecase/get_login_app_grant_data_stream_use_case.dart';
+import 'package:iginx/domain/shared/usecase/subscribe_login_app_grant_use_case.dart';
+import 'package:iginx/domain/shared/usecase/unsubscribe_login_app_grant_use_case.dart';
+import 'package:iginx/domain/user/entities/login_app_grant.dart';
 
 class LinkDesktopWalletService {
   final LinkDesktopWalletRepository _linkDesktopWalletRepository;

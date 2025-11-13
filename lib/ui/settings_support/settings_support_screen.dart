@@ -1,7 +1,7 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/assets.gen.dart';
-import 'package:Surf/ui/common/shared/ui_list_item.dart';
-import 'package:Surf/ui/common/shared/ui_size.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/assets.gen.dart';
+import 'package:iginx/ui/common/shared/ui_list_item.dart';
+import 'package:iginx/ui/common/shared/ui_size.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';

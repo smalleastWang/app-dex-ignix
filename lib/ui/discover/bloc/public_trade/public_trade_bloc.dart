@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/domain/public/entities/public_trade_item.dart';
-import 'package:Surf/service/public_trade_service.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/domain/public/entities/public_trade_item.dart';
+import 'package:iginx/service/public_trade_service.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'public_trade_event.dart';

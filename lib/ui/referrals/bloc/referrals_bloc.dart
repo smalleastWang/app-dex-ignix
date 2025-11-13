@@ -1,13 +1,13 @@
 import 'dart:async';
 
-import 'package:Surf/core/env.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/data/user/models/set_referral_code_request.dart';
-import 'package:Surf/domain/user/entities/rebate_info_item.dart';
-import 'package:Surf/domain/user/usecase/get_invitee_list_use_case.dart';
-import 'package:Surf/domain/user/usecase/get_rebate_info_use_case.dart';
-import 'package:Surf/domain/user/usecase/get_rebate_list_use_case.dart';
-import 'package:Surf/domain/user/usecase/set_referral_code_use_case.dart';
+import 'package:iginx/core/env.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/data/user/models/set_referral_code_request.dart';
+import 'package:iginx/domain/user/entities/rebate_info_item.dart';
+import 'package:iginx/domain/user/usecase/get_invitee_list_use_case.dart';
+import 'package:iginx/domain/user/usecase/get_rebate_info_use_case.dart';
+import 'package:iginx/domain/user/usecase/get_rebate_list_use_case.dart';
+import 'package:iginx/domain/user/usecase/set_referral_code_use_case.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';

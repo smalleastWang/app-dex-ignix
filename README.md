@@ -1,4 +1,4 @@
-# Surf App
+# IGINX App
 
 ## Build Environment
 - Flutter (Use 'FVM')

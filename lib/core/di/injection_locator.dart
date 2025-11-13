@@ -1,7 +1,7 @@
-import 'package:Surf/core/di/data/data_layer_injection.dart';
-import 'package:Surf/core/di/service/service_injection.dart';
-import 'package:Surf/core/di/ui/ui_layer_injection.dart';
-import 'package:Surf/core/di/websocket/websocket_injection.dart';
+import 'package:iginx/core/di/data/data_layer_injection.dart';
+import 'package:iginx/core/di/service/service_injection.dart';
+import 'package:iginx/core/di/ui/ui_layer_injection.dart';
+import 'package:iginx/core/di/websocket/websocket_injection.dart';
 import 'package:get_it/get_it.dart';
 
 import 'domain/domain_layer_injection.dart';

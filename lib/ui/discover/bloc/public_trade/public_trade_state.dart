@@ -1,4 +1,4 @@
-import 'package:Surf/domain/public/entities/public_trade_item.dart';
+import 'package:iginx/domain/public/entities/public_trade_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'public_trade_state.freezed.dart';

@@ -1,8 +1,8 @@
-import 'package:Surf/core/di/ui/build_context_service.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/ui/webview/bloc/webview_event.dart';
-import 'package:Surf/ui/webview/bloc/webview_state.dart';
+import 'package:iginx/core/di/ui/build_context_service.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/ui/webview/bloc/webview_event.dart';
+import 'package:iginx/ui/webview/bloc/webview_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'package:webview_flutter_android/webview_flutter_android.dart';

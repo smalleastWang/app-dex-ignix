@@ -1,5 +1,5 @@
-import 'package:Surf/core/env.dart';
-import 'package:Surf/core/utils/request_headers_utils.dart';
+import 'package:iginx/core/env.dart';
+import 'package:iginx/core/utils/request_headers_utils.dart';
 import 'package:dio/dio.dart';
 
 class SurfRequestHeaderInterceptor extends Interceptor {

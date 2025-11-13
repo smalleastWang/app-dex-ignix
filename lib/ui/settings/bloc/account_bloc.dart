@@ -1,20 +1,20 @@
 import 'dart:async';
 import 'dart:io';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/env.dart';
-import 'package:Surf/core/utils/number_utils.dart';
-import 'package:Surf/domain/user/entities/account_info.dart';
-import 'package:Surf/domain/user/entities/user_assets.dart';
-import 'package:Surf/domain/user/usecase/get_account_info_use_case.dart';
-import 'package:Surf/domain/user/usecase/get_future_flag_use_case.dart';
-import 'package:Surf/domain/user/usecase/is_login_use_case.dart';
-import 'package:Surf/domain/user/usecase/set_future_flag_end_use_case.dart';
-import 'package:Surf/service/user_assets_service.dart';
-import 'package:Surf/ui/common/utils/string_utils.dart';
-import 'package:Surf/ui/quick_survey/dialog/quick_survey_dialog.dart';
-import 'package:Surf/ui/settings/bloc/account_event.dart';
-import 'package:Surf/ui/settings/bloc/account_state.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/env.dart';
+import 'package:iginx/core/utils/number_utils.dart';
+import 'package:iginx/domain/user/entities/account_info.dart';
+import 'package:iginx/domain/user/entities/user_assets.dart';
+import 'package:iginx/domain/user/usecase/get_account_info_use_case.dart';
+import 'package:iginx/domain/user/usecase/get_future_flag_use_case.dart';
+import 'package:iginx/domain/user/usecase/is_login_use_case.dart';
+import 'package:iginx/domain/user/usecase/set_future_flag_end_use_case.dart';
+import 'package:iginx/service/user_assets_service.dart';
+import 'package:iginx/ui/common/utils/string_utils.dart';
+import 'package:iginx/ui/quick_survey/dialog/quick_survey_dialog.dart';
+import 'package:iginx/ui/settings/bloc/account_event.dart';
+import 'package:iginx/ui/settings/bloc/account_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class AccountBloc extends Bloc<AccountEvent, AccountState> {

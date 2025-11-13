@@ -1,12 +1,12 @@
 import 'dart:async';
 
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/domain/shared/usecase/refresh_websocket_user_token_use_case.dart';
-import 'package:Surf/domain/user/entities/login_app_grant.dart';
-import 'package:Surf/domain/user/usecase/apply_for_login_use_case.dart';
-import 'package:Surf/domain/user/usecase/save_has_seen_welcome_use_case.dart';
-import 'package:Surf/domain/user/usecase/save_user_token_use_case.dart';
-import 'package:Surf/service/link_desktop_wallet_service.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/domain/shared/usecase/refresh_websocket_user_token_use_case.dart';
+import 'package:iginx/domain/user/entities/login_app_grant.dart';
+import 'package:iginx/domain/user/usecase/apply_for_login_use_case.dart';
+import 'package:iginx/domain/user/usecase/save_has_seen_welcome_use_case.dart';
+import 'package:iginx/domain/user/usecase/save_user_token_use_case.dart';
+import 'package:iginx/service/link_desktop_wallet_service.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:permission_handler/permission_handler.dart';

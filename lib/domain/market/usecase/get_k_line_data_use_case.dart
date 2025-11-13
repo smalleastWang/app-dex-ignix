@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:Surf/core/usecase/use_case.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/market/entities/k_line_item.dart';
-import 'package:Surf/domain/market/repositories/market_repository.dart';
+import 'package:iginx/core/usecase/use_case.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/market/entities/k_line_item.dart';
+import 'package:iginx/domain/market/repositories/market_repository.dart';
 import 'package:dartz/dartz.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 

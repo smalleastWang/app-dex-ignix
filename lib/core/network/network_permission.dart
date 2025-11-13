@@ -1,6 +1,6 @@
-import 'package:Surf/core/constants.dart';
-import 'package:Surf/core/local_storage/preference_helper.dart';
-import 'package:Surf/core/network/network_constants.dart';
+import 'package:iginx/core/constants.dart';
+import 'package:iginx/core/local_storage/preference_helper.dart';
+import 'package:iginx/core/network/network_constants.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';

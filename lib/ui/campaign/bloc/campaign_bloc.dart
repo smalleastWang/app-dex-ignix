@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/user/entities/campaign_conf.dart';
-import 'package:Surf/domain/user/entities/campaign_user.dart';
-import 'package:Surf/domain/user/usecase/get_campaign_conf_use_case.dart';
-import 'package:Surf/domain/user/usecase/get_campaign_user_use_case.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/user/entities/campaign_conf.dart';
+import 'package:iginx/domain/user/entities/campaign_user.dart';
+import 'package:iginx/domain/user/usecase/get_campaign_conf_use_case.dart';
+import 'package:iginx/domain/user/usecase/get_campaign_user_use_case.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

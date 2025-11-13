@@ -1,7 +1,7 @@
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/generated/colors.gen.dart';
-import 'package:Surf/ui/common/widgets/number_text_field/number_input_formatters.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/generated/colors.gen.dart';
+import 'package:iginx/ui/common/widgets/number_text_field/number_input_formatters.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:keyboard_actions/keyboard_actions.dart';

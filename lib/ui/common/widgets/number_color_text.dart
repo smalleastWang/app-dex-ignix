@@ -1,4 +1,4 @@
-import 'package:Surf/core/extensions/string_ext.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
 import 'package:flutter/cupertino.dart';
 
 class NumberColorText extends StatelessWidget {

@@ -1,5 +1,5 @@
-import 'package:Surf/core/extensions/dynamic_ext.dart';
-import 'package:Surf/core/utils/image_utils.dart';
+import 'package:iginx/core/extensions/dynamic_ext.dart';
+import 'package:iginx/core/utils/image_utils.dart';
 import 'package:flutter/material.dart';
 import 'package:talker/talker.dart';
 

@@ -1,4 +1,4 @@
-import 'package:Surf/core/extensions/context_ext.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
 import 'package:flutter/cupertino.dart';
 
 enum PositionType {

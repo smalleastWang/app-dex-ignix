@@ -2,11 +2,11 @@ import 'dart:io';
 import 'dart:isolate';
 import 'dart:ui';
 
-import 'package:Surf/core/di/ui/build_context_service.dart';
-import 'package:Surf/core/extensions/context_ext.dart';
-import 'package:Surf/core/extensions/dynamic_ext.dart';
-import 'package:Surf/domain/public/entities/public_app_info.dart';
-import 'package:Surf/ui/settings_about_us/upload/update_error_dialog.dart';
+import 'package:iginx/core/di/ui/build_context_service.dart';
+import 'package:iginx/core/extensions/context_ext.dart';
+import 'package:iginx/core/extensions/dynamic_ext.dart';
+import 'package:iginx/domain/public/entities/public_app_info.dart';
+import 'package:iginx/ui/settings_about_us/upload/update_error_dialog.dart';
 import 'package:android_intent_plus/android_intent.dart';
 import 'package:android_intent_plus/flag.dart';
 import 'package:crypto/crypto.dart';

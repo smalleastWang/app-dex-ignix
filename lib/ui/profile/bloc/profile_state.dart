@@ -1,4 +1,4 @@
-import 'package:Surf/domain/user/entities/position_item.dart';
+import 'package:iginx/domain/user/entities/position_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'profile_state.freezed.dart';

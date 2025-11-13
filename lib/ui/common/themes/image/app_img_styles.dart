@@ -1,4 +1,4 @@
-import 'package:Surf/generated/assets.gen.dart';
+import 'package:iginx/generated/assets.gen.dart';
 import 'package:flutter/material.dart';
 
 @immutable

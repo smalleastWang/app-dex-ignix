@@ -1,5 +1,5 @@
-import 'package:Surf/domain/public/usecase/get_rank_account_use_case.dart';
-import 'package:Surf/domain/public/usecase/get_rank_position_use_case.dart';
+import 'package:iginx/domain/public/usecase/get_rank_account_use_case.dart';
+import 'package:iginx/domain/public/usecase/get_rank_position_use_case.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'leaderboard_event.freezed.dart';

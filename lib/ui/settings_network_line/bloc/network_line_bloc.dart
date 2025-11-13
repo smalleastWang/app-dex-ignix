@@ -1,10 +1,10 @@
-import 'package:Surf/core/di/injection_locator.dart';
-import 'package:Surf/core/env.dart';
-import 'package:Surf/core/network/network_constants.dart';
-import 'package:Surf/domain/settings/usecase/get_network_line_use_case.dart';
-import 'package:Surf/domain/settings/usecase/set_network_line_use_case.dart';
-import 'package:Surf/domain/shared/usecase/connect_websocket_use_case.dart';
-import 'package:Surf/domain/shared/usecase/disconnect_websocket_use_case.dart';
+import 'package:iginx/core/di/injection_locator.dart';
+import 'package:iginx/core/env.dart';
+import 'package:iginx/core/network/network_constants.dart';
+import 'package:iginx/domain/settings/usecase/get_network_line_use_case.dart';
+import 'package:iginx/domain/settings/usecase/set_network_line_use_case.dart';
+import 'package:iginx/domain/shared/usecase/connect_websocket_use_case.dart';
+import 'package:iginx/domain/shared/usecase/disconnect_websocket_use_case.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:http/http.dart' as http;
 

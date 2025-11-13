@@ -1,6 +1,6 @@
-import 'package:Surf/data/base/page_params.dart';
-import 'package:Surf/domain/user/entities/trade_history_item.dart';
-import 'package:Surf/domain/user/usecase/get_trade_history_use_case.dart';
+import 'package:iginx/data/base/page_params.dart';
+import 'package:iginx/domain/user/entities/trade_history_item.dart';
+import 'package:iginx/domain/user/usecase/get_trade_history_use_case.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'trade_history_event.dart';

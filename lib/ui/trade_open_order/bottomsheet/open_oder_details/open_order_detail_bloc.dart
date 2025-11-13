@@ -1,22 +1,22 @@
 import 'dart:async';
 
-import 'package:Surf/calculator/tpsl.dart';
-import 'package:Surf/core/constants.dart';
-import 'package:Surf/core/extensions/string_ext.dart';
-import 'package:Surf/core/utils/number_utils.dart';
-import 'package:Surf/core/utils/order_way_utils.dart';
-import 'package:Surf/core/utils/tpsl_type_utils.dart';
-import 'package:Surf/data/user/models/submit_update_open_order_tp_sl_request.dart';
-import 'package:Surf/domain/shared/entities/single_ticker.dart';
-import 'package:Surf/domain/shared/usecase/subscribe_ticker_no_cancel_other_ticker_use_case.dart';
-import 'package:Surf/domain/user/entities/open_order_item.dart';
-import 'package:Surf/domain/user/usecase/cancel_order_use_case.dart';
-import 'package:Surf/domain/user/usecase/submit_update_open_order_tpsl_use_case.dart';
-import 'package:Surf/service/account_trade_service.dart';
-import 'package:Surf/service/pair_service.dart';
-import 'package:Surf/service/websocket_dispatch_service.dart';
-import 'package:Surf/ui/trade_open_order/bottomsheet/open_oder_details/open_order_detail_event.dart';
-import 'package:Surf/ui/trade_open_order/bottomsheet/open_oder_details/open_order_detail_state.dart';
+import 'package:iginx/calculator/tpsl.dart';
+import 'package:iginx/core/constants.dart';
+import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:iginx/core/utils/number_utils.dart';
+import 'package:iginx/core/utils/order_way_utils.dart';
+import 'package:iginx/core/utils/tpsl_type_utils.dart';
+import 'package:iginx/data/user/models/submit_update_open_order_tp_sl_request.dart';
+import 'package:iginx/domain/shared/entities/single_ticker.dart';
+import 'package:iginx/domain/shared/usecase/subscribe_ticker_no_cancel_other_ticker_use_case.dart';
+import 'package:iginx/domain/user/entities/open_order_item.dart';
+import 'package:iginx/domain/user/usecase/cancel_order_use_case.dart';
+import 'package:iginx/domain/user/usecase/submit_update_open_order_tpsl_use_case.dart';
+import 'package:iginx/service/account_trade_service.dart';
+import 'package:iginx/service/pair_service.dart';
+import 'package:iginx/service/websocket_dispatch_service.dart';
+import 'package:iginx/ui/trade_open_order/bottomsheet/open_oder_details/open_order_detail_event.dart';
+import 'package:iginx/ui/trade_open_order/bottomsheet/open_oder_details/open_order_detail_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class OpenOrderDetailBloc extends Bloc<OpenOrderDetailEvent, OpenOrderDetailState> {

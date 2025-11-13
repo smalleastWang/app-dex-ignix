@@ -1,19 +1,19 @@
 import 'dart:async';
 
-import 'package:Surf/data/base/list_response.dart';
-import 'package:Surf/data/base/result_state.dart';
-import 'package:Surf/domain/public/entities/home_pairs_item.dart';
-import 'package:Surf/domain/public/entities/notices_info.dart';
-import 'package:Surf/domain/public/entities/pair_profit_item.dart';
-import 'package:Surf/domain/public/entities/public_app_info.dart';
-import 'package:Surf/domain/public/entities/public_daily_status_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_account_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_contest_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_position_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_rebate_item.dart';
-import 'package:Surf/domain/public/entities/public_rank_trade_item.dart';
-import 'package:Surf/domain/public/entities/public_trade_item.dart';
-import 'package:Surf/domain/public/entities/trading_configs.dart';
+import 'package:iginx/data/base/list_response.dart';
+import 'package:iginx/data/base/result_state.dart';
+import 'package:iginx/domain/public/entities/home_pairs_item.dart';
+import 'package:iginx/domain/public/entities/notices_info.dart';
+import 'package:iginx/domain/public/entities/pair_profit_item.dart';
+import 'package:iginx/domain/public/entities/public_app_info.dart';
+import 'package:iginx/domain/public/entities/public_daily_status_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_account_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_contest_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_position_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_rebate_item.dart';
+import 'package:iginx/domain/public/entities/public_rank_trade_item.dart';
+import 'package:iginx/domain/public/entities/public_trade_item.dart';
+import 'package:iginx/domain/public/entities/trading_configs.dart';
 import 'package:dartz/dartz.dart';
 
 typedef FutureFlagCallback = void Function(bool);

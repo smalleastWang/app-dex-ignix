@@ -1,5 +1,5 @@
-import 'package:Surf/domain/transfer/entities/coin_chain_item.dart';
-import 'package:Surf/domain/transfer/entities/withdraw_data.dart';
+import 'package:iginx/domain/transfer/entities/coin_chain_item.dart';
+import 'package:iginx/domain/transfer/entities/withdraw_data.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'profile_withdraw_data_state.freezed.dart';
