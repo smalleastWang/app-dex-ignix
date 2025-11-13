@@ -19,7 +19,10 @@ class NetworkPermission {
     return hasNetworkPermission ? null : await reqNetworkPermission();
   }
 
-  Future<void> reqNetworkPermission() async {
+  Future<void> reqNetworkPermission({int retryCount = 5}) async {
+    if (retryCount == 0) {
+      return;
+    }
     try {
       await Dio().get(NetworkConstants.httpBaseUrl);
       PreferenceHelper helper = await _init();
@@ -27,7 +30,7 @@ class NetworkPermission {
       return;
     } on DioException catch (_) {
       await Future.delayed(Duration(seconds: 1));
-      return await reqNetworkPermission();
+      return await reqNetworkPermission(retryCount: retryCount - 1);
     }
   }
 }

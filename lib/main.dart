@@ -23,7 +23,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await setupPreferredOrientations();
 
-  await initializeFirebase();
+  // await initializeFirebase();
   await Env.init();
   await NetworkConstants.uploadBsaeUrl();
   await NetworkPermission().request();
