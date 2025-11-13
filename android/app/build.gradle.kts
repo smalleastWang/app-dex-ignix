@@ -85,7 +85,7 @@ android {
 
     buildTypes {
         release {
-            isDebuggable = System.getenv("DEBUGGABLE")?.toBoolean() ?: false
+            isDebuggable = false
             isMinifyEnabled = true
             isShrinkResources = true
 
