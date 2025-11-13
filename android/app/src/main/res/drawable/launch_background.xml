@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item>
+    <!-- <item>
         <bitmap android:gravity="fill" android:src="@drawable/background"/>
-    </item>
+    </item> -->
+    <!-- 背景颜色 -->
+    <item android:drawable="@color/splash_background" />
     <item>
         <bitmap android:gravity="center" android:src="@drawable/splash"/>
     </item>

@@ -54,21 +54,21 @@ android {
         create("sit") {
             dimension = "env"
             applicationIdSuffix = ".sit"
-            resValue("string", "app_name", "Surf-SIT")
+            resValue("string", "app_name", "INGINX-SIT")
         }
         create("uat") {
             dimension = "env"
             applicationIdSuffix = ".uat"
-            resValue("string", "app_name", "Surf-UAT")
+            resValue("string", "app_name", "INGINX-UAT")
         }
         create("prod") {
             dimension = "env"
             applicationIdSuffix = ".prod"
-            resValue("string", "app_name", "Surf")
+            resValue("string", "app_name", "INGINX")
         }
         create("v2") {
             dimension = "env"
-            resValue("string", "app_name", "Surf Protocol")
+            resValue("string", "app_name", "INGINX Protocol")
         }
     }
 
