@@ -12,9 +12,9 @@ import 'package:iginx/ui/settings/bloc/account_bloc.dart';
 import 'package:iginx/ui/settings_network_line/bloc/network_line_bloc.dart';
 import 'package:iginx/ui/settings_preference/bloc/color_preference/color_preference_bloc.dart';
 import 'package:iginx/ui/settings_preference/bloc/language/language_bloc.dart';
-import 'package:firebase_core/firebase_core.dart';
-import 'package:firebase_crashlytics/firebase_crashlytics.dart';
-import 'package:flutter/foundation.dart';
+// import 'package:firebase_core/firebase_core.dart';
+// import 'package:firebase_crashlytics/firebase_crashlytics.dart';
+// import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -53,15 +53,15 @@ setupPreferredOrientations() async {
   );
 }
 
-initializeFirebase() async {
-  if (!kDebugMode) {
-    await Firebase.initializeApp();
-    FlutterError.onError = (errorDetails) {
-      FirebaseCrashlytics.instance.recordFlutterFatalError(errorDetails);
-    };
-    PlatformDispatcher.instance.onError = (error, stack) {
-      FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
-      return true;
-    };
-  }
-}
+// initializeFirebase() async {
+//   if (!kDebugMode) {
+//     await Firebase.initializeApp();
+//     FlutterError.onError = (errorDetails) {
+//       FirebaseCrashlytics.instance.recordFlutterFatalError(errorDetails);
+//     };
+//     PlatformDispatcher.instance.onError = (error, stack) {
+//       FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
+//       return true;
+//     };
+//   }
+// }
