@@ -44,6 +44,10 @@ class Assets {
   static const AssetGenImage images_ic_launcher_ic_splash_android_12 =
       AssetGenImage('assets/images/ic_launcher/ic_splash_android_12.png');
 
+  /// File path: assets/images/ic_launcher/splash.png
+  static const AssetGenImage images_ic_launcher_splash =
+      AssetGenImage('assets/images/ic_launcher/splash.png');
+
   /// File path: assets/images/icons/bg_adv.png
   static const AssetGenImage images_icons_bg_adv_png =
       AssetGenImage('assets/images/icons/bg_adv.png');
@@ -598,6 +602,7 @@ class Assets {
         images_ic_launcher_ic_launcher,
         images_ic_launcher_ic_logo,
         images_ic_launcher_ic_splash_android_12,
+        images_ic_launcher_splash,
         images_icons_bg_adv_png,
         images_icons_bg_adv_svg,
         images_icons_bg_adv_trading_competition,
