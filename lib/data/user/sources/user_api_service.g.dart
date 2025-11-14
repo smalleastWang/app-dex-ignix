@@ -18,7 +18,7 @@ class _UserApiService implements UserApiService {
   final ParseErrorLogger? errorLogger;
 
   @override
-  Future<BaseResponse<String>> loginWithToken({
+  Future<BaseResponse<LoginAuthTokenResp>> loginWithToken({
     String? loginRequestJson,
     required Map<String, dynamic> params,
   }) async {
@@ -29,22 +29,22 @@ class _UserApiService implements UserApiService {
     _headers.removeWhere((k, v) => v == null);
     final _data = <String, dynamic>{};
     _data.addAll(params);
-    final _options = _setStreamType<BaseResponse<String>>(
+    final _options = _setStreamType<BaseResponse<LoginAuthTokenResp>>(
       Options(method: 'POST', headers: _headers, extra: _extra)
           .compose(
             _dio.options,
-            '/login',
+            '/api/v1/third-party/auth/token',
             queryParameters: queryParameters,
             data: _data,
           )
           .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
     );
     final _result = await _dio.fetch<Map<String, dynamic>>(_options);
-    late BaseResponse<String> _value;
+    late BaseResponse<LoginAuthTokenResp> _value;
     try {
-      _value = BaseResponse<String>.fromJson(
+      _value = BaseResponse<LoginAuthTokenResp>.fromJson(
         _result.data!,
-        (json) => json as String,
+        (json) => LoginAuthTokenResp.fromJson(json as Map<String, dynamic>),
       );
     } on Object catch (e, s) {
       errorLogger?.logError(e, s, _options);

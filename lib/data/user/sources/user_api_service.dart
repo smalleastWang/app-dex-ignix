@@ -8,6 +8,7 @@ import 'package:iginx/domain/user/entities/assets_record_item.dart';
 import 'package:iginx/domain/user/entities/campaign_conf.dart';
 import 'package:iginx/domain/user/entities/campaign_user.dart';
 import 'package:iginx/domain/user/entities/invitee_list_item.dart';
+import 'package:iginx/domain/user/entities/login_auth_token_resp.dart';
 import 'package:iginx/domain/user/entities/nonce_for_login.dart';
 import 'package:iginx/domain/user/entities/open_order_item.dart';
 import 'package:iginx/domain/user/entities/position_history_item.dart';
@@ -31,8 +32,8 @@ part 'user_api_service.g.dart';
 abstract class UserApiService {
   factory UserApiService(Dio dio) = _UserApiService;
 
-  @POST("/login")
-  Future<BaseResponse<String>> loginWithToken({
+  @POST("/api/v1/third-party/auth/token")
+  Future<BaseResponse<LoginAuthTokenResp>> loginWithToken({
     @Header('authorization') String? loginRequestJson,
     @Body() required Map<String, dynamic> params,
   });

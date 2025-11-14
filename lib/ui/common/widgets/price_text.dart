@@ -4,7 +4,6 @@ import 'package:iginx/core/extensions/context_ext.dart';
 import 'package:iginx/core/extensions/decimal_ext.dart';
 import 'package:iginx/core/extensions/string_ext.dart';
 import 'package:iginx/core/utils/number_utils.dart';
-import 'package:iginx/generated/colors.gen.dart';
 import 'package:iginx/service/decimal_config_service.dart';
 import 'package:decimal/decimal.dart';
 import 'package:flutter/cupertino.dart';

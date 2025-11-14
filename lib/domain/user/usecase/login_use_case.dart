@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:iginx/data/base/result_state.dart';
 import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
+import 'package:iginx/domain/user/entities/login_auth_token_resp.dart';
 import 'package:iginx/domain/user/repositories/user_repository.dart';
 import 'package:iginx/domain/user/req/nonce_login_request.dart';
 import 'package:dartz/dartz.dart';
@@ -57,10 +58,15 @@ class LoginUseCase implements UseCase<Either<Failure, String>, LoginParams> {
       loginRequest: loginRequest,
       nonceLoginReuest: nonceLoginRequest,
     );
-    if (result.isLeft()) return result;
+    // if (result.isLeft()) return result;
+    if (result.isLeft()) {
+      return Left((result as Left<Failure, LoginAuthTokenResp>).value);
+    }
 
-    final token = (result as Right<Failure, String>).value;
+    final data = (result as Right<Failure, LoginAuthTokenResp>).value;
+    final token = data.accessToken ?? "";
+
     await _webSocketRepository.refreshUserToken(token);
-    return result;
+    return Right(token);
   }
 }

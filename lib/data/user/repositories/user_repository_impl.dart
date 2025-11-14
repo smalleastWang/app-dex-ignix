@@ -23,6 +23,7 @@ import 'package:iginx/domain/user/entities/assets_record_type.dart';
 import 'package:iginx/domain/user/entities/campaign_conf.dart';
 import 'package:iginx/domain/user/entities/campaign_user.dart';
 import 'package:iginx/domain/user/entities/invitee_list_item.dart';
+import 'package:iginx/domain/user/entities/login_auth_token_resp.dart';
 import 'package:iginx/domain/user/entities/nonce_for_login.dart';
 import 'package:iginx/domain/user/entities/open_order_item.dart';
 import 'package:iginx/domain/user/entities/position_history_item.dart';
@@ -82,7 +83,7 @@ class UserRepositoryImpl implements UserRepository {
   Future<void> saveHasSeenWelcome(bool hasSeen) => _helper.set(PreferenceKeys.hasSeenWelcome, hasSeen);
 
   @override
-  Future<Either<Failure, String>> loginWithToken(
+  Future<Either<Failure, LoginAuthTokenResp>> loginWithToken(
       {LoginRequest? loginRequest, NonceLoginRequest? nonceLoginReuest}) async {
     return executeRequest(
       () => _apiService.loginWithToken(

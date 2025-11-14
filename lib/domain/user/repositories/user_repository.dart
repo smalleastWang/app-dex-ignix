@@ -18,6 +18,7 @@ import 'package:iginx/domain/user/entities/assets_record_type.dart';
 import 'package:iginx/domain/user/entities/campaign_conf.dart';
 import 'package:iginx/domain/user/entities/campaign_user.dart';
 import 'package:iginx/domain/user/entities/invitee_list_item.dart';
+import 'package:iginx/domain/user/entities/login_auth_token_resp.dart';
 import 'package:iginx/domain/user/entities/nonce_for_login.dart';
 import 'package:iginx/domain/user/entities/open_order_item.dart';
 import 'package:iginx/domain/user/entities/position_history_item.dart';
@@ -54,7 +55,7 @@ abstract class UserRepository {
 
   Future<void> saveHasSeenWelcome(bool hasSeen);
 
-  Future<Either<Failure, String>> loginWithToken({LoginRequest? loginRequest, NonceLoginRequest? nonceLoginReuest});
+  Future<Either<Failure, LoginAuthTokenResp>> loginWithToken({LoginRequest? loginRequest, NonceLoginRequest? nonceLoginReuest});
 
   Future<Either<Failure, NonceForLogin>> nonceForLogin({required String address});
 

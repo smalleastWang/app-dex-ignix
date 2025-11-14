@@ -14,6 +14,7 @@ class AuthInterceptor extends Interceptor {
     RequestInterceptorHandler handler,
   ) async {
     final String token = await accessToken() ?? '';
+    options.headers.putIfAbsent('App-Id', () => 'IGNIX_10001');
     if (token.isNotEmpty) {
       options.headers.putIfAbsent('Authorization', () => 'Bearer $token');
     }
