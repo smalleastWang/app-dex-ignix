@@ -1,4 +1,4 @@
-package one.surf.protocol
+package io.iginx.protocol
 
 import io.flutter.embedding.android.FlutterActivity
 
