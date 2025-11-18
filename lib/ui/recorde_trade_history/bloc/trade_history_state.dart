@@ -1,4 +1,4 @@
-import 'package:iginx/domain/user/entities/trade_history_item.dart';
+import 'package:ignix/domain/user/entities/trade_history_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'trade_history_state.freezed.dart';

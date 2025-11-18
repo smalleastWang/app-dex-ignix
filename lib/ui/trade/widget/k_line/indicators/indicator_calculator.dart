@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:iginx/domain/market/entities/k_line_item.dart';
+import 'package:ignix/domain/market/entities/k_line_item.dart';
 
 import '../models/indicator_data.dart';
 

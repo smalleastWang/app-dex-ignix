@@ -1,4 +1,4 @@
-import 'package:iginx/core/constants.dart';
+import 'package:ignix/core/constants.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'decimal_config_item.freezed.dart';

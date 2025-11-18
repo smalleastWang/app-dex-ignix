@@ -1,5 +1,5 @@
-import 'package:iginx/data/base/base_response.dart';
-import 'package:iginx/domain/shared/entities/decimal_config_item.dart';
+import 'package:ignix/data/base/base_response.dart';
+import 'package:ignix/domain/shared/entities/decimal_config_item.dart';
 import 'package:dio/dio.dart';
 import 'package:retrofit/error_logger.dart';
 import 'package:retrofit/http.dart';

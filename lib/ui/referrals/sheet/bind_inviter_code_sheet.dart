@@ -1,9 +1,9 @@
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/ui/common/shared/ui_button.dart';
-import 'package:iginx/ui/common/shared/ui_show_modal_bottom_sheet.dart';
-import 'package:iginx/ui/common/shared/ui_size_box.dart';
-import 'package:iginx/ui/common/widgets/text_field_with_tips.dart';
-import 'package:iginx/ui/common/widgets/tip_widget.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/ui/common/shared/ui_button.dart';
+import 'package:ignix/ui/common/shared/ui_show_modal_bottom_sheet.dart';
+import 'package:ignix/ui/common/shared/ui_size_box.dart';
+import 'package:ignix/ui/common/widgets/text_field_with_tips.dart';
+import 'package:ignix/ui/common/widgets/tip_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

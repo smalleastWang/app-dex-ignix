@@ -1,6 +1,6 @@
-import 'package:iginx/core/network/socket/websocket_manager.dart';
-import 'package:iginx/domain/shared/entities/websocket_message.dart';
-import 'package:iginx/domain/shared/repositories/link_desktop_wallet_repository.dart';
+import 'package:ignix/core/network/socket/websocket_manager.dart';
+import 'package:ignix/domain/shared/entities/websocket_message.dart';
+import 'package:ignix/domain/shared/repositories/link_desktop_wallet_repository.dart';
 
 class LinkDesktopWalletRepositoryImpl implements LinkDesktopWalletRepository {
   final WebsocketManager _manager;

@@ -1,20 +1,20 @@
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/core/network/socket/websocket_manager.dart';
-import 'package:iginx/data/shared/repositories/link_desktop_wallet_repository_impl.dart';
-import 'package:iginx/data/shared/repositories/websocket_repository_impl.dart';
-import 'package:iginx/domain/shared/repositories/link_desktop_wallet_repository.dart';
-import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
-import 'package:iginx/domain/shared/usecase/connect_websocket_use_case.dart';
-import 'package:iginx/domain/shared/usecase/disconnect_websocket_use_case.dart';
-import 'package:iginx/domain/shared/usecase/get_websocket_data_stream_use_case.dart';
-import 'package:iginx/domain/shared/usecase/get_websocket_state_stream_use_case.dart';
-import 'package:iginx/domain/shared/usecase/network_latency_checker_use_case.dart';
-import 'package:iginx/domain/shared/usecase/refresh_websocket_user_token_use_case.dart';
-import 'package:iginx/domain/shared/usecase/subscribe_ticker_cancel_other_ticker_use_case.dart';
-import 'package:iginx/domain/shared/usecase/subscribe_ticker_no_cancel_other_ticker_use_case.dart';
-import 'package:iginx/domain/shared/usecase/subscribe_topic_use_case.dart';
-import 'package:iginx/domain/shared/usecase/unsubscribe_topic_use_case.dart';
-import 'package:iginx/domain/user/usecase/get_user_token_use_case.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/network/socket/websocket_manager.dart';
+import 'package:ignix/data/shared/repositories/link_desktop_wallet_repository_impl.dart';
+import 'package:ignix/data/shared/repositories/websocket_repository_impl.dart';
+import 'package:ignix/domain/shared/repositories/link_desktop_wallet_repository.dart';
+import 'package:ignix/domain/shared/repositories/websocket_repository.dart';
+import 'package:ignix/domain/shared/usecase/connect_websocket_use_case.dart';
+import 'package:ignix/domain/shared/usecase/disconnect_websocket_use_case.dart';
+import 'package:ignix/domain/shared/usecase/get_websocket_data_stream_use_case.dart';
+import 'package:ignix/domain/shared/usecase/get_websocket_state_stream_use_case.dart';
+import 'package:ignix/domain/shared/usecase/network_latency_checker_use_case.dart';
+import 'package:ignix/domain/shared/usecase/refresh_websocket_user_token_use_case.dart';
+import 'package:ignix/domain/shared/usecase/subscribe_ticker_cancel_other_ticker_use_case.dart';
+import 'package:ignix/domain/shared/usecase/subscribe_ticker_no_cancel_other_ticker_use_case.dart';
+import 'package:ignix/domain/shared/usecase/subscribe_topic_use_case.dart';
+import 'package:ignix/domain/shared/usecase/unsubscribe_topic_use_case.dart';
+import 'package:ignix/domain/user/usecase/get_user_token_use_case.dart';
 
 class WebSocketInjection {
   static Future<void> configureWebSocketLayerInjection() async {

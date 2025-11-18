@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 
-import 'package:iginx/domain/market/entities/k_line_item.dart';
-import 'package:iginx/ui/trade/widget/k_line/types/granularity_type.dart';
-import 'package:iginx/ui/trade/widget/k_line/utils/price_formatter.dart';
+import 'package:ignix/domain/market/entities/k_line_item.dart';
+import 'package:ignix/ui/trade/widget/k_line/types/granularity_type.dart';
+import 'package:ignix/ui/trade/widget/k_line/utils/price_formatter.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

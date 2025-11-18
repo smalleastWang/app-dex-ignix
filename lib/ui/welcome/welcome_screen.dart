@@ -1,23 +1,23 @@
 import 'dart:async';
 
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/core/env.dart';
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/generated/assets.gen.dart';
-import 'package:iginx/generated/colors.gen.dart';
-import 'package:iginx/ui/common/bloc/auth/auth_bloc.dart';
-import 'package:iginx/ui/common/bloc/auth/auth_event.dart';
-import 'package:iginx/ui/common/shared/ui_alert_dialog.dart';
-import 'package:iginx/ui/common/shared/ui_button.dart';
-import 'package:iginx/ui/common/shared/ui_size_box.dart';
-import 'package:iginx/ui/common/widgets/loading/loading_widget.dart';
-import 'package:iginx/ui/login_with_enter_email/login_with_enter_email_screen.dart';
-import 'package:iginx/ui/routes/app_routes.dart';
-import 'package:iginx/ui/settings/bloc/account_bloc.dart';
-import 'package:iginx/ui/settings/bloc/account_event.dart';
-import 'package:iginx/ui/welcome/bloc/welcome_event.dart';
-import 'package:iginx/ui/welcome/bloc/welcome_state.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/env.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/generated/assets.gen.dart';
+import 'package:ignix/generated/colors.gen.dart';
+import 'package:ignix/ui/common/bloc/auth/auth_bloc.dart';
+import 'package:ignix/ui/common/bloc/auth/auth_event.dart';
+import 'package:ignix/ui/common/shared/ui_alert_dialog.dart';
+import 'package:ignix/ui/common/shared/ui_button.dart';
+import 'package:ignix/ui/common/shared/ui_size_box.dart';
+import 'package:ignix/ui/common/widgets/loading/loading_widget.dart';
+import 'package:ignix/ui/login_with_enter_email/login_with_enter_email_screen.dart';
+import 'package:ignix/ui/routes/app_routes.dart';
+import 'package:ignix/ui/settings/bloc/account_bloc.dart';
+import 'package:ignix/ui/settings/bloc/account_event.dart';
+import 'package:ignix/ui/welcome/bloc/welcome_event.dart';
+import 'package:ignix/ui/welcome/bloc/welcome_state.dart';
 import 'package:dotted_line/dotted_line.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -44,8 +44,8 @@ class _WelcomeScreenState extends State<WelcomeScreen> with SingleTickerProvider
   late final ReownAppKitModal _wcModal = ReownAppKitModal(
     projectId: Env.wcProjectId,
     metadata: const PairingMetadata(
-      name: 'IGINX',
-      description: 'IGINX description',
+      name: 'IGNIX',
+      description: 'IGNIX description',
       url: 'https://v2.surf.one/',
       icons: ['https://v2.surf.one/favicon.ico'],
       redirect: Redirect(
@@ -220,6 +220,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> with SingleTickerProvider
             create: (_) => _wcModal,
             builder: (context, child) {
               return Scaffold(
+                appBar: AppBar(),
                 body: SafeArea(
                   child: Padding(
                     padding: EdgeInsets.all(16.w),

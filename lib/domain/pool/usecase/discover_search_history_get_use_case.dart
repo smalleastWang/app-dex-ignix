@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/domain/pool/repositories/pool_repository.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/domain/pool/repositories/pool_repository.dart';
 
 class DiscoverSearchHistoryGetUseCase extends UseCase<List<String>, void> {
   final PoolRepository _repository;

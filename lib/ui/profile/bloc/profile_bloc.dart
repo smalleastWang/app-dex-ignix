@@ -1,15 +1,15 @@
 import 'dart:async';
 
-import 'package:iginx/calculator/unrealized_pnl.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/utils/fee_mode_utils.dart';
-import 'package:iginx/core/utils/number_utils.dart';
-import 'package:iginx/core/utils/order_way_utils.dart';
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
-import 'package:iginx/domain/user/entities/position_item.dart';
-import 'package:iginx/service/account_position_service.dart';
-import 'package:iginx/service/pair_service.dart';
-import 'package:iginx/service/trading_config_service.dart';
+import 'package:ignix/calculator/unrealized_pnl.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/utils/fee_mode_utils.dart';
+import 'package:ignix/core/utils/number_utils.dart';
+import 'package:ignix/core/utils/order_way_utils.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/domain/user/entities/position_item.dart';
+import 'package:ignix/service/account_position_service.dart';
+import 'package:ignix/service/pair_service.dart';
+import 'package:ignix/service/trading_config_service.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

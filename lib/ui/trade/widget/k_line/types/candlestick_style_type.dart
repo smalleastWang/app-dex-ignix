@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:iginx/generated/colors.gen.dart';
+import 'package:ignix/generated/colors.gen.dart';
 
 enum CandlestickStyleType {
   classic(

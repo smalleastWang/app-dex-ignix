@@ -1,7 +1,7 @@
-import 'package:iginx/domain/settings/usecase/get_language_use_case.dart';
-import 'package:iginx/domain/settings/usecase/set_language_use_case.dart';
-import 'package:iginx/ui/settings_preference/bloc/language/language_event.dart';
-import 'package:iginx/ui/settings_preference/bloc/language/language_state.dart';
+import 'package:ignix/domain/settings/usecase/get_language_use_case.dart';
+import 'package:ignix/domain/settings/usecase/set_language_use_case.dart';
+import 'package:ignix/ui/settings_preference/bloc/language/language_event.dart';
+import 'package:ignix/ui/settings_preference/bloc/language/language_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class LanguageBloc extends Bloc<LanguageEvent, LanguageState> {

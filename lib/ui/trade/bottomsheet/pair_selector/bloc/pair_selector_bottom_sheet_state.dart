@@ -1,4 +1,4 @@
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'pair_selector_bottom_sheet_state.freezed.dart';

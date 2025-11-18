@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/domain/user/entities/rebate_info_item.dart';
-import 'package:iginx/domain/user/repositories/user_repository.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/domain/user/entities/rebate_info_item.dart';
+import 'package:ignix/domain/user/repositories/user_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class GetRebateInfoUseCase implements UseCase<Either<Failure, RebateInfoItem>, void> {

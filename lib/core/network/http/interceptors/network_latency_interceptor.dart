@@ -1,7 +1,7 @@
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/core/extensions/dynamic_ext.dart';
-import 'package:iginx/ui/common/bloc/network_latency/network_latency_bloc.dart';
-import 'package:iginx/ui/common/bloc/network_latency/network_latency_event.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/extensions/dynamic_ext.dart';
+import 'package:ignix/ui/common/bloc/network_latency/network_latency_bloc.dart';
+import 'package:ignix/ui/common/bloc/network_latency/network_latency_event.dart';
 import 'package:dio/dio.dart';
 
 class NetworkLatencyInterceptor extends Interceptor {

@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/domain/pool/repositories/pool_repository.dart';
-import 'package:iginx/service/favorite_service.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/domain/pool/repositories/pool_repository.dart';
+import 'package:ignix/service/favorite_service.dart';
 import 'package:dartz/dartz.dart';
 
 class ChangePairFavStateUseCaseParams {

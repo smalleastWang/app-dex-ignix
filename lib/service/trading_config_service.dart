@@ -1,10 +1,10 @@
-import 'package:iginx/core/constants.dart';
-import 'package:iginx/core/utils/number_utils.dart';
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/domain/public/entities/trading_configs.dart';
-import 'package:iginx/domain/public/usecase/get_trading_config_use_case.dart';
-import 'package:iginx/domain/shared/entities/simple_ticker.dart';
-import 'package:iginx/service/global_service.dart';
+import 'package:ignix/core/constants.dart';
+import 'package:ignix/core/utils/number_utils.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/domain/public/entities/trading_configs.dart';
+import 'package:ignix/domain/public/usecase/get_trading_config_use_case.dart';
+import 'package:ignix/domain/shared/entities/simple_ticker.dart';
+import 'package:ignix/service/global_service.dart';
 import 'package:dartz/dartz.dart';
 
 class TradingConfigService {

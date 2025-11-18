@@ -1,5 +1,5 @@
-import 'package:iginx/core/network/socket/websocket_manager.dart';
-import 'package:iginx/domain/shared/entities/websocket_message.dart';
+import 'package:ignix/core/network/socket/websocket_manager.dart';
+import 'package:ignix/domain/shared/entities/websocket_message.dart';
 
 abstract class WebSocketRepository {
   Stream<WebSocketMessage> receiveSocketData();

@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:iginx/generated/app_localizations.dart';
+import 'package:ignix/generated/app_localizations.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'language_state.freezed.dart';

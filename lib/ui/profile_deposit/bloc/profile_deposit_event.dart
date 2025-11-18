@@ -1,4 +1,4 @@
-import 'package:iginx/domain/transfer/entities/coin_chain_item.dart';
+import 'package:ignix/domain/transfer/entities/coin_chain_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'profile_deposit_event.freezed.dart';

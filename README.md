@@ -1,4 +1,4 @@
-# IGINX App
+# IGNIX App
 
 ## Build Environment
 - Flutter (Use 'FVM')

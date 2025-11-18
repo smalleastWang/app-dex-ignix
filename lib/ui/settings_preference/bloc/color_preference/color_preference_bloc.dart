@@ -1,7 +1,7 @@
-import 'package:iginx/domain/settings/usecase/get_color_preference_use_case.dart';
-import 'package:iginx/domain/settings/usecase/set_color_preference_use_case.dart';
-import 'package:iginx/ui/settings_preference/bloc/color_preference/color_preference_event.dart';
-import 'package:iginx/ui/settings_preference/bloc/color_preference/color_preference_state.dart';
+import 'package:ignix/domain/settings/usecase/get_color_preference_use_case.dart';
+import 'package:ignix/domain/settings/usecase/set_color_preference_use_case.dart';
+import 'package:ignix/ui/settings_preference/bloc/color_preference/color_preference_event.dart';
+import 'package:ignix/ui/settings_preference/bloc/color_preference/color_preference_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ColorPreferenceBloc extends Bloc<ColorPreferenceEvent, ColorPreferenceState> {

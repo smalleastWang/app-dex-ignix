@@ -1,8 +1,8 @@
-import 'package:iginx/domain/public/entities/public_daily_status_item.dart';
-import 'package:iginx/domain/public/entities/public_rank_account_item.dart';
-import 'package:iginx/domain/public/entities/public_rank_contest_item.dart';
-import 'package:iginx/domain/public/entities/public_rank_position_item.dart';
-import 'package:iginx/domain/public/entities/public_rank_rebate_item.dart';
+import 'package:ignix/domain/public/entities/public_daily_status_item.dart';
+import 'package:ignix/domain/public/entities/public_rank_account_item.dart';
+import 'package:ignix/domain/public/entities/public_rank_contest_item.dart';
+import 'package:ignix/domain/public/entities/public_rank_position_item.dart';
+import 'package:ignix/domain/public/entities/public_rank_rebate_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'leaderboard_state.freezed.dart';

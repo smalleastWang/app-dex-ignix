@@ -1,4 +1,4 @@
-import 'package:iginx/core/utils/logger_utils.dart';
+import 'package:ignix/core/utils/logger_utils.dart';
 import 'package:talker/talker.dart';
 
 extension DynamicExt on dynamic {

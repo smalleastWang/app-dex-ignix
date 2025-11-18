@@ -1,5 +1,5 @@
-import 'package:iginx/domain/user/usecase/get_theme_use_case.dart';
-import 'package:iginx/domain/user/usecase/save_new_theme_use_case.dart';
+import 'package:ignix/domain/user/usecase/get_theme_use_case.dart';
+import 'package:ignix/domain/user/usecase/save_new_theme_use_case.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

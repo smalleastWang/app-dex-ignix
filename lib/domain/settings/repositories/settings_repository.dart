@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:iginx/domain/settings/entities/k_line_color_model.dart';
+import 'package:ignix/domain/settings/entities/k_line_color_model.dart';
 import 'package:flutter/material.dart';
 
 abstract class SettingsRepository {

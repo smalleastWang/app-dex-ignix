@@ -1,5 +1,5 @@
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/domain/shared/repositories/link_desktop_wallet_repository.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/domain/shared/repositories/link_desktop_wallet_repository.dart';
 
 class UnsubscribeLoginAppGrantUseCase implements UseCase<Future<void>, void> {
   final LinkDesktopWalletRepository _repository;

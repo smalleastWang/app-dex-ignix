@@ -1,6 +1,6 @@
-import 'package:iginx/generated/assets.gen.dart';
-import 'package:iginx/ui/common/shared/ui_list_item.dart';
-import 'package:iginx/ui/common/shared/ui_show_modal_bottom_sheet.dart';
+import 'package:ignix/generated/assets.gen.dart';
+import 'package:ignix/ui/common/shared/ui_list_item.dart';
+import 'package:ignix/ui/common/shared/ui_show_modal_bottom_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';

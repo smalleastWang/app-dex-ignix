@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/domain/shared/entities/user_asset_form_web_socket.dart';
-import 'package:iginx/domain/user/entities/user_assets.dart';
-import 'package:iginx/domain/user/usecase/get_user_assets_use_case.dart';
-import 'package:iginx/service/websocket_dispatch_service.dart';
+import 'package:ignix/domain/shared/entities/user_asset_form_web_socket.dart';
+import 'package:ignix/domain/user/entities/user_assets.dart';
+import 'package:ignix/domain/user/usecase/get_user_assets_use_case.dart';
+import 'package:ignix/service/websocket_dispatch_service.dart';
 
 class UserAssetsService {
   final GetUserAssetsUseCase _getUserAssetsUseCase;

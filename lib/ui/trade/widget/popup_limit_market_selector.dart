@@ -1,9 +1,9 @@
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/utils/order_type_utils.dart';
-import 'package:iginx/ui/common/shared/ui_popup.dart';
-import 'package:iginx/ui/trade/bloc/trade_bloc.dart';
-import 'package:iginx/ui/trade/bloc/trade_event.dart';
-import 'package:iginx/ui/trade/widget/popup_option_item_widget.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/utils/order_type_utils.dart';
+import 'package:ignix/ui/common/shared/ui_popup.dart';
+import 'package:ignix/ui/trade/bloc/trade_bloc.dart';
+import 'package:ignix/ui/trade/bloc/trade_event.dart';
+import 'package:ignix/ui/trade/widget/popup_option_item_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

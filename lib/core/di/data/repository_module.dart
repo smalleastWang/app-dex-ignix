@@ -1,27 +1,27 @@
 import 'dart:async';
 
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/core/local_storage/preference_helper.dart';
-import 'package:iginx/data/market/repositories/market_repository_impl.dart';
-import 'package:iginx/data/market/sources/market_api_service.dart';
-import 'package:iginx/data/pool/repositories/pool_repository_impl.dart';
-import 'package:iginx/data/pool/sources/pool_api_service.dart';
-import 'package:iginx/data/public/repositories/public_repository_impl.dart';
-import 'package:iginx/data/public/sources/public_api_service.dart';
-import 'package:iginx/data/settings/repositories/settings_repository_impl.dart';
-import 'package:iginx/data/shared/repositories/config_repository_impl.dart';
-import 'package:iginx/data/shared/sources/config_api_service.dart';
-import 'package:iginx/data/transfer/repositories/transfer_repository_impl.dart';
-import 'package:iginx/data/transfer/sources/transfer_api_service.dart';
-import 'package:iginx/data/user/repositories/user_repository_impl.dart';
-import 'package:iginx/data/user/sources/user_api_service.dart';
-import 'package:iginx/domain/market/repositories/market_repository.dart';
-import 'package:iginx/domain/pool/repositories/pool_repository.dart';
-import 'package:iginx/domain/public/repositories/public_repository.dart';
-import 'package:iginx/domain/settings/repositories/settings_repository.dart';
-import 'package:iginx/domain/shared/repositories/config_repository.dart';
-import 'package:iginx/domain/transfer/repositories/transfer_repository.dart';
-import 'package:iginx/domain/user/repositories/user_repository.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/local_storage/preference_helper.dart';
+import 'package:ignix/data/market/repositories/market_repository_impl.dart';
+import 'package:ignix/data/market/sources/market_api_service.dart';
+import 'package:ignix/data/pool/repositories/pool_repository_impl.dart';
+import 'package:ignix/data/pool/sources/pool_api_service.dart';
+import 'package:ignix/data/public/repositories/public_repository_impl.dart';
+import 'package:ignix/data/public/sources/public_api_service.dart';
+import 'package:ignix/data/settings/repositories/settings_repository_impl.dart';
+import 'package:ignix/data/shared/repositories/config_repository_impl.dart';
+import 'package:ignix/data/shared/sources/config_api_service.dart';
+import 'package:ignix/data/transfer/repositories/transfer_repository_impl.dart';
+import 'package:ignix/data/transfer/sources/transfer_api_service.dart';
+import 'package:ignix/data/user/repositories/user_repository_impl.dart';
+import 'package:ignix/data/user/sources/user_api_service.dart';
+import 'package:ignix/domain/market/repositories/market_repository.dart';
+import 'package:ignix/domain/pool/repositories/pool_repository.dart';
+import 'package:ignix/domain/public/repositories/public_repository.dart';
+import 'package:ignix/domain/settings/repositories/settings_repository.dart';
+import 'package:ignix/domain/shared/repositories/config_repository.dart';
+import 'package:ignix/domain/transfer/repositories/transfer_repository.dart';
+import 'package:ignix/domain/user/repositories/user_repository.dart';
 
 class RepositoryModule {
   static Future<void> configureRepositoryModuleInjection() async {

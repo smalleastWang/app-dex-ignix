@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/domain/public/usecase/get_rank_account_use_case.dart';
-import 'package:iginx/domain/public/usecase/get_rank_contest_use_case.dart';
-import 'package:iginx/domain/public/usecase/get_rank_position_use_case.dart';
-import 'package:iginx/domain/public/usecase/get_rank_rebate_use_case.dart';
+import 'package:ignix/domain/public/usecase/get_rank_account_use_case.dart';
+import 'package:ignix/domain/public/usecase/get_rank_contest_use_case.dart';
+import 'package:ignix/domain/public/usecase/get_rank_position_use_case.dart';
+import 'package:ignix/domain/public/usecase/get_rank_rebate_use_case.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'leaderboard_event.dart';

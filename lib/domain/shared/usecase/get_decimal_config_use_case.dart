@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/domain/shared/entities/decimal_config_item.dart';
-import 'package:iginx/domain/shared/repositories/config_repository.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/domain/shared/entities/decimal_config_item.dart';
+import 'package:ignix/domain/shared/repositories/config_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class GetDecimalConfigUseCase extends UseCase<Either<Failure, List<DecimalConfigItem>>, void> {

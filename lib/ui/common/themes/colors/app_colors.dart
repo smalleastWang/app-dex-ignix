@@ -1,4 +1,4 @@
-import 'package:iginx/generated/colors.gen.dart';
+import 'package:ignix/generated/colors.gen.dart';
 import 'package:flutter/material.dart';
 
 @immutable

@@ -1,4 +1,4 @@
-import 'package:iginx/ui/settings/bloc/account_bloc.dart';
+import 'package:ignix/ui/settings/bloc/account_bloc.dart';
 import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 

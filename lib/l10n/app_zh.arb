@@ -1,5 +1,5 @@
 {
-  "appName": "IGINX",
+  "appName": "IGNIX",
   "welcome_tips_1": "省到极致，赚到颠覆",
   "welcome_tips_2": "0手续费，0滑点",
   "welcome_skip_for_now": "暂时跳过",
@@ -528,7 +528,7 @@
   "trade_entry_price": "入场价",
   "trade_cancel": "取消",
   "trade_settings": "设置",
-  "welcome_welcome_to_surf": "欢迎来到 IGINX",
+  "welcome_welcome_to_surf": "欢迎来到 IGNIX",
   "welcome_email_login": "邮箱登录",
   "welcome_connect_wallet": "连接钱包",
   "login_with_email_email_send_failed": "邮件发送失败，请再试一次",
@@ -774,11 +774,11 @@
   "trade_open_order_failure_cancel_order": "取消订单失败",
   "trade_open_order_success_cancel_order": "取消订单成功",
   "transaction_history_learn_more": "了解更多 >",
-  "adv_surf_trading_competition": "IGINX 交易比赛",
+  "adv_surf_trading_competition": "IGNIX 交易比赛",
   "adv_surf_trading_competition_info": "交易比赛火热进行中！使用超过 10 USDT 保证金即可参加。",
   "adv_campaign": "活动",
-  "adv_surf_rewards_campagin": "IGINX 奖励活动",
-  "adv_surf_rewards_campagin_info": "IGINX 奖励活动现已开启！完成任务，最高可获得 {value} USDT 体验金。",
+  "adv_surf_rewards_campagin": "IGNIX 奖励活动",
+  "adv_surf_rewards_campagin_info": "IGNIX 奖励活动现已开启！完成任务，最高可获得 {value} USDT 体验金。",
   "@adv_surf_rewards_campagin_info": {
     "placeholders": {
       "value": {
@@ -899,7 +899,7 @@
   "trade_close_order_confirm_pnl": "预估盈亏(USDT)",
   "trade_close_order_confirm_failure_submit_close_order": "平仓失败",
   "trade_close_order_confirm_success_submit_close_order": "平仓成功",
-  "quick_survey_title": "IGINX 问卷奖励",
+  "quick_survey_title": "IGNIX 问卷奖励",
   "quick_survey_info": "完成IGINX 问卷查，即可获得50 USDT体验金作为奖励",
   "quick_survey_join_now": "立即参与",
   "quick_survey": "问卷",
@@ -1219,7 +1219,7 @@
   "trade_position_share_username": "用户名",
   "trade_position_share_collateral_type": "保证金类型",
   "trade_position_share_roe": "收益率%",
-  "trade_share_position_trade_with_0_fees_on_surf_1": "在 IGINX 上享受",
+  "trade_share_position_trade_with_0_fees_on_surf_1": "在 IGNIX 上享受",
   "trade_share_position_trade_with_0_fees_on_surf_2": "0手续费",
   "trade_share_position_trade_with_0_fees_on_surf_3": "交易！",
   "trade_position_history_realized_pnl_popup_title": "已实现盈亏详情",
@@ -1229,5 +1229,5 @@
   "trade_empty_open_order": "没有挂单",
   "trade_kline_candlestick_style_settings": "K线风格设置",
   "trade_kline_candlestick_style_classic": "经典色",
-  "trade_kline_candlestick_style_surf": "IGINX 主题色"
+  "trade_kline_candlestick_style_surf": "IGNIX 主题色"
 }

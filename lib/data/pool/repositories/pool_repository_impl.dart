@@ -1,15 +1,15 @@
 import 'dart:convert';
 
-import 'package:iginx/core/constants.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/local_storage/preference_helper.dart';
-import 'package:iginx/core/utils/network_utils.dart';
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/data/pool/sources/pool_api_service.dart';
-import 'package:iginx/domain/pool/entities/collateral_list_item.dart';
-import 'package:iginx/domain/pool/entities/pair_config.dart';
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
-import 'package:iginx/domain/pool/repositories/pool_repository.dart';
+import 'package:ignix/core/constants.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/local_storage/preference_helper.dart';
+import 'package:ignix/core/utils/network_utils.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/data/pool/sources/pool_api_service.dart';
+import 'package:ignix/domain/pool/entities/collateral_list_item.dart';
+import 'package:ignix/domain/pool/entities/pair_config.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/domain/pool/repositories/pool_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class PoolRepositoryImpl implements PoolRepository {

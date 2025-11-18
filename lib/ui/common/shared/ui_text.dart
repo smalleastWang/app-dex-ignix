@@ -1,4 +1,4 @@
-import 'package:iginx/generated/fonts.gen.dart';
+import 'package:ignix/generated/fonts.gen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

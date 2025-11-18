@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:iginx/domain/user/entities/trade_fill_item.dart';
-import 'package:iginx/service/websocket_dispatch_service.dart';
+import 'package:ignix/domain/user/entities/trade_fill_item.dart';
+import 'package:ignix/service/websocket_dispatch_service.dart';
 
 class TradeFillService {
   final WebsocketDispatchService _websocketDispatchService;

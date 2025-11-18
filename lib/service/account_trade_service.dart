@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:iginx/core/network/socket/websocket_manager.dart';
-import 'package:iginx/data/base/page_params.dart';
-import 'package:iginx/domain/user/entities/open_order_item.dart';
-import 'package:iginx/domain/user/usecase/get_open_order_use_case.dart';
-import 'package:iginx/service/websocket_dispatch_service.dart';
+import 'package:ignix/core/network/socket/websocket_manager.dart';
+import 'package:ignix/data/base/page_params.dart';
+import 'package:ignix/domain/user/entities/open_order_item.dart';
+import 'package:ignix/domain/user/usecase/get_open_order_use_case.dart';
+import 'package:ignix/service/websocket_dispatch_service.dart';
 import 'package:collection/collection.dart';
 
 class AccountTradeService {

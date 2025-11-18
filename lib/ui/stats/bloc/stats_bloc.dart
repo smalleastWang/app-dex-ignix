@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/domain/public/usecase/get_daily_status_use_case.dart';
-import 'package:iginx/domain/public/usecase/get_pair_profit_use_case.dart';
-import 'package:iginx/ui/stats/bloc/stats_event.dart';
-import 'package:iginx/ui/stats/bloc/stats_state.dart';
+import 'package:ignix/domain/public/usecase/get_daily_status_use_case.dart';
+import 'package:ignix/domain/public/usecase/get_pair_profit_use_case.dart';
+import 'package:ignix/ui/stats/bloc/stats_event.dart';
+import 'package:ignix/ui/stats/bloc/stats_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class StatsBloc extends Bloc<StatsEvent, StatsState> {

@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
-import 'package:iginx/domain/pool/usecase/get_pool_pair_favorite_list_use_case.dart';
-import 'package:iginx/domain/shared/entities/simple_ticker.dart';
-import 'package:iginx/service/global_service.dart';
-import 'package:iginx/service/pair_service.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/domain/pool/usecase/get_pool_pair_favorite_list_use_case.dart';
+import 'package:ignix/domain/shared/entities/simple_ticker.dart';
+import 'package:ignix/service/global_service.dart';
+import 'package:ignix/service/pair_service.dart';
 
 class FavoriteService {
   final GetPoolPairFavoriteListUseCase _getFavoriteListUseCase;

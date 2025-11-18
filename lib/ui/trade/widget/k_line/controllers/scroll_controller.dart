@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:iginx/core/extensions/double_ext.dart';
+import 'package:ignix/core/extensions/double_ext.dart';
 import 'package:flutter/material.dart';
 
 // 速度点数据结构

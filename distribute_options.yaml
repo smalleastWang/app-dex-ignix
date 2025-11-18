@@ -59,7 +59,7 @@ releases:
         # publish:
         #   target: playstore
         #   args:
-        #     package-name: io.iginx.protocol
+        #     package-name: io.ignix.protocol
         #     track: production # qa 内部测试, beta 开放式测试, production 正式版, 封闭式测试使用自定义轨道名称
 
   - name: ios-sit

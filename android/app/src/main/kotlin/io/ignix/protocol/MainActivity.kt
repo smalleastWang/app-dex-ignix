@@ -1,4 +1,4 @@
-package io.iginx.protocol
+package io.ignix.protocol
 
 import io.flutter.embedding.android.FlutterActivity
 

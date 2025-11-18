@@ -1,7 +1,7 @@
-import 'package:iginx/domain/settings/usecase/delete_account_related_use_case.dart';
-import 'package:iginx/domain/settings/usecase/get_account_related_use_case.dart';
-import 'package:iginx/ui/settings_security/bloc/settings_security_event.dart';
-import 'package:iginx/ui/settings_security/bloc/settings_security_state.dart';
+import 'package:ignix/domain/settings/usecase/delete_account_related_use_case.dart';
+import 'package:ignix/domain/settings/usecase/get_account_related_use_case.dart';
+import 'package:ignix/ui/settings_security/bloc/settings_security_event.dart';
+import 'package:ignix/ui/settings_security/bloc/settings_security_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SettingsSecurityBloc extends Bloc<SettingsSecurityEvent, SettingsSecurityState> {

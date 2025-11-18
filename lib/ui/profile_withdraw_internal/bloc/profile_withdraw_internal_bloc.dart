@@ -1,14 +1,14 @@
 import 'dart:async';
 
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/domain/shared/entities/decimal_config_item.dart';
-import 'package:iginx/domain/transfer/entities/withdraw_data.dart';
-import 'package:iginx/domain/transfer/req/transfer_req.dart';
-import 'package:iginx/domain/transfer/usecase/get_withdraw_param_use_case.dart';
-import 'package:iginx/domain/transfer/usecase/withdraw_submit_internal_use_case.dart';
-import 'package:iginx/service/decimal_config_service.dart';
-import 'package:iginx/service/user_assets_service.dart';
-import 'package:iginx/ui/common/utils/string_utils.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/domain/shared/entities/decimal_config_item.dart';
+import 'package:ignix/domain/transfer/entities/withdraw_data.dart';
+import 'package:ignix/domain/transfer/req/transfer_req.dart';
+import 'package:ignix/domain/transfer/usecase/get_withdraw_param_use_case.dart';
+import 'package:ignix/domain/transfer/usecase/withdraw_submit_internal_use_case.dart';
+import 'package:ignix/service/decimal_config_service.dart';
+import 'package:ignix/service/user_assets_service.dart';
+import 'package:ignix/ui/common/utils/string_utils.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'profile_withdraw_internal_event.dart';

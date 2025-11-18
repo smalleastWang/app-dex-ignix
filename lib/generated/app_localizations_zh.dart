@@ -9,7 +9,7 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appName => 'IGINX';
+  String get appName => 'IGNIX';
 
   @override
   String get welcome_tips_1 => '省到极致，赚到颠覆';
@@ -1228,7 +1228,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_settings => '设置';
 
   @override
-  String get welcome_welcome_to_surf => '欢迎来到 IGINX';
+  String get welcome_welcome_to_surf => '欢迎来到 IGNIX';
 
   @override
   String get welcome_email_login => '邮箱登录';
@@ -1866,7 +1866,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get transaction_history_learn_more => '了解更多 >';
 
   @override
-  String get adv_surf_trading_competition => 'IGINX 交易比赛';
+  String get adv_surf_trading_competition => 'IGNIX 交易比赛';
 
   @override
   String get adv_surf_trading_competition_info =>
@@ -1876,11 +1876,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get adv_campaign => '活动';
 
   @override
-  String get adv_surf_rewards_campagin => 'IGINX 奖励活动';
+  String get adv_surf_rewards_campagin => 'IGNIX 奖励活动';
 
   @override
   String adv_surf_rewards_campagin_info(String value) {
-    return 'IGINX 奖励活动现已开启！完成任务，最高可获得 $value USDT 体验金。';
+    return 'IGNIX 奖励活动现已开启！完成任务，最高可获得 $value USDT 体验金。';
   }
 
   @override
@@ -2074,7 +2074,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_close_order_confirm_success_submit_close_order => '平仓成功';
 
   @override
-  String get quick_survey_title => 'IGINX 问卷奖励';
+  String get quick_survey_title => 'IGNIX 问卷奖励';
 
   @override
   String get quick_survey_info => '完成IGINX 问卷查，即可获得50 USDT体验金作为奖励';
@@ -2690,7 +2690,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_position_share_roe => '收益率%';
 
   @override
-  String get trade_share_position_trade_with_0_fees_on_surf_1 => '在 IGINX 上享受';
+  String get trade_share_position_trade_with_0_fees_on_surf_1 => '在 IGNIX 上享受';
 
   @override
   String get trade_share_position_trade_with_0_fees_on_surf_2 => '0手续费';
@@ -2720,5 +2720,5 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_kline_candlestick_style_classic => '经典色';
 
   @override
-  String get trade_kline_candlestick_style_surf => 'IGINX 主题色';
+  String get trade_kline_candlestick_style_surf => 'IGNIX 主题色';
 }

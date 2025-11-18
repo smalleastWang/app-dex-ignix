@@ -21,7 +21,7 @@ val properties = Properties().apply {
 }
 
 android {
-    namespace = "io.iginx.protocol"
+    namespace = "io.ignix.protocol"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973"
 
@@ -35,7 +35,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "io.iginx.protocol"
+        applicationId = "io.ignix.protocol"
         minSdk = 28
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

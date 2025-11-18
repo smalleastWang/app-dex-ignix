@@ -1,8 +1,8 @@
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/utils/fee_mode_utils.dart';
-import 'package:iginx/core/utils/number_utils.dart';
-import 'package:iginx/core/utils/order_way_utils.dart';
-import 'package:iginx/domain/user/entities/position_item.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/utils/fee_mode_utils.dart';
+import 'package:ignix/core/utils/number_utils.dart';
+import 'package:ignix/core/utils/order_way_utils.dart';
+import 'package:ignix/domain/user/entities/position_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'unrealized_pnl.freezed.dart';

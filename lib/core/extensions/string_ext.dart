@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:iginx/core/extensions/dynamic_ext.dart';
-import 'package:iginx/ui/common/shared/ui_text.dart';
+import 'package:ignix/core/extensions/dynamic_ext.dart';
+import 'package:ignix/ui/common/shared/ui_text.dart';
 import 'package:flutter/material.dart';
 import 'package:talker/talker.dart';
 

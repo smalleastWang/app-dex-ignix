@@ -1,4 +1,4 @@
-import 'package:iginx/core/di/ui/router_module.dart';
+import 'package:ignix/core/di/ui/router_module.dart';
 
 import 'bloc_module.dart';
 

@@ -1,8 +1,8 @@
-import 'package:iginx/core/utils/transaction_type_utils.dart';
-import 'package:iginx/data/base/page_params.dart';
-import 'package:iginx/domain/user/usecase/get_transaction_history_use_case.dart';
-import 'package:iginx/ui/record_transaction_history/bloc/transaction_history_event.dart';
-import 'package:iginx/ui/record_transaction_history/bloc/transaction_history_state.dart';
+import 'package:ignix/core/utils/transaction_type_utils.dart';
+import 'package:ignix/data/base/page_params.dart';
+import 'package:ignix/domain/user/usecase/get_transaction_history_use_case.dart';
+import 'package:ignix/ui/record_transaction_history/bloc/transaction_history_event.dart';
+import 'package:ignix/ui/record_transaction_history/bloc/transaction_history_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class TransactionHistoryBloc extends Bloc<TransactionHistoryEvent, TransactionHistoryState> {

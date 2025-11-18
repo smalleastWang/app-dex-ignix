@@ -1,5 +1,5 @@
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/domain/settings/repositories/settings_repository.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/domain/settings/repositories/settings_repository.dart';
 
 class SaveNetworkLatencyReminderStatusUseCase extends UseCase<void, bool> {
   final SettingsRepository _settingsRepository;

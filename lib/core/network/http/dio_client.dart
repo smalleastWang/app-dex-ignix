@@ -1,4 +1,4 @@
-import 'package:iginx/core/network/http/dio_configs.dart';
+import 'package:ignix/core/network/http/dio_configs.dart';
 import 'package:dio/dio.dart';
 
 class DioClient {

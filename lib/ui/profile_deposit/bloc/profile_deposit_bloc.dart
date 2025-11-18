@@ -1,12 +1,12 @@
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/domain/transfer/entities/public_coin_item.dart';
-import 'package:iginx/domain/transfer/req/deposit_submit_req.dart';
-import 'package:iginx/domain/transfer/req/transfer_action_type.dart';
-import 'package:iginx/domain/transfer/usecase/deposit_submit_use_case.dart';
-import 'package:iginx/domain/transfer/usecase/get_coin_chain_list_use_case.dart';
-import 'package:iginx/service/coin_service.dart';
-import 'package:iginx/ui/profile_deposit/bloc/profile_deposit_event.dart';
-import 'package:iginx/ui/profile_deposit/bloc/profile_deposit_state.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/domain/transfer/entities/public_coin_item.dart';
+import 'package:ignix/domain/transfer/req/deposit_submit_req.dart';
+import 'package:ignix/domain/transfer/req/transfer_action_type.dart';
+import 'package:ignix/domain/transfer/usecase/deposit_submit_use_case.dart';
+import 'package:ignix/domain/transfer/usecase/get_coin_chain_list_use_case.dart';
+import 'package:ignix/service/coin_service.dart';
+import 'package:ignix/ui/profile_deposit/bloc/profile_deposit_event.dart';
+import 'package:ignix/ui/profile_deposit/bloc/profile_deposit_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ProfileDepositBloc extends Bloc<ProfileDepositEvent, ProfileDepositState> {

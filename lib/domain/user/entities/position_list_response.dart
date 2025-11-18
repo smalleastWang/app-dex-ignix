@@ -1,5 +1,5 @@
-import 'package:iginx/domain/user/entities/cross_equities_item.dart';
-import 'package:iginx/domain/user/entities/position_item.dart';
+import 'package:ignix/domain/user/entities/cross_equities_item.dart';
+import 'package:ignix/domain/user/entities/position_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'position_list_response.freezed.dart';

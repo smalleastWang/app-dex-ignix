@@ -1,10 +1,10 @@
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/generated/colors.gen.dart';
-import 'package:iginx/ui/common/shared/ui_bottom_sheet.dart';
-import 'package:iginx/ui/common/shared/ui_size_box.dart';
-import 'package:iginx/ui/trade/widget/k_line/types/candlestick_style_type.dart';
-import 'package:iginx/ui/trade/widget/mode_option_item_widget.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/generated/colors.gen.dart';
+import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
+import 'package:ignix/ui/common/shared/ui_size_box.dart';
+import 'package:ignix/ui/trade/widget/k_line/types/candlestick_style_type.dart';
+import 'package:ignix/ui/trade/widget/mode_option_item_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

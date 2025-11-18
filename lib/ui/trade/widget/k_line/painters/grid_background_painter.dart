@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
-import 'package:iginx/domain/market/entities/k_line_item.dart';
-import 'package:iginx/ui/trade/widget/k_line/utils/price_formatter.dart';
+import 'package:ignix/domain/market/entities/k_line_item.dart';
+import 'package:ignix/ui/trade/widget/k_line/utils/price_formatter.dart';
 import 'package:flutter/material.dart';
 
 /// 网格背景绘制器

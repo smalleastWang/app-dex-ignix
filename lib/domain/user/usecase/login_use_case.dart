@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/domain/shared/repositories/websocket_repository.dart';
-import 'package:iginx/domain/user/entities/login_auth_token_resp.dart';
-import 'package:iginx/domain/user/repositories/user_repository.dart';
-import 'package:iginx/domain/user/req/nonce_login_request.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/domain/shared/repositories/websocket_repository.dart';
+import 'package:ignix/domain/user/entities/login_auth_token_resp.dart';
+import 'package:ignix/domain/user/repositories/user_repository.dart';
+import 'package:ignix/domain/user/req/nonce_login_request.dart';
 import 'package:dartz/dartz.dart';
 
 import '../../../core/usecase/use_case.dart';

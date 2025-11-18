@@ -1,6 +1,6 @@
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/domain/user/usecase/is_login_use_case.dart';
-import 'package:iginx/ui/routes/app_routes.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/domain/user/usecase/is_login_use_case.dart';
+import 'package:ignix/ui/routes/app_routes.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 

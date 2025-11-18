@@ -1,5 +1,5 @@
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/extensions/dynamic_ext.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/extensions/dynamic_ext.dart';
 import 'package:flutter/material.dart';
 import 'package:talker/talker.dart';
 

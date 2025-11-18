@@ -1,8 +1,8 @@
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/utils/tpsl_type_utils.dart';
-import 'package:iginx/domain/user/entities/position_item.dart';
-import 'package:iginx/ui/common/bloc/toast/message.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/utils/tpsl_type_utils.dart';
+import 'package:ignix/domain/user/entities/position_item.dart';
+import 'package:ignix/ui/common/bloc/toast/message.dart';
 import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 

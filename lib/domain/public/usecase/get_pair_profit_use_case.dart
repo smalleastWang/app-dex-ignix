@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/data/base/list_response.dart';
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/domain/public/entities/pair_profit_item.dart';
-import 'package:iginx/domain/public/repositories/public_repository.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/data/base/list_response.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/domain/public/entities/pair_profit_item.dart';
+import 'package:ignix/domain/public/repositories/public_repository.dart';
 import 'package:dartz/dartz.dart';
 
 class GetPairProfitUseCase implements UseCase<Either<Failure, ListResponse<PairProfitItem>>, bool> {

@@ -1,6 +1,6 @@
-import 'package:iginx/core/utils/tpsl_type_utils.dart';
-import 'package:iginx/domain/shared/entities/single_ticker.dart';
-import 'package:iginx/domain/user/entities/position_item.dart';
+import 'package:ignix/core/utils/tpsl_type_utils.dart';
+import 'package:ignix/domain/shared/entities/single_ticker.dart';
+import 'package:ignix/domain/user/entities/position_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'position_detail_event.freezed.dart';

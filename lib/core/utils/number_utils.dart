@@ -1,7 +1,7 @@
-import 'package:iginx/core/extensions/decimal_ext.dart';
-import 'package:iginx/core/extensions/double_ext.dart';
-import 'package:iginx/core/extensions/dynamic_ext.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
+import 'package:ignix/core/extensions/decimal_ext.dart';
+import 'package:ignix/core/extensions/double_ext.dart';
+import 'package:ignix/core/extensions/dynamic_ext.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
 import 'package:decimal/decimal.dart';
 import 'package:intl/intl.dart';
 

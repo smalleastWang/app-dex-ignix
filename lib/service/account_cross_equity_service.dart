@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:iginx/domain/user/entities/cross_equity_item.dart';
-import 'package:iginx/service/websocket_dispatch_service.dart';
+import 'package:ignix/domain/user/entities/cross_equity_item.dart';
+import 'package:ignix/service/websocket_dispatch_service.dart';
 
 class AccountCrossEquityService {
   final WebsocketDispatchService _websocketDispatchService;

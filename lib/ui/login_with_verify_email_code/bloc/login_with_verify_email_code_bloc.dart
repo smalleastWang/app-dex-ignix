@@ -1,14 +1,14 @@
 import 'dart:async';
 
-import 'package:iginx/core/env.dart';
-import 'package:iginx/domain/user/usecase/login_fixed_code_use_case.dart';
-import 'package:iginx/domain/user/usecase/login_use_case.dart';
-import 'package:iginx/domain/user/usecase/save_has_seen_welcome_use_case.dart';
-import 'package:iginx/domain/user/usecase/save_user_token_use_case.dart';
-import 'package:iginx/domain/user/usecase/send_email_verification_code_use_case.dart';
-import 'package:iginx/domain/user/usecase/verify_email_code_use_case.dart';
-import 'package:iginx/ui/login_with_verify_email_code/bloc/login_with_verify_email_code_event.dart';
-import 'package:iginx/ui/login_with_verify_email_code/bloc/login_with_verify_email_code_state.dart';
+import 'package:ignix/core/env.dart';
+import 'package:ignix/domain/user/usecase/login_fixed_code_use_case.dart';
+import 'package:ignix/domain/user/usecase/login_use_case.dart';
+import 'package:ignix/domain/user/usecase/save_has_seen_welcome_use_case.dart';
+import 'package:ignix/domain/user/usecase/save_user_token_use_case.dart';
+import 'package:ignix/domain/user/usecase/send_email_verification_code_use_case.dart';
+import 'package:ignix/domain/user/usecase/verify_email_code_use_case.dart';
+import 'package:ignix/ui/login_with_verify_email_code/bloc/login_with_verify_email_code_event.dart';
+import 'package:ignix/ui/login_with_verify_email_code/bloc/login_with_verify_email_code_state.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:privy_flutter/privy_flutter.dart';

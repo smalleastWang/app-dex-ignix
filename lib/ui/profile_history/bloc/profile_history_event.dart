@@ -1,4 +1,4 @@
-import 'package:iginx/domain/user/entities/assets_record_type.dart';
+import 'package:ignix/domain/user/entities/assets_record_type.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'profile_history_event.freezed.dart';

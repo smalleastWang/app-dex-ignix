@@ -1,7 +1,7 @@
-import 'package:iginx/core/utils/position_history_type_utils.dart';
-import 'package:iginx/data/base/page_params.dart';
-import 'package:iginx/domain/user/entities/position_history_item.dart';
-import 'package:iginx/domain/user/usecase/get_position_history_use_case.dart';
+import 'package:ignix/core/utils/position_history_type_utils.dart';
+import 'package:ignix/data/base/page_params.dart';
+import 'package:ignix/domain/user/entities/position_history_item.dart';
+import 'package:ignix/domain/user/usecase/get_position_history_use_case.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'position_history_event.dart';

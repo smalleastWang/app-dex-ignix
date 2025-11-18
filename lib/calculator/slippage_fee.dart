@@ -1,4 +1,4 @@
-import 'package:iginx/core/utils/number_utils.dart';
+import 'package:ignix/core/utils/number_utils.dart';
 
 class SlippageFee {
   static String getSlippageFee(

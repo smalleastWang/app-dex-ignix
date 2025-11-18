@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:1098666815663:android:5c25c7c5d75c67c935a45a",
         "android_client_info": {
-          "package_name": "io.iginx.protocol"
+          "package_name": "io.ignix.protocol"
         }
       },
       "oauth_client": [],
@@ -28,7 +28,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:1098666815663:android:99749950fab73c5935a45a",
         "android_client_info": {
-          "package_name": "io.iginx.protocol.sit"
+          "package_name": "io.ignix.protocol.sit"
         }
       },
       "oauth_client": [],
@@ -47,7 +47,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:1098666815663:android:85f23bf2924bb51635a45a",
         "android_client_info": {
-          "package_name": "io.iginx.protocol.uat"
+          "package_name": "io.ignix.protocol.uat"
         }
       },
       "oauth_client": [],

@@ -1,4 +1,4 @@
-import 'package:iginx/domain/shared/entities/websocket_message.dart';
+import 'package:ignix/domain/shared/entities/websocket_message.dart';
 
 abstract class LinkDesktopWalletRepository {
   Stream<WebSocketMessage> receiveSocketData();

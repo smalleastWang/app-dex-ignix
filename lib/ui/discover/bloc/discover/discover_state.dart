@@ -1,6 +1,6 @@
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
-import 'package:iginx/domain/public/entities/home_pairs_item.dart';
-import 'package:iginx/domain/public/entities/notices_info.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/domain/public/entities/home_pairs_item.dart';
+import 'package:ignix/domain/public/entities/notices_info.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'discover_state.freezed.dart';

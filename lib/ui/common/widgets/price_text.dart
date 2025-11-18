@@ -1,10 +1,10 @@
-import 'package:iginx/core/constants.dart';
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/extensions/decimal_ext.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/utils/number_utils.dart';
-import 'package:iginx/service/decimal_config_service.dart';
+import 'package:ignix/core/constants.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/extensions/decimal_ext.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/utils/number_utils.dart';
+import 'package:ignix/service/decimal_config_service.dart';
 import 'package:decimal/decimal.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';

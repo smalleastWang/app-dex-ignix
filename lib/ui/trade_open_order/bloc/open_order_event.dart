@@ -1,6 +1,6 @@
-import 'package:iginx/core/utils/tpsl_type_utils.dart';
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
-import 'package:iginx/domain/user/entities/open_order_item.dart';
+import 'package:ignix/core/utils/tpsl_type_utils.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/domain/user/entities/open_order_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'open_order_event.freezed.dart';

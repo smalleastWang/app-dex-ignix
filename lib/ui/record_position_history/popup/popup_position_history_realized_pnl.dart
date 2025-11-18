@@ -1,11 +1,11 @@
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/utils/number_utils.dart';
-import 'package:iginx/domain/user/entities/position_history_item.dart';
-import 'package:iginx/generated/colors.gen.dart';
-import 'package:iginx/ui/common/shared/ui_popup.dart';
-import 'package:iginx/ui/common/shared/ui_size_box.dart';
-import 'package:iginx/ui/common/widgets/price_text.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/utils/number_utils.dart';
+import 'package:ignix/domain/user/entities/position_history_item.dart';
+import 'package:ignix/generated/colors.gen.dart';
+import 'package:ignix/ui/common/shared/ui_popup.dart';
+import 'package:ignix/ui/common/shared/ui_size_box.dart';
+import 'package:ignix/ui/common/widgets/price_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

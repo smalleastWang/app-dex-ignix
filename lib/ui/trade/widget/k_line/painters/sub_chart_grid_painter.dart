@@ -1,4 +1,4 @@
-import 'package:iginx/domain/market/entities/k_line_item.dart';
+import 'package:ignix/domain/market/entities/k_line_item.dart';
 import 'package:flutter/material.dart';
 
 /// 副图网格背景绘制器

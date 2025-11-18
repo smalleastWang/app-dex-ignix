@@ -1,7 +1,7 @@
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/core/local_storage/preference_helper.dart';
-import 'package:iginx/data/settings/repositories/settings_repository_impl.dart';
-import 'package:iginx/domain/settings/usecase/get_network_line_use_case.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/local_storage/preference_helper.dart';
+import 'package:ignix/data/settings/repositories/settings_repository_impl.dart';
+import 'package:ignix/domain/settings/usecase/get_network_line_use_case.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

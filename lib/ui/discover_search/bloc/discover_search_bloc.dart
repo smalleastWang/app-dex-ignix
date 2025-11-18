@@ -1,12 +1,12 @@
 import 'dart:async';
 
-import 'package:iginx/core/di/injection_locator.dart';
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
-import 'package:iginx/domain/pool/usecase/click_search_pair_use_case.dart';
-import 'package:iginx/domain/pool/usecase/discover_search_history_delete_use_case.dart';
-import 'package:iginx/domain/pool/usecase/discover_search_history_get_use_case.dart';
-import 'package:iginx/domain/pool/usecase/discover_search_history_save_use_case.dart';
-import 'package:iginx/service/pair_service.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/domain/pool/usecase/click_search_pair_use_case.dart';
+import 'package:ignix/domain/pool/usecase/discover_search_history_delete_use_case.dart';
+import 'package:ignix/domain/pool/usecase/discover_search_history_get_use_case.dart';
+import 'package:ignix/domain/pool/usecase/discover_search_history_save_use_case.dart';
+import 'package:ignix/service/pair_service.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'discover_search_event.dart';

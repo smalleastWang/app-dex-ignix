@@ -1,8 +1,8 @@
-import 'package:iginx/data/base/result_state.dart';
-import 'package:iginx/domain/shared/entities/decimal_config_item.dart';
-import 'package:iginx/domain/shared/entities/simple_ticker.dart';
-import 'package:iginx/domain/shared/usecase/get_decimal_config_use_case.dart';
-import 'package:iginx/service/global_service.dart';
+import 'package:ignix/data/base/result_state.dart';
+import 'package:ignix/domain/shared/entities/decimal_config_item.dart';
+import 'package:ignix/domain/shared/entities/simple_ticker.dart';
+import 'package:ignix/domain/shared/usecase/get_decimal_config_use_case.dart';
+import 'package:ignix/service/global_service.dart';
 import 'package:dartz/dartz.dart';
 
 class DecimalConfigService {

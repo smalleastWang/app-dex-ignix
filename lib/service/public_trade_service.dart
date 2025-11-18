@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:iginx/domain/public/entities/public_trade_item.dart';
-import 'package:iginx/domain/public/usecase/get_trade_list_use_case.dart';
-import 'package:iginx/service/global_service.dart';
+import 'package:ignix/domain/public/entities/public_trade_item.dart';
+import 'package:ignix/domain/public/usecase/get_trade_list_use_case.dart';
+import 'package:ignix/service/global_service.dart';
 
 class PublicTradeService {
   final GetTradeListUseCase _getTradeListUseCase;

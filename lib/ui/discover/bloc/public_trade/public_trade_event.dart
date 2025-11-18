@@ -1,4 +1,4 @@
-import 'package:iginx/domain/public/entities/public_trade_item.dart';
+import 'package:ignix/domain/public/entities/public_trade_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'public_trade_event.freezed.dart';

@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appName => 'IGINX';
+  String get appName => 'IGNIX';
 
   @override
   String get welcome_tips_1 => 'Trade Smarter, Win Bigger';
@@ -382,14 +382,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profile_withdraw_mode_withdraw_coins =>
-      'Withdraw Coins from IGINX to other Exchanges / Wallet. Withdrawal fees required.';
+      'Withdraw Coins from IGNIX to other Exchanges / Wallet. Withdrawal fees required.';
 
   @override
   String get profile_withdraw_mode_internal_withdrawal => 'Internal Withdrawal';
 
   @override
   String get profile_withdraw_mode_surf_internal_transfer =>
-      'IGINX internal transfer, send via IGINX User ID. No withdrawal fees.';
+      'IGNIX internal transfer, send via IGNIX User ID. No withdrawal fees.';
 
   @override
   String profile_withdraw_send(String value) {
@@ -400,7 +400,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get profile_withdraw_send_user_id => 'User ID';
 
   @override
-  String get profile_withdraw_send_enter_surf_user_id => 'Enter IGINX User ID';
+  String get profile_withdraw_send_enter_surf_user_id => 'Enter IGNIX User ID';
 
   @override
   String get profile_withdraw_send_withdrawal_amount => 'Withdraw Amount';
@@ -495,7 +495,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profile_transfer_choose_network_deposit_info =>
-      'Please note that only supported networks on IGINX platform are shown, if you deposit via another network your assets may be lost.';
+      'Please note that only supported networks on IGNIX platform are shown, if you deposit via another network your assets may be lost.';
 
   @override
   String get profile_transfer_deposit_address => 'Deposit Address';
@@ -596,7 +596,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settings_account_wallet => 'Account Wallet:';
 
   @override
-  String get settings_surf_address => 'IGINX Address:';
+  String get settings_surf_address => 'IGNIX Address:';
 
   @override
   String get settings_wallet => 'Wallet';
@@ -817,7 +817,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settings_notification_settings_new_listing_info =>
-      'Notifications for new listings on IGINX';
+      'Notifications for new listings on IGNIX';
 
   @override
   String get settings_support_telegram => 'Telegram';
@@ -1258,7 +1258,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get trade_settings => 'Settings';
 
   @override
-  String get welcome_welcome_to_surf => 'Welcome to IGINX';
+  String get welcome_welcome_to_surf => 'Welcome to IGNIX';
 
   @override
   String get welcome_email_login => 'Email Login';
@@ -1499,7 +1499,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get trade_share_position_trade_with_0_fees_on_surf =>
-      'Trade with 0 fees on IGINX!';
+      'Trade with 0 fees on IGNIX!';
 
   @override
   String get trade_share_position_download => 'Download';
@@ -1911,7 +1911,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get transaction_history_learn_more => 'Learn More >';
 
   @override
-  String get adv_surf_trading_competition => 'IGINX Trading Competition';
+  String get adv_surf_trading_competition => 'IGNIX Trading Competition';
 
   @override
   String get adv_surf_trading_competition_info =>
@@ -1921,11 +1921,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get adv_campaign => 'Campaign';
 
   @override
-  String get adv_surf_rewards_campagin => 'IGINX Rewards Campagin';
+  String get adv_surf_rewards_campagin => 'IGNIX Rewards Campagin';
 
   @override
   String adv_surf_rewards_campagin_info(String value) {
-    return 'IGINX’s Rewards Campaign Are Live! Complete tasks to earn up $value USDT in trial funds.';
+    return 'IGNIX’s Rewards Campaign Are Live! Complete tasks to earn up $value USDT in trial funds.';
   }
 
   @override
@@ -1978,7 +1978,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get adv_trial_funds_usage => 'Trial Funds Usage:';
 
   @override
-  String get adv_eligibility_info => 'All IGINX User.';
+  String get adv_eligibility_info => 'All IGNIX User.';
 
   @override
   String get adv_trial_funds_distribution_info =>
@@ -2139,11 +2139,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'Close order submitted successfully';
 
   @override
-  String get quick_survey_title => 'IGINX Quick Survey & Get Rewarded';
+  String get quick_survey_title => 'IGNIX Quick Survey & Get Rewarded';
 
   @override
   String get quick_survey_info =>
-      'Complete IGINX’s quick survey to earn 50 USDT in trial bonus as a reward.';
+      'Complete IGNIX’s quick survey to earn 50 USDT in trial bonus as a reward.';
 
   @override
   String get quick_survey_join_now => 'Join Now';
@@ -2155,7 +2155,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get quick_survey_questions => 'Questions';
 
   @override
-  String get quick_survey_q1 => 'Q1. How did you hear about IGINX?';
+  String get quick_survey_q1 => 'Q1. How did you hear about IGNIX?';
 
   @override
   String get quick_survey_og_nft => 'OG Club / NFT Community';
@@ -2174,7 +2174,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get quick_survey_q2 =>
-      'Q2. Do you use the Web version or the App version of IGINX more often?';
+      'Q2. Do you use the Web version or the App version of IGNIX more often?';
 
   @override
   String get quick_survey_web => 'Web';
@@ -2762,7 +2762,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get trade_share_position_trade_with_0_fees_on_surf_2 => '0 fees';
 
   @override
-  String get trade_share_position_trade_with_0_fees_on_surf_3 => ' on IGINX!';
+  String get trade_share_position_trade_with_0_fees_on_surf_3 => ' on IGNIX!';
 
   @override
   String get trade_position_history_realized_pnl_popup_title =>
@@ -2789,5 +2789,5 @@ class AppLocalizationsEn extends AppLocalizations {
   String get trade_kline_candlestick_style_classic => 'Classic Color';
 
   @override
-  String get trade_kline_candlestick_style_surf => 'IGINX Theme Color';
+  String get trade_kline_candlestick_style_surf => 'IGNIX Theme Color';
 }

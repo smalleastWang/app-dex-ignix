@@ -1,6 +1,6 @@
-import 'package:iginx/core/di/ui/build_context_service.dart';
-import 'package:iginx/generated/colors.gen.dart';
-import 'package:iginx/ui/routes/app_routes.dart';
+import 'package:ignix/core/di/ui/build_context_service.dart';
+import 'package:ignix/generated/colors.gen.dart';
+import 'package:ignix/ui/routes/app_routes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

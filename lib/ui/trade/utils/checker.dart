@@ -1,7 +1,7 @@
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/utils/number_utils.dart';
-import 'package:iginx/core/utils/order_type_utils.dart';
-import 'package:iginx/ui/trade/bloc/trade_state.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/utils/number_utils.dart';
+import 'package:ignix/core/utils/order_type_utils.dart';
+import 'package:ignix/ui/trade/bloc/trade_state.dart';
 
 class Checker {
   Checker._();

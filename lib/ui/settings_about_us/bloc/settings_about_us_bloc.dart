@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/core/utils/request_headers_utils.dart';
-import 'package:iginx/domain/public/usecase/get_app_info_use_case.dart';
-import 'package:iginx/ui/settings_about_us/bloc/settings_about_us_event.dart';
-import 'package:iginx/ui/settings_about_us/bloc/settings_about_us_state.dart';
+import 'package:ignix/core/utils/request_headers_utils.dart';
+import 'package:ignix/domain/public/usecase/get_app_info_use_case.dart';
+import 'package:ignix/ui/settings_about_us/bloc/settings_about_us_event.dart';
+import 'package:ignix/ui/settings_about_us/bloc/settings_about_us_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SettingsAboutUsBloc extends Bloc<SettingsAboutUsEvent, SettingsAboutUsState> {

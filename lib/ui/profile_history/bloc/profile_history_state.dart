@@ -1,5 +1,5 @@
-import 'package:iginx/domain/user/entities/assets_record_by_actions_item.dart';
-import 'package:iginx/domain/user/entities/assets_record_item.dart';
+import 'package:ignix/domain/user/entities/assets_record_by_actions_item.dart';
+import 'package:ignix/domain/user/entities/assets_record_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'profile_history_state.freezed.dart';

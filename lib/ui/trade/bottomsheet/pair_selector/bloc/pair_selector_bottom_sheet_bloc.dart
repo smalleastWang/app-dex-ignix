@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:iginx/domain/pool/entities/pair_list_item.dart';
-import 'package:iginx/service/pair_service.dart';
-import 'package:iginx/ui/trade/bottomsheet/pair_selector/bloc/pair_selector_bottom_sheet_event.dart';
-import 'package:iginx/ui/trade/bottomsheet/pair_selector/bloc/pair_selector_bottom_sheet_state.dart';
+import 'package:ignix/domain/pool/entities/pair_list_item.dart';
+import 'package:ignix/service/pair_service.dart';
+import 'package:ignix/ui/trade/bottomsheet/pair_selector/bloc/pair_selector_bottom_sheet_event.dart';
+import 'package:ignix/ui/trade/bottomsheet/pair_selector/bloc/pair_selector_bottom_sheet_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class PairSelectorBottomSheetBloc extends Bloc<PairSelectorBottomSheetEvent, PairSelectorBottomSheetState> {

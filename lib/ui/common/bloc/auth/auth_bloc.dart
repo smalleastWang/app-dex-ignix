@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:iginx/domain/user/usecase/is_login_use_case.dart';
-import 'package:iginx/ui/common/bloc/auth/auth_event.dart';
-import 'package:iginx/ui/common/bloc/auth/auth_state.dart';
+import 'package:ignix/domain/user/usecase/is_login_use_case.dart';
+import 'package:ignix/ui/common/bloc/auth/auth_event.dart';
+import 'package:ignix/ui/common/bloc/auth/auth_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class AuthBloc extends Bloc<AuthEvent, AuthState> {

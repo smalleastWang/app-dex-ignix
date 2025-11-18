@@ -1,8 +1,8 @@
 import 'dart:ui';
 
-import 'package:iginx/core/extensions/context_ext.dart';
-import 'package:iginx/core/extensions/int_ext.dart';
-import 'package:iginx/domain/market/entities/k_line_item.dart';
+import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/extensions/int_ext.dart';
+import 'package:ignix/domain/market/entities/k_line_item.dart';
 import 'package:flutter/material.dart';
 
 import '../utils/price_formatter.dart';

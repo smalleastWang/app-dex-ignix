@@ -1,21 +1,21 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:iginx/core/extensions/dynamic_ext.dart';
-import 'package:iginx/core/extensions/string_ext.dart';
-import 'package:iginx/core/network/socket/websocket_manager.dart';
-import 'package:iginx/domain/public/entities/public_trade_item.dart';
-import 'package:iginx/domain/shared/entities/simple_ticker.dart';
-import 'package:iginx/domain/shared/entities/single_ticker.dart';
-import 'package:iginx/domain/shared/entities/user_asset_form_web_socket.dart';
-import 'package:iginx/domain/shared/entities/websocket_message.dart';
-import 'package:iginx/domain/shared/entities/websocket_topics_constants.dart';
-import 'package:iginx/domain/shared/usecase/get_websocket_data_stream_use_case.dart';
-import 'package:iginx/domain/shared/usecase/get_websocket_state_stream_use_case.dart';
-import 'package:iginx/domain/user/entities/cross_equity_item.dart';
-import 'package:iginx/domain/user/entities/open_order_item.dart';
-import 'package:iginx/domain/user/entities/position_item.dart';
-import 'package:iginx/domain/user/entities/trade_fill_item.dart';
+import 'package:ignix/core/extensions/dynamic_ext.dart';
+import 'package:ignix/core/extensions/string_ext.dart';
+import 'package:ignix/core/network/socket/websocket_manager.dart';
+import 'package:ignix/domain/public/entities/public_trade_item.dart';
+import 'package:ignix/domain/shared/entities/simple_ticker.dart';
+import 'package:ignix/domain/shared/entities/single_ticker.dart';
+import 'package:ignix/domain/shared/entities/user_asset_form_web_socket.dart';
+import 'package:ignix/domain/shared/entities/websocket_message.dart';
+import 'package:ignix/domain/shared/entities/websocket_topics_constants.dart';
+import 'package:ignix/domain/shared/usecase/get_websocket_data_stream_use_case.dart';
+import 'package:ignix/domain/shared/usecase/get_websocket_state_stream_use_case.dart';
+import 'package:ignix/domain/user/entities/cross_equity_item.dart';
+import 'package:ignix/domain/user/entities/open_order_item.dart';
+import 'package:ignix/domain/user/entities/position_item.dart';
+import 'package:ignix/domain/user/entities/trade_fill_item.dart';
 
 class WebsocketDispatchService {
   final GetWebsocketDataStreamUseCase _getWebsocketDataStreamUseCase;

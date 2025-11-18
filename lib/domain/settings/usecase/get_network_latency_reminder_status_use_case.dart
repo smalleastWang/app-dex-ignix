@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:iginx/core/usecase/use_case.dart';
-import 'package:iginx/domain/settings/repositories/settings_repository.dart';
+import 'package:ignix/core/usecase/use_case.dart';
+import 'package:ignix/domain/settings/repositories/settings_repository.dart';
 
 class GetNetworkLatencyReminderStatusUseCase extends UseCase<bool, void> {
   final SettingsRepository _settingsRepository;

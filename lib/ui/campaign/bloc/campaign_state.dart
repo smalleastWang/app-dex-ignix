@@ -1,5 +1,5 @@
-import 'package:iginx/domain/user/entities/campaign_conf.dart';
-import 'package:iginx/domain/user/entities/campaign_user.dart';
+import 'package:ignix/domain/user/entities/campaign_conf.dart';
+import 'package:ignix/domain/user/entities/campaign_user.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'campaign_state.freezed.dart';

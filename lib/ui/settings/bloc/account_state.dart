@@ -1,5 +1,5 @@
-import 'package:iginx/domain/user/entities/account_info.dart';
-import 'package:iginx/domain/user/entities/user_assets.dart';
+import 'package:ignix/domain/user/entities/account_info.dart';
+import 'package:ignix/domain/user/entities/user_assets.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'account_state.freezed.dart';
