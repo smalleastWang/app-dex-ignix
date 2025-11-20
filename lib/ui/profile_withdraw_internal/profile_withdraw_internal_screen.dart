@@ -329,7 +329,7 @@ class _ProfileWithdrawInternalScreenState extends State<ProfileWithdrawInternalS
                       coinCode: widget.coinCode,
                       amount: _amountController.text,
                       toAccountId: _userIdController.text,
-                      accountId: context.read<AccountBloc>().state.accountInfo.accountId ?? "",
+                      accountId: context.read<AccountBloc>().state.accountInfo.thirdParty?.accountId ?? "",
                     ),
                   );
             },

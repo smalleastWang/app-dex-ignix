@@ -23,13 +23,13 @@
     <color name="label_value_dark">#FFFFFFFF</color>
     <color name="label_value_light">#FF111111</color>
 
-    <color name="price_up_dark">#FF01ACA7</color>
-    <color name="price_up_light">#FF01ACA7</color>
+    <color name="price_up_dark">#FF6740E9</color>
+    <color name="price_up_light">#FF6740E9</color>
     <color name="price_down_dark">#FFF54C5F</color>
     <color name="price_down_light">#FFE72E2E</color>
 
-    <color name="tab_indicator_dark">#FF01ACA7</color>
-    <color name="tab_indicator_light">#FF01ACA7</color>
+    <color name="tab_indicator_dark">#FF6740E9</color>
+    <color name="tab_indicator_light">#FF6740E9</color>
     <color name="tab_selected_text_dark">#FFFFFF</color>   
     <color name="tab_selected_text_light">#FF111111</color>  
     <color name="tab_unselected_text_dark">#FFA0A3A8</color>
@@ -48,8 +48,8 @@
     <color name="bg_trade_mode_switch_dark">#FF1F2024</color>
     <color name="bg_trade_mode_switch_light">#FFF2F3F5</color>
     
-    <color name="trade_mode_switch_active_open_dark">#FF01ACA7</color>
-    <color name="trade_mode_switch_active_open_light">#FF01ACA7</color>
+    <color name="trade_mode_switch_active_open_dark">#FF6740E9</color>
+    <color name="trade_mode_switch_active_open_light">#FF6740E9</color>
     <color name="trade_mode_switch_inactive_open_dark">#FF1F2024</color>
     <color name="trade_mode_switch_inactive_open_light">#FFF2F3F5</color>
 
@@ -72,8 +72,8 @@
     <color name="trade_panel_dropdown_bg_dark">#FF1F2024</color>
     <color name="trade_panel_dropdown_bg_light">#FFF2F3F5</color>
 
-    <color name="trade_mode_option_checked_dark">#FF01ACA7</color>
-    <color name="trade_mode_option_checked_light">#FF01ACA7</color>
+    <color name="trade_mode_option_checked_dark">#FF6740E9</color>
+    <color name="trade_mode_option_checked_light">#FF6740E9</color>
     <color name="trade_mode_option_unchecked_dark">#FF1F2024</color>
     <color name="trade_mode_option_unchecked_light">#FFF2F3F5</color>
 
@@ -97,17 +97,17 @@
     <color name="btn_text_trade_clear_dark">#FF141517</color>
     <color name="btn_text_trade_clear_light">#FFFFFFFF</color>
 
-    <color name="bg_trade_seek_bar_dark">#FF01ACA7</color>
+    <color name="bg_trade_seek_bar_dark">#FF6740E9</color>
     <color name="bg_trade_seek_bar_light">#FF0ABAB5</color>
     <color name="trade_seek_bar_point_dark">#FFFFFFFF</color>
     <color name="trade_seek_bar_point_light">#FF313236</color>
     <color name="trade_seek_bar_point_text_dark">#FFA0A3A8</color>
     <color name="trade_seek_bar_point_text_light">#FF84888B</color>
 
-    <color name="bg_quick_option_selected_dark">#3301ACA7</color>
-    <color name="bg_quick_option_selected_light">#3301ACA7</color>
-    <color name="bg_quick_option_selected_border_dark">#FF01ACA7</color>
-    <color name="bg_quick_option_selected_border_light">#FF01ACA7</color>
+    <color name="bg_quick_option_selected_dark">#336740E9</color>
+    <color name="bg_quick_option_selected_light">#336740E9</color>
+    <color name="bg_quick_option_selected_border_dark">#FF6740E9</color>
+    <color name="bg_quick_option_selected_border_light">#FF6740E9</color>
     
     <color name="bg_quick_option_unselected_dark">#00000000</color>
     <color name="bg_quick_option_unselected_light">#00000000</color>
@@ -119,14 +119,14 @@
     <color name="quick_option_unselected_text_dark">#FFFFFFFF</color>
     <color name="quick_option_unselected_text_light">#FF111111</color>
 
-    <color name="btn_bg_confirm_dark">#FF01ACA7</color>
-    <color name="btn_bg_confirm_light">#FF01ACA7</color>
+    <color name="btn_bg_confirm_dark">#FF6740E9</color>
+    <color name="btn_bg_confirm_light">#FF6740E9</color>
 
     <color name="btn_confirm_text_dark">#FFFFFFFF</color>
     <color name="btn_confirm_text_light">#FFFFFFFF</color>
 
-    <color name="btn_bg_open_long_dark">#FF01ACA7</color>
-    <color name="btn_bg_open_long_light">#FF01ACA7</color>
+    <color name="btn_bg_open_long_dark">#FF6740E9</color>
+    <color name="btn_bg_open_long_light">#FF6740E9</color>
     <color name="btn_text_open_long_dark">#FFFFFFFF</color>
     <color name="btn_text_open_long_light">#FFFFFFFF</color>
 
@@ -169,9 +169,9 @@
     <color name="kline_grid_dark">#FFFFFFFF</color>
     <color name="kline_grid_light">#FF1E1E20</color>
     
-    <color name="kline_candlestick_style_classic_up">#FF2EBD85</color>
-    <color name="kline_candlestick_style_classic_down">#FFF6465D</color>
-    <color name="kline_candlestick_style_surf_up">#FF01ACA7</color>
+    <color name="kline_candlestick_style_classic_up">#FF16A22F</color>
+    <color name="kline_candlestick_style_classic_down">#FFC1395D</color>
+    <color name="kline_candlestick_style_surf_up">#FF6740E9</color>
     <color name="kline_candlestick_style_surf_down">#FFE72E2E</color>
 
     <color name="main">#FF6740E9</color>    

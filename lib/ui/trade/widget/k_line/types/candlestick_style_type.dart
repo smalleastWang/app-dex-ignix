@@ -7,7 +7,7 @@ enum CandlestickStyleType {
     ColorName.klineCandlestickStyleClassicUp,
     ColorName.klineCandlestickStyleClassicDown,
   ),
-  surf(
+  ignix(
     ColorName.klineCandlestickStyleSurfUp,
     ColorName.klineCandlestickStyleSurfDown,
   );

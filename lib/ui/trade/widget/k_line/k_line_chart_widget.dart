@@ -270,7 +270,7 @@ class _KLineChartWidgetState extends State<KLineChartWidget> with TickerProvider
     }
 
     if (oldWidget.currentCandlestickStyle != widget.currentCandlestickStyle) {
-      _currentCandlestickStyle = widget.currentCandlestickStyle ?? CandlestickStyleType.surf;
+      _currentCandlestickStyle = widget.currentCandlestickStyle ?? CandlestickStyleType.ignix;
     }
 
     // 当小数位数变化时，更新DetailModeManager中的decimal

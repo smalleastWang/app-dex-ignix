@@ -73,7 +73,7 @@ class _CandlestickStyleSettingsBottomSheetState extends State<CandlestickStyleSe
                   width: 20.w,
                   height: 20.w,
                   decoration: BoxDecoration(
-                    color: CandlestickStyleType.surf.upColor,
+                    color: CandlestickStyleType.ignix.upColor,
                     borderRadius: BorderRadius.circular(4.w),
                   ),
                 ),
@@ -82,16 +82,16 @@ class _CandlestickStyleSettingsBottomSheetState extends State<CandlestickStyleSe
                   width: 20.w,
                   height: 20.w,
                   decoration: BoxDecoration(
-                    color: CandlestickStyleType.surf.downColor,
+                    color: CandlestickStyleType.ignix.downColor,
                     borderRadius: BorderRadius.circular(4.w),
                   ),
                 ),
               ],
             ),
-            isChecked: widget.currentCandlestickStyle == CandlestickStyleType.surf,
+            isChecked: widget.currentCandlestickStyle == CandlestickStyleType.ignix,
           ),
           onTap: () {
-            Navigator.of(context).pop(CandlestickStyleType.surf);
+            Navigator.of(context).pop(CandlestickStyleType.ignix);
           },
         )
       ],

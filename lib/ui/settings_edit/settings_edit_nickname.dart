@@ -41,7 +41,7 @@ class SettingsEditNicknameSheet {
   Widget _buildHeaderOfInfo(BuildContext context) {
     return BlocBuilder<SettingsBloc, SettingsState>(
       builder: (context, state) {
-        _currentNicknameController.text = getIt<AccountBloc>().state.accountInfo.userName ?? "";
+        _currentNicknameController.text = getIt<AccountBloc>().state.accountInfo.nickname ?? "";
         return Column(
           mainAxisAlignment: MainAxisAlignment.start,
           crossAxisAlignment: CrossAxisAlignment.start,

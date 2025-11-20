@@ -95,17 +95,17 @@ class ColorName {
   /// Color: #FF313236
   static const Color bgPositionHistoryRealizedPnlLight = Color(0xFF313236);
 
-  /// Color: #FF01ACA7
-  static const Color bgQuickOptionSelectedBorderDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color bgQuickOptionSelectedBorderDark = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color bgQuickOptionSelectedBorderLight = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color bgQuickOptionSelectedBorderLight = Color(0xFF6740E9);
 
-  /// Color: #3301ACA7
-  static const Color bgQuickOptionSelectedDark = Color(0x3301ACA7);
+  /// Color: #336740E9
+  static const Color bgQuickOptionSelectedDark = Color(0x336740E9);
 
-  /// Color: #3301ACA7
-  static const Color bgQuickOptionSelectedLight = Color(0x3301ACA7);
+  /// Color: #336740E9
+  static const Color bgQuickOptionSelectedLight = Color(0x336740E9);
 
   /// Color: #FF1F2024
   static const Color bgQuickOptionUnselectedBorderDark = Color(0xFF1F2024);
@@ -143,8 +143,8 @@ class ColorName {
   /// Color: #FFF2F3F5
   static const Color bgTradeModeSwitchLight = Color(0xFFF2F3F5);
 
-  /// Color: #FF01ACA7
-  static const Color bgTradeSeekBarDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color bgTradeSeekBarDark = Color(0xFF6740E9);
 
   /// Color: #FF0ABAB5
   static const Color bgTradeSeekBarLight = Color(0xFF0ABAB5);
@@ -170,17 +170,17 @@ class ColorName {
   /// Color: #FFF2F3F5
   static const Color btnBgCancelLight = Color(0xFFF2F3F5);
 
-  /// Color: #FF01ACA7
-  static const Color btnBgConfirmDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color btnBgConfirmDark = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color btnBgConfirmLight = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color btnBgConfirmLight = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color btnBgOpenLongDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color btnBgOpenLongDark = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color btnBgOpenLongLight = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color btnBgOpenLongLight = Color(0xFF6740E9);
 
   /// Color: #FFF54C5F
   static const Color btnBgOpenShortDark = Color(0xFFF54C5F);
@@ -260,17 +260,17 @@ class ColorName {
   /// Color: #FF1E1E20
   static const Color iconLight = Color(0xFF1E1E20);
 
-  /// Color: #FFF6465D
-  static const Color klineCandlestickStyleClassicDown = Color(0xFFF6465D);
+  /// Color: #FFC1395D
+  static const Color klineCandlestickStyleClassicDown = Color(0xFFC1395D);
 
-  /// Color: #FF2EBD85
-  static const Color klineCandlestickStyleClassicUp = Color(0xFF2EBD85);
+  /// Color: #FF16A22F
+  static const Color klineCandlestickStyleClassicUp = Color(0xFF16A22F);
 
   /// Color: #FFE72E2E
   static const Color klineCandlestickStyleSurfDown = Color(0xFFE72E2E);
 
-  /// Color: #FF01ACA7
-  static const Color klineCandlestickStyleSurfUp = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color klineCandlestickStyleSurfUp = Color(0xFF6740E9);
 
   /// Color: #FFF7931A
   static const Color klineCrosshairDark = Color(0xFFF7931A);
@@ -341,11 +341,11 @@ class ColorName {
   /// Color: #FFE72E2E
   static const Color priceDownLight = Color(0xFFE72E2E);
 
-  /// Color: #FF01ACA7
-  static const Color priceUpDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color priceUpDark = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color priceUpLight = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color priceUpLight = Color(0xFF6740E9);
 
   /// Color: #FFFFFFFF
   static const Color quickOptionSelectedTextDark = Color(0xFFFFFFFF);
@@ -368,11 +368,11 @@ class ColorName {
   /// Color: #FFE72E2E
   static const Color redLight = Color(0xFFE72E2E);
 
-  /// Color: #FF01ACA7
-  static const Color tabIndicatorDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color tabIndicatorDark = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color tabIndicatorLight = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color tabIndicatorLight = Color(0xFF6740E9);
 
   /// Color: #FFFFFF
   static const Color tabSelectedTextDark = Color(0xFFFFFFFF);
@@ -410,11 +410,11 @@ class ColorName {
   /// Color: #FF111111
   static const Color tipsTextLight = Color(0xFF111111);
 
-  /// Color: #FF01ACA7
-  static const Color tradeModeOptionCheckedDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color tradeModeOptionCheckedDark = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color tradeModeOptionCheckedLight = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color tradeModeOptionCheckedLight = Color(0xFF6740E9);
 
   /// Color: #FF1F2024
   static const Color tradeModeOptionUncheckedDark = Color(0xFF1F2024);
@@ -428,11 +428,11 @@ class ColorName {
   /// Color: #FFE72E2E
   static const Color tradeModeSwitchActiveCloseLight = Color(0xFFE72E2E);
 
-  /// Color: #FF01ACA7
-  static const Color tradeModeSwitchActiveOpenDark = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color tradeModeSwitchActiveOpenDark = Color(0xFF6740E9);
 
-  /// Color: #FF01ACA7
-  static const Color tradeModeSwitchActiveOpenLight = Color(0xFF01ACA7);
+  /// Color: #FF6740E9
+  static const Color tradeModeSwitchActiveOpenLight = Color(0xFF6740E9);
 
   /// Color: #FFFFFFFF
   static const Color tradeModeSwitchActiveTextDark = Color(0xFFFFFFFF);

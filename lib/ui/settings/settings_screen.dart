@@ -114,7 +114,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 //     height: 54.w,
                 //   ),
                 // ),
-                child: Assets.images_icons_ic_setting_face.svg(
+                child: Assets.images_icons_ic_setting_face.image(
                   width: 54.w,
                   height: 54.w,
                 ),
@@ -128,7 +128,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     Row(
                       children: [
                         UiText.text(
-                          state.userName ?? "",
+                          state.nickname ?? "",
                           context.colorScheme.onPrimary,
                           14.sp,
                           fontWeight: FontWeight.w500,
@@ -156,14 +156,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         ),
                         UiSizeBox.gapHorizontal(4.w),
                         UiText.text(
-                          state.accountId ?? "",
+                          state.thirdParty?.accountId ?? "",
                           context.colorScheme.onPrimary,
                           12.sp,
                           fontWeight: FontWeight.w500,
                         ),
                         InkWell(
                           onTap: () {
-                            Clipboard.setData(ClipboardData(text: state.accountId ?? ""));
+                            Clipboard.setData(ClipboardData(text: state.thirdParty?.accountId ?? ""));
                             _timerCopyAccountId?.cancel();
                             _timerCopyAccountId = Timer(Duration(seconds: 3), () {
                               setState(() {

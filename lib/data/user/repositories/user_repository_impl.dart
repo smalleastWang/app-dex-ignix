@@ -212,7 +212,7 @@ class UserRepositoryImpl implements UserRepository {
     }
 
     AccountInfo info = (infoResp as Right<Failure, AccountInfo>).value;
-    await _helper.set(PreferenceKeys.accountId, info.accountId);
+    await _helper.set(PreferenceKeys.accountId, info.thirdParty?.accountId);
     await _helper.set(PreferenceKeys.accountInfo, jsonEncode(info.toJson()));
     return Right(info);
   }

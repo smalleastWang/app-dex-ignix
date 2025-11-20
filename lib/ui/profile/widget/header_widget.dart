@@ -28,7 +28,7 @@ class HeaderWidget extends StatelessWidget {
             selector: (state) => state.accountInfo,
             builder: (context, value) {
               return UiText.text(
-                value.userName ?? "",
+                value.nickname ?? "",
                 ColorName.white,
                 14.sp,
                 fontWeight: FontWeight.w500,

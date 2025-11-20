@@ -154,7 +154,7 @@ class _RecordeTradeHistoryScreenState extends State<RecordeTradeHistoryScreen> {
               onTap: () {
                 SharePositionBottomSheet.show(
                   context: context,
-                  username: context.read<AccountBloc>().state.accountInfo.userName!,
+                  username: context.read<AccountBloc>().state.accountInfo.nickname!,
                   mode: SharePositionMode.executedPrice,
                   pairId: item.pairId!,
                   pairLogo: item.pairLogo!,

@@ -330,9 +330,9 @@ class Assets {
   static const SvgGenImage images_icons_ic_setting_about_us =
       SvgGenImage('assets/images/icons/ic_setting_about_us.svg');
 
-  /// File path: assets/images/icons/ic_setting_face.svg
-  static const SvgGenImage images_icons_ic_setting_face =
-      SvgGenImage('assets/images/icons/ic_setting_face.svg');
+  /// File path: assets/images/icons/ic_setting_face.png
+  static const AssetGenImage images_icons_ic_setting_face =
+      AssetGenImage('assets/images/icons/ic_setting_face.png');
 
   /// File path: assets/images/icons/ic_setting_notification.svg
   static const SvgGenImage images_icons_ic_setting_notification =

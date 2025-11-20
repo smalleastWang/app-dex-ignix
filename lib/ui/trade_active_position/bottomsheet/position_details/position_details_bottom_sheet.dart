@@ -456,7 +456,7 @@ class _PositionDetailsBottomSheetState extends State<PositionDetailsBottomSheet>
                       if (uiNeedShowParams.isHolding) {
                         SharePositionBottomSheet.show(
                           context: context,
-                          username: context.read<AccountBloc>().state.accountInfo.userName!,
+                          username: context.read<AccountBloc>().state.accountInfo.nickname!,
                           mode: SharePositionMode.activePosition,
                           pairId: positionItem.pairId!,
                           pairLogo: positionItem.pairLogo!,

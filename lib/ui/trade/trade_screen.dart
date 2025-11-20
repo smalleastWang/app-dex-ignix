@@ -419,7 +419,8 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
 
                                     final isDarkBrightness = context.read<ThemeBloc>().state.isDarkBrightness;
 
-                                    return "${Env.calculatorUrl}$baseTokenName$quoteTokenName/?l=${context.read<LanguageBloc>().state.languageCode}&colorMode=${isDarkBrightness ? "dark" : "light"}";
+                                    String url = "${Env.calculatorUrl}$baseTokenName$quoteTokenName/?l=${context.read<LanguageBloc>().state.languageCode}&colorMode=${isDarkBrightness ? "dark" : "light"}"
+                                    return url;
                                   },
                                   builder: (BuildContext context, String? url) {
                                     return InkWell(

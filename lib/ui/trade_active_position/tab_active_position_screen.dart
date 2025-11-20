@@ -279,7 +279,7 @@ class _TabActivePositionScreenState extends State<TabActivePositionScreen> with 
                 SharePositionBottomSheet.show(
                   context: context,
                   mode: SharePositionMode.activePosition,
-                  username: context.read<AccountBloc>().state.accountInfo.userName!,
+                  username: context.read<AccountBloc>().state.accountInfo.nickname!,
                   pairId: positionItem.pairId!,
                   pairLogo: positionItem.pairLogo!,
                   coinCode: positionItem.coinCode!,

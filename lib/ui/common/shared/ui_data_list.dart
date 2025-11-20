@@ -199,7 +199,7 @@ class SurfData<T> extends LoadingBase<SurfDataRow> {
           UiLayerDateCell.layerGeneralOfDataCell(
             context,
             title: "${item.accountId}",
-            subTitle: getIt<AccountBloc>().state.accountInfo.userName,
+            subTitle: getIt<AccountBloc>().state.accountInfo.nickname,
             isCopy: true,
             onCopy: () => Clipboard.setData(ClipboardData(text: "${item.accountId}")),
           ),
