@@ -33,6 +33,7 @@ iPhone 13 Pro Max
 ### 生成APP图标和启动图
 flutter pub run flutter_native_splash:create
 
+
 Clean & Build & ReGenerate code / l10n 
 ```shell
 fvm flutter clean && fvm flutter pub get && fvm dart run build_runner build --delete-conflicting-outputs && fvm flutter gen-l10n
@@ -41,6 +42,11 @@ fvm flutter clean && fvm flutter pub get && fvm dart run build_runner build --de
 Run all available and connected device (Android & iPhone)
 ```shell
 fvm flutter run -d all
+```
+#### 打包安装
+```shell
+flutter build apk --flavor sit --dart-define=ENV=sit
+flutter install --use-application-binary build/app/outputs/flutter-apk/app-sit-release.apk
 ```
 
 ## Assemble config
