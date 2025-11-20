@@ -1,4 +1,5 @@
 import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/env.dart';
 import 'package:ignix/domain/transfer/entities/public_coin_item.dart';
 import 'package:ignix/domain/transfer/req/deposit_submit_req.dart';
 import 'package:ignix/domain/transfer/req/transfer_action_type.dart';
@@ -33,7 +34,10 @@ class ProfileDepositBloc extends Bloc<ProfileDepositEvent, ProfileDepositState> 
     final resp = await _getCoinChainListUseCase.call(params: params);
     resp.fold(
       (failure) => emit(state.copyWith(failureMessage: failure.message)),
-      (success) => emit(state.copyWith(coinCode: event.coinCode, chainList: success)),
+      (data) {
+        final chainList = data.where((chain) => Env.chainIds.contains(chain.id)).toList();
+        return emit(state.copyWith(coinCode: event.coinCode, chainList: chainList));
+      },
     );
   }
 

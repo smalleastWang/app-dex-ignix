@@ -23,6 +23,7 @@ class GetCoinChainListUseCase implements UseCase<Either<Failure, List<CoinChainI
   GetCoinChainListUseCase(this.repository);
 
   @override
-  FutureOr<Either<Failure, List<CoinChainItem>>> call({required CoinChainParams params}) =>
-      repository.getCoinChainList(action: params.action, coinCode: params.coinCode);
+  FutureOr<Either<Failure, List<CoinChainItem>>> call({required CoinChainParams params}) {
+    return repository.getCoinChainList(action: params.action, coinCode: params.coinCode);
+  }
 }

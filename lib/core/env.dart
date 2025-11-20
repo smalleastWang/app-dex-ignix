@@ -38,4 +38,6 @@ class Env {
   static get verifyCode => dotenv.get("VERIFY_CODE");
 
   static get referralsManagementDashboardUrl => dotenv.get("REFERRALS_MANAGEMENT_DASHBOARD_URL");
+
+  static List<int> get chainIds => dotenv.get("CHAINIDS").split(';').map((e) => int.tryParse(e.trim())).where((e) => e != null).map((e) => e!).toList();
 }
