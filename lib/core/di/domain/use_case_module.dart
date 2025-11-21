@@ -86,6 +86,7 @@ import 'package:ignix/domain/user/usecase/get_open_order_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_pair_fav_state_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_position_history_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_position_use_case.dart';
+import 'package:ignix/domain/user/usecase/get_qr_status_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_rebate_info_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_rebate_list_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_open_order_confirm_use_case.dart';
@@ -281,6 +282,7 @@ class UseCaseModule {
     getIt.registerFactory<ReverseOrderUseCase>(() => ReverseOrderUseCase(getIt<UserRepository>()));
     getIt.registerFactory<CancelOrderUseCase>(() => CancelOrderUseCase(getIt<UserRepository>()));
     getIt.registerFactory<ApplyForLoginUseCase>(() => ApplyForLoginUseCase(getIt<UserRepository>()));
+    getIt.registerFactory<GetQrstatusUseCase>(() => GetQrstatusUseCase(getIt<UserRepository>()));
 
     getIt.registerFactory<GetKLineDataUseCase>(() => GetKLineDataUseCase(getIt<MarketRepository>()));
 

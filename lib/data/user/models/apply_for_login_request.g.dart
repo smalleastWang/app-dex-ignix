@@ -9,13 +9,13 @@ part of 'apply_for_login_request.dart';
 _ApplyForLoginRequest _$ApplyForLoginRequestFromJson(
         Map<String, dynamic> json) =>
     _ApplyForLoginRequest(
-      type: json['type'] as String,
+      deviceInfo: json['device_info'] as String,
       code: json['code'] as String,
     );
 
 Map<String, dynamic> _$ApplyForLoginRequestToJson(
         _ApplyForLoginRequest instance) =>
     <String, dynamic>{
-      'type': instance.type,
+      'device_info': instance.deviceInfo,
       'code': instance.code,
     };

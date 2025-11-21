@@ -23,6 +23,7 @@ import 'package:ignix/domain/user/entities/nonce_for_login.dart';
 import 'package:ignix/domain/user/entities/open_order_item.dart';
 import 'package:ignix/domain/user/entities/position_history_item.dart';
 import 'package:ignix/domain/user/entities/position_list_response.dart';
+import 'package:ignix/domain/user/entities/qr_status_resp.dart';
 import 'package:ignix/domain/user/entities/rebate_info_item.dart';
 import 'package:ignix/domain/user/entities/rebate_list_item.dart';
 import 'package:ignix/domain/user/entities/submit_order_result.dart';
@@ -61,7 +62,9 @@ abstract class UserRepository {
 
   Future<Either<Failure, String>> loginWithQuick();
 
-  Future<Either<Failure, ApplyForLoginResp>> applyForLogin(ApplyForLoginRequest params);
+  Future<Either<Failure, dynamic>> applyForLogin(ApplyForLoginRequest params);
+
+  Future<Either<Failure, QrStatusResp>> getQrstatus(String params);
 
   Future<Either<Failure, UserAssets>> getUserAssets({String fillCoinSubInfo = "yes"});
 

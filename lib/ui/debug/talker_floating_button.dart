@@ -4,15 +4,30 @@ import 'package:ignix/ui/routes/app_routes.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class TalkerFloatingButton extends StatelessWidget {
+class TalkerFloatingButton extends StatefulWidget {
   const TalkerFloatingButton({super.key});
+
+  @override
+  State<TalkerFloatingButton> createState() => _TalkerFloatingButtonState();
+}
+
+class _TalkerFloatingButtonState extends State<TalkerFloatingButton> {
+
+  double posX = 40;
+  double posY = 160;
 
   @override
   Widget build(BuildContext context) {
     return Positioned(
-      right: 70.w,
-      top: 60.w,
+      right: posX.w,
+      top: posY.w,
       child: GestureDetector(
+        onPanUpdate: (details) {
+          setState(() {
+            posX -= details.delta.dx;
+            posY += details.delta.dy;
+          });
+        },
         onTap: () {
           TalkerScreenRoute().push(BuildContextService.navigatorKey.currentContext!);
         },

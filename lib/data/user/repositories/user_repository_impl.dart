@@ -28,6 +28,7 @@ import 'package:ignix/domain/user/entities/nonce_for_login.dart';
 import 'package:ignix/domain/user/entities/open_order_item.dart';
 import 'package:ignix/domain/user/entities/position_history_item.dart';
 import 'package:ignix/domain/user/entities/position_list_response.dart';
+import 'package:ignix/domain/user/entities/qr_status_resp.dart';
 import 'package:ignix/domain/user/entities/rebate_info_item.dart';
 import 'package:ignix/domain/user/entities/rebate_list_item.dart';
 import 'package:ignix/domain/user/entities/submit_order_result.dart';
@@ -106,8 +107,13 @@ class UserRepositoryImpl implements UserRepository {
   }
 
   @override
-  Future<Either<Failure, ApplyForLoginResp>> applyForLogin(ApplyForLoginRequest params) async {
+  Future<Either<Failure, dynamic>> applyForLogin(ApplyForLoginRequest params) async {
     return executeRequest(() => _apiService.applyForLogin(params: params.toJson()));
+  }
+
+  @override
+  Future<Either<Failure, QrStatusResp>> getQrstatus(String params) async {
+    return executeRequest(() => _apiService.getQrstatus(params));
   }
 
   @override

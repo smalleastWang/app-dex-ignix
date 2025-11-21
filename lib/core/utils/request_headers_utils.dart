@@ -35,6 +35,16 @@ class RequestHeadersUtils {
     return (await PackageInfo.fromPlatform()).buildNumber;
   }
 
+  static Future<String> getDeviceName() async {
+    if (Platform.isAndroid) {
+      return (await deviceInfoPlugin.androidInfo).name;
+    } else if (Platform.isIOS) {
+      return (await deviceInfoPlugin.iosInfo).name;
+    } else {
+      return "Unknown";
+    }
+  }
+
   static Future<String> getDeviceModel() async {
     if (Platform.isAndroid) {
       return (await deviceInfoPlugin.androidInfo).model;

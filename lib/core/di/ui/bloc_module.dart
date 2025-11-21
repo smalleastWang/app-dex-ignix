@@ -57,6 +57,7 @@ import 'package:ignix/domain/user/usecase/get_k_line_sub_indicator_use_case.dart
 import 'package:ignix/domain/user/usecase/get_max_leverage_change_alert_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_pair_fav_state_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_position_history_use_case.dart';
+import 'package:ignix/domain/user/usecase/get_qr_status_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_rebate_info_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_rebate_list_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_open_order_confirm_use_case.dart';
@@ -210,6 +211,7 @@ class BLoCModule {
     getIt.registerFactory(
       () => LinkDesktopWalletBloc(
         getIt<ApplyForLoginUseCase>(),
+        getIt<GetQrstatusUseCase>(),
         getIt<SaveUserTokenUseCase>(),
         getIt<SaveHasSeenWelcomeUseCase>(),
         getIt<RefreshWebsocketUserTokenUseCase>(),

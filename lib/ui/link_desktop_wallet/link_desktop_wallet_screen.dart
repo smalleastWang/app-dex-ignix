@@ -1,6 +1,7 @@
 import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/extensions/double_ext.dart';
+import 'package:ignix/core/utils/request_headers_utils.dart';
 import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/ui/common/bloc/auth/auth_bloc.dart';
 import 'package:ignix/ui/common/bloc/auth/auth_event.dart';
@@ -60,9 +61,8 @@ class _LinkDesktopWalletScreenState extends State<LinkDesktopWalletScreen> with 
     super.initState();
   }
 
-  void onDetect(BuildContext context, capture) {
+  void onDetect(BuildContext context, capture) async {
     String? code = capture.barcodes.first.rawValue;
-
     if (code != null) {
       cameraController.pause();
       if (mounted) {

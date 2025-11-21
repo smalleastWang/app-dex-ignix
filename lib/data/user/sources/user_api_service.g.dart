@@ -120,7 +120,7 @@ class _UserApiService implements UserApiService {
   }
 
   @override
-  Future<BaseResponse<ApplyForLoginResp>> applyForLogin({
+  Future<BaseResponse<dynamic>> applyForLogin({
     required Map<String, dynamic> params,
   }) async {
     final _extra = <String, dynamic>{};
@@ -128,22 +128,52 @@ class _UserApiService implements UserApiService {
     final _headers = <String, dynamic>{};
     final _data = <String, dynamic>{};
     _data.addAll(params);
-    final _options = _setStreamType<BaseResponse<ApplyForLoginResp>>(
+    final _options = _setStreamType<BaseResponse<dynamic>>(
       Options(method: 'POST', headers: _headers, extra: _extra)
           .compose(
             _dio.options,
-            '/public/apply/login/app',
+            '/account/app/scan/qrcode',
             queryParameters: queryParameters,
             data: _data,
           )
           .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
     );
     final _result = await _dio.fetch<Map<String, dynamic>>(_options);
-    late BaseResponse<ApplyForLoginResp> _value;
+    late BaseResponse<dynamic> _value;
     try {
-      _value = BaseResponse<ApplyForLoginResp>.fromJson(
+      _value = BaseResponse<dynamic>.fromJson(
         _result.data!,
-        (json) => ApplyForLoginResp.fromJson(json as Map<String, dynamic>),
+        (json) => json as dynamic,
+      );
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options);
+      rethrow;
+    }
+    return _value;
+  }
+
+  @override
+  Future<BaseResponse<QrStatusResp>> getQrstatus(String code) async {
+    final _extra = <String, dynamic>{};
+    final queryParameters = <String, dynamic>{r'code': code};
+    final _headers = <String, dynamic>{};
+    const Map<String, dynamic>? _data = null;
+    final _options = _setStreamType<BaseResponse<QrStatusResp>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/account/qrcode/status',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
+    );
+    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
+    late BaseResponse<QrStatusResp> _value;
+    try {
+      _value = BaseResponse<QrStatusResp>.fromJson(
+        _result.data!,
+        (json) => QrStatusResp.fromJson(json as Map<String, dynamic>),
       );
     } on Object catch (e, s) {
       errorLogger?.logError(e, s, _options);

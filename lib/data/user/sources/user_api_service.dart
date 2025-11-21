@@ -13,6 +13,7 @@ import 'package:ignix/domain/user/entities/nonce_for_login.dart';
 import 'package:ignix/domain/user/entities/open_order_item.dart';
 import 'package:ignix/domain/user/entities/position_history_item.dart';
 import 'package:ignix/domain/user/entities/position_list_response.dart';
+import 'package:ignix/domain/user/entities/qr_status_resp.dart';
 import 'package:ignix/domain/user/entities/rebate_info_item.dart';
 import 'package:ignix/domain/user/entities/rebate_list_item.dart';
 import 'package:ignix/domain/user/entities/submit_order_result.dart';
@@ -50,10 +51,14 @@ abstract class UserApiService {
   });
 
   /// 二维码扫描后 申请登录接口:
-  @POST("/public/apply/login/app")
-  Future<BaseResponse<ApplyForLoginResp>> applyForLogin({
+  @POST("/account/app/scan/qrcode")
+  Future<BaseResponse<dynamic>> applyForLogin({
     @Body() required Map<String, dynamic> params,
   });
+
+  // 二维码扫描后 状态查询 
+  @GET("/account/qrcode/status")
+  Future<BaseResponse<QrStatusResp>> getQrstatus(@Query("code") String code);
 
   @GET("/account/assets")
   Future<BaseResponse<UserAssets>> getUserAssets({@Query("fill_coin_sub_info") String fillCoinSubInfo = "yes"});

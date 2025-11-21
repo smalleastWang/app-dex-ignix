@@ -14,8 +14,8 @@ T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$ApplyForLoginRequest {
-  @JsonKey(name: 'type')
-  String get type;
+  @JsonKey(name: 'device_info')
+  String get deviceInfo;
   @JsonKey(name: 'code')
   String get code;
 
@@ -35,17 +35,18 @@ mixin _$ApplyForLoginRequest {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is ApplyForLoginRequest &&
-            (identical(other.type, type) || other.type == type) &&
+            (identical(other.deviceInfo, deviceInfo) ||
+                other.deviceInfo == deviceInfo) &&
             (identical(other.code, code) || other.code == code));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, type, code);
+  int get hashCode => Object.hash(runtimeType, deviceInfo, code);
 
   @override
   String toString() {
-    return 'ApplyForLoginRequest(type: $type, code: $code)';
+    return 'ApplyForLoginRequest(deviceInfo: $deviceInfo, code: $code)';
   }
 }
 
@@ -56,7 +57,8 @@ abstract mixin class $ApplyForLoginRequestCopyWith<$Res> {
       _$ApplyForLoginRequestCopyWithImpl;
   @useResult
   $Res call(
-      {@JsonKey(name: 'type') String type, @JsonKey(name: 'code') String code});
+      {@JsonKey(name: 'device_info') String deviceInfo,
+      @JsonKey(name: 'code') String code});
 }
 
 /// @nodoc
@@ -72,13 +74,13 @@ class _$ApplyForLoginRequestCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? type = null,
+    Object? deviceInfo = null,
     Object? code = null,
   }) {
     return _then(_self.copyWith(
-      type: null == type
-          ? _self.type
-          : type // ignore: cast_nullable_to_non_nullable
+      deviceInfo: null == deviceInfo
+          ? _self.deviceInfo
+          : deviceInfo // ignore: cast_nullable_to_non_nullable
               as String,
       code: null == code
           ? _self.code
@@ -181,7 +183,7 @@ extension ApplyForLoginRequestPatterns on ApplyForLoginRequest {
 
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>(
-    TResult Function(@JsonKey(name: 'type') String type,
+    TResult Function(@JsonKey(name: 'device_info') String deviceInfo,
             @JsonKey(name: 'code') String code)?
         $default, {
     required TResult orElse(),
@@ -189,7 +191,7 @@ extension ApplyForLoginRequestPatterns on ApplyForLoginRequest {
     final _that = this;
     switch (_that) {
       case _ApplyForLoginRequest() when $default != null:
-        return $default(_that.type, _that.code);
+        return $default(_that.deviceInfo, _that.code);
       case _:
         return orElse();
     }
@@ -210,14 +212,14 @@ extension ApplyForLoginRequestPatterns on ApplyForLoginRequest {
 
   @optionalTypeArgs
   TResult when<TResult extends Object?>(
-    TResult Function(@JsonKey(name: 'type') String type,
+    TResult Function(@JsonKey(name: 'device_info') String deviceInfo,
             @JsonKey(name: 'code') String code)
         $default,
   ) {
     final _that = this;
     switch (_that) {
       case _ApplyForLoginRequest():
-        return $default(_that.type, _that.code);
+        return $default(_that.deviceInfo, _that.code);
       case _:
         throw StateError('Unexpected subclass');
     }
@@ -237,14 +239,14 @@ extension ApplyForLoginRequestPatterns on ApplyForLoginRequest {
 
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(@JsonKey(name: 'type') String type,
+    TResult? Function(@JsonKey(name: 'device_info') String deviceInfo,
             @JsonKey(name: 'code') String code)?
         $default,
   ) {
     final _that = this;
     switch (_that) {
       case _ApplyForLoginRequest() when $default != null:
-        return $default(_that.type, _that.code);
+        return $default(_that.deviceInfo, _that.code);
       case _:
         return null;
     }
@@ -255,14 +257,14 @@ extension ApplyForLoginRequestPatterns on ApplyForLoginRequest {
 @JsonSerializable()
 class _ApplyForLoginRequest implements ApplyForLoginRequest {
   const _ApplyForLoginRequest(
-      {@JsonKey(name: 'type') required this.type,
+      {@JsonKey(name: 'device_info') required this.deviceInfo,
       @JsonKey(name: 'code') required this.code});
   factory _ApplyForLoginRequest.fromJson(Map<String, dynamic> json) =>
       _$ApplyForLoginRequestFromJson(json);
 
   @override
-  @JsonKey(name: 'type')
-  final String type;
+  @JsonKey(name: 'device_info')
+  final String deviceInfo;
   @override
   @JsonKey(name: 'code')
   final String code;
@@ -288,17 +290,18 @@ class _ApplyForLoginRequest implements ApplyForLoginRequest {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _ApplyForLoginRequest &&
-            (identical(other.type, type) || other.type == type) &&
+            (identical(other.deviceInfo, deviceInfo) ||
+                other.deviceInfo == deviceInfo) &&
             (identical(other.code, code) || other.code == code));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
-  int get hashCode => Object.hash(runtimeType, type, code);
+  int get hashCode => Object.hash(runtimeType, deviceInfo, code);
 
   @override
   String toString() {
-    return 'ApplyForLoginRequest(type: $type, code: $code)';
+    return 'ApplyForLoginRequest(deviceInfo: $deviceInfo, code: $code)';
   }
 }
 
@@ -311,7 +314,8 @@ abstract mixin class _$ApplyForLoginRequestCopyWith<$Res>
   @override
   @useResult
   $Res call(
-      {@JsonKey(name: 'type') String type, @JsonKey(name: 'code') String code});
+      {@JsonKey(name: 'device_info') String deviceInfo,
+      @JsonKey(name: 'code') String code});
 }
 
 /// @nodoc
@@ -327,13 +331,13 @@ class __$ApplyForLoginRequestCopyWithImpl<$Res>
   @override
   @pragma('vm:prefer-inline')
   $Res call({
-    Object? type = null,
+    Object? deviceInfo = null,
     Object? code = null,
   }) {
     return _then(_ApplyForLoginRequest(
-      type: null == type
-          ? _self.type
-          : type // ignore: cast_nullable_to_non_nullable
+      deviceInfo: null == deviceInfo
+          ? _self.deviceInfo
+          : deviceInfo // ignore: cast_nullable_to_non_nullable
               as String,
       code: null == code
           ? _self.code
