@@ -90,7 +90,7 @@ class WebsocketManager {
       }
 
       Uri socketUrl = Uri.parse(NetworkConstants.wssBaseUrl).replace(
-        path: "realtime",
+        path: "ws/public/realtime",
         queryParameters: {"PLATFORM": await RequestHeadersUtils.getPlatform(), "Authorization": _userToken},
       );
 

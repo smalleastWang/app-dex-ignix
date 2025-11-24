@@ -17,6 +17,19 @@ class ConfigRepositoryImpl implements ConfigRepository {
 
   @override
   Future<Either<Failure, void>> ping() {
-    return executeRequest(() => _apiService.ping());
+    return _ping204Ok();
+  }
+
+  Future<Either<Failure, void>> _ping204Ok() async {
+    try {
+      final resp = await _apiService.ping();
+      final status = resp.response.statusCode ?? 0;
+      if (status == 200 || status == 204) {
+        return const Right(null);
+      }
+      return Left(Failure.server(errno: status.toString(), message: 'Ping failed'));
+    } catch (e) {
+      return Left(Failure.network(message: 'Ping request error'));
+    }
   }
 }

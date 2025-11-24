@@ -11,10 +11,11 @@ class AuthInterceptor extends Interceptor {
   @override
   Future<void> onRequest(
     RequestOptions options,
-    RequestInterceptorHandler handler,
+    RequestInterceptorHandler handler
   ) async {
     final String token = await accessToken() ?? '';
     options.headers.putIfAbsent('App-Id', () => 'IGNIX_10001');
+    options.headers.putIfAbsent('X-Device-Type', () => 'surf_one_mobile_app_one_surf_app');
     if (token.isNotEmpty) {
       options.headers.putIfAbsent('Authorization', () => 'Bearer $token');
     }

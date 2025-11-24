@@ -1,6 +1,7 @@
 import 'package:ignix/data/base/base_response.dart';
 import 'package:ignix/domain/shared/entities/decimal_config_item.dart';
 import 'package:dio/dio.dart';
+import 'package:retrofit/dio.dart';
 import 'package:retrofit/error_logger.dart';
 import 'package:retrofit/http.dart';
 
@@ -14,5 +15,5 @@ abstract class ConfigApiService {
   Future<BaseResponse<List<DecimalConfigItem>>> getDecimalConfig();
 
   @GET("/ping")
-  Future<BaseResponse<void>> ping();
+  Future<HttpResponse<void>> ping();
 }

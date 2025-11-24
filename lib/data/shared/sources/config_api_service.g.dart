@@ -54,30 +54,22 @@ class _ConfigApiService implements ConfigApiService {
   }
 
   @override
-  Future<BaseResponse<void>> ping() async {
+  Future<HttpResponse<void>> ping() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
     const Map<String, dynamic>? _data = null;
-    final _options = _setStreamType<BaseResponse<void>>(
-      Options(method: 'GET', headers: _headers, extra: _extra)
-          .compose(
-            _dio.options,
-            '/ping',
-            queryParameters: queryParameters,
-            data: _data,
-          )
-          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
-    );
-    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
-    late BaseResponse<void> _value;
-    try {
-      _value = BaseResponse<void>.fromJson(_result.data!, (json) => () {}());
-    } on Object catch (e, s) {
-      errorLogger?.logError(e, s, _options);
-      rethrow;
-    }
-    return _value;
+    final _options = Options(method: 'GET', headers: _headers, extra: _extra)
+        .compose(
+          _dio.options,
+          '/ping',
+          queryParameters: queryParameters,
+          data: _data,
+        )
+        .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl));
+    final _result = await _dio.fetch<void>(_options);
+    final value = _result.data; // may be null for 204 No Content
+    return HttpResponse(value, _result);
   }
 
   RequestOptions _setStreamType<T>(RequestOptions requestOptions) {

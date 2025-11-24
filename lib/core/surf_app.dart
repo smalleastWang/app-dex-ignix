@@ -142,7 +142,8 @@ class _SurfAppState extends State<SurfApp> with WidgetsBindingObserver {
 
     WidgetsBinding.instance.addObserver(this);
     _onAppLaunch();
-    _checkUpdate();
+    // TODO: 先去掉检查更新 目前没有
+    // _checkUpdate();
   }
 
   @override
