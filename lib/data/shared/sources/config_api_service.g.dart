@@ -59,17 +59,19 @@ class _ConfigApiService implements ConfigApiService {
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
     const Map<String, dynamic>? _data = null;
-    final _options = Options(method: 'GET', headers: _headers, extra: _extra)
-        .compose(
-          _dio.options,
-          '/ping',
-          queryParameters: queryParameters,
-          data: _data,
-        )
-        .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl));
+    final _options = _setStreamType<HttpResponse<void>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/ping',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
+    );
     final _result = await _dio.fetch<void>(_options);
-    final value = _result.data; // may be null for 204 No Content
-    return HttpResponse(value, _result);
+    final httpResponse = HttpResponse(null, _result);
+    return httpResponse;
   }
 
   RequestOptions _setStreamType<T>(RequestOptions requestOptions) {

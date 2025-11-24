@@ -72,7 +72,8 @@ class _StatsScreenState extends State<StatsScreen> with TickerProviderStateMixin
         return BlocProvider(
           create: (_) => getIt<StatsBloc>()
             ..add(StatsEvent.getPublicPairProfitStats())
-            ..add(StatsEvent.getAccountPairProfitStats()),
+            // ..add(StatsEvent.getAccountPairProfitStats())
+            ..add(StatsEvent.getPlatformStatus()),
           child: BlocBuilder<StatsBloc, StatsState>(
             builder: (context, state) {
               return Scaffold(
@@ -93,19 +94,19 @@ class _StatsScreenState extends State<StatsScreen> with TickerProviderStateMixin
                                 children: [
                                   _buildItemChip(
                                     context.text.stats_total_trading_volume,
-                                    state.dailyStatus.totalSize?.formattedOfUnitAt$ ?? "",
+                                    (state.platformStatus.totalTradingVolume?.toString())?.formattedOfUnitAt$ ?? "",
                                   ),
                                   _buildItemChip(
                                     context.text.stats_total_traders,
-                                    state.dailyStatus.totalTrader != null ? "${state.dailyStatus.totalTrader}" : "",
+                                    (state.platformStatus.totalUsers?.toString())?.formattedOfUnit ?? "",
                                   ),
                                   _buildItemChip(
                                     context.text.stats_platform_total_fee_savings,
-                                    state.platformTotalFeeSaved.formattedOfUnitAt$,
+                                    (state.platformStatus.savedFees?.toString())?.formattedOfUnitAt$ ?? "",
                                   ),
                                   _buildItemChip(
                                     context.text.stats_my_total_fee_savings,
-                                    state.myTotalFeeSaved.formattedOfUnitAt$,
+                                    (state.platformStatus.userSavedFees?.toString())?.formattedOfUnitAt$ ?? "",
                                   ),
                                 ],
                               );

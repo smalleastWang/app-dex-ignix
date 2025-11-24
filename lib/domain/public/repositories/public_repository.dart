@@ -7,6 +7,7 @@ import 'package:ignix/domain/public/entities/notices_info.dart';
 import 'package:ignix/domain/public/entities/pair_profit_item.dart';
 import 'package:ignix/domain/public/entities/public_app_info.dart';
 import 'package:ignix/domain/public/entities/public_daily_status_item.dart';
+import 'package:ignix/domain/public/entities/public_platform_status_item.dart';
 import 'package:ignix/domain/public/entities/public_rank_account_item.dart';
 import 'package:ignix/domain/public/entities/public_rank_contest_item.dart';
 import 'package:ignix/domain/public/entities/public_rank_position_item.dart';
@@ -31,6 +32,9 @@ abstract class PublicRepository {
 
   /// 每日统计
   Future<Either<Failure, PublicDailyStatus>> getPublicDailyStatus();
+
+  /// 平台统计
+  Future<Either<Failure, PublicPlatformStatus>> getPublicPlatformStatus();
 
   /// 平台交易对数据
   Future<Either<Failure, ListResponse<PairProfitItem>>> getPublicPairProfitStats();

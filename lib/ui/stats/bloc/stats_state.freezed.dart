@@ -15,6 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$StatsState {
   PublicDailyStatus get dailyStatus;
+  PublicPlatformStatus get platformStatus;
   List<PairProfitItem> get pairProfitPublicList;
   List<PairProfitItem> get pairProfitAccountList;
   bool get hasLoadingPairsProfitPublic;
@@ -36,6 +37,8 @@ mixin _$StatsState {
             other is StatsState &&
             (identical(other.dailyStatus, dailyStatus) ||
                 other.dailyStatus == dailyStatus) &&
+            (identical(other.platformStatus, platformStatus) ||
+                other.platformStatus == platformStatus) &&
             const DeepCollectionEquality()
                 .equals(other.pairProfitPublicList, pairProfitPublicList) &&
             const DeepCollectionEquality()
@@ -58,6 +61,7 @@ mixin _$StatsState {
   int get hashCode => Object.hash(
       runtimeType,
       dailyStatus,
+      platformStatus,
       const DeepCollectionEquality().hash(pairProfitPublicList),
       const DeepCollectionEquality().hash(pairProfitAccountList),
       hasLoadingPairsProfitPublic,
@@ -67,7 +71,7 @@ mixin _$StatsState {
 
   @override
   String toString() {
-    return 'StatsState(dailyStatus: $dailyStatus, pairProfitPublicList: $pairProfitPublicList, pairProfitAccountList: $pairProfitAccountList, hasLoadingPairsProfitPublic: $hasLoadingPairsProfitPublic, hasLoadingPairsProfitAccount: $hasLoadingPairsProfitAccount, myTotalFeeSaved: $myTotalFeeSaved, platformTotalFeeSaved: $platformTotalFeeSaved)';
+    return 'StatsState(dailyStatus: $dailyStatus, platformStatus: $platformStatus, pairProfitPublicList: $pairProfitPublicList, pairProfitAccountList: $pairProfitAccountList, hasLoadingPairsProfitPublic: $hasLoadingPairsProfitPublic, hasLoadingPairsProfitAccount: $hasLoadingPairsProfitAccount, myTotalFeeSaved: $myTotalFeeSaved, platformTotalFeeSaved: $platformTotalFeeSaved)';
   }
 }
 
@@ -79,6 +83,7 @@ abstract mixin class $StatsStateCopyWith<$Res> {
   @useResult
   $Res call(
       {PublicDailyStatus dailyStatus,
+      PublicPlatformStatus platformStatus,
       List<PairProfitItem> pairProfitPublicList,
       List<PairProfitItem> pairProfitAccountList,
       bool hasLoadingPairsProfitPublic,
@@ -87,6 +92,7 @@ abstract mixin class $StatsStateCopyWith<$Res> {
       String platformTotalFeeSaved});
 
   $PublicDailyStatusCopyWith<$Res> get dailyStatus;
+  $PublicPlatformStatusCopyWith<$Res> get platformStatus;
 }
 
 /// @nodoc
@@ -102,6 +108,7 @@ class _$StatsStateCopyWithImpl<$Res> implements $StatsStateCopyWith<$Res> {
   @override
   $Res call({
     Object? dailyStatus = null,
+    Object? platformStatus = null,
     Object? pairProfitPublicList = null,
     Object? pairProfitAccountList = null,
     Object? hasLoadingPairsProfitPublic = null,
@@ -114,6 +121,10 @@ class _$StatsStateCopyWithImpl<$Res> implements $StatsStateCopyWith<$Res> {
           ? _self.dailyStatus
           : dailyStatus // ignore: cast_nullable_to_non_nullable
               as PublicDailyStatus,
+      platformStatus: null == platformStatus
+          ? _self.platformStatus
+          : platformStatus // ignore: cast_nullable_to_non_nullable
+              as PublicPlatformStatus,
       pairProfitPublicList: null == pairProfitPublicList
           ? _self.pairProfitPublicList
           : pairProfitPublicList // ignore: cast_nullable_to_non_nullable
@@ -148,6 +159,16 @@ class _$StatsStateCopyWithImpl<$Res> implements $StatsStateCopyWith<$Res> {
   $PublicDailyStatusCopyWith<$Res> get dailyStatus {
     return $PublicDailyStatusCopyWith<$Res>(_self.dailyStatus, (value) {
       return _then(_self.copyWith(dailyStatus: value));
+    });
+  }
+
+  /// Create a copy of StatsState
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @pragma('vm:prefer-inline')
+  $PublicPlatformStatusCopyWith<$Res> get platformStatus {
+    return $PublicPlatformStatusCopyWith<$Res>(_self.platformStatus, (value) {
+      return _then(_self.copyWith(platformStatus: value));
     });
   }
 }
@@ -247,6 +268,7 @@ extension StatsStatePatterns on StatsState {
   TResult maybeWhen<TResult extends Object?>(
     TResult Function(
             PublicDailyStatus dailyStatus,
+            PublicPlatformStatus platformStatus,
             List<PairProfitItem> pairProfitPublicList,
             List<PairProfitItem> pairProfitAccountList,
             bool hasLoadingPairsProfitPublic,
@@ -261,6 +283,7 @@ extension StatsStatePatterns on StatsState {
       case _StatsState() when $default != null:
         return $default(
             _that.dailyStatus,
+            _that.platformStatus,
             _that.pairProfitPublicList,
             _that.pairProfitAccountList,
             _that.hasLoadingPairsProfitPublic,
@@ -289,6 +312,7 @@ extension StatsStatePatterns on StatsState {
   TResult when<TResult extends Object?>(
     TResult Function(
             PublicDailyStatus dailyStatus,
+            PublicPlatformStatus platformStatus,
             List<PairProfitItem> pairProfitPublicList,
             List<PairProfitItem> pairProfitAccountList,
             bool hasLoadingPairsProfitPublic,
@@ -302,6 +326,7 @@ extension StatsStatePatterns on StatsState {
       case _StatsState():
         return $default(
             _that.dailyStatus,
+            _that.platformStatus,
             _that.pairProfitPublicList,
             _that.pairProfitAccountList,
             _that.hasLoadingPairsProfitPublic,
@@ -329,6 +354,7 @@ extension StatsStatePatterns on StatsState {
   TResult? whenOrNull<TResult extends Object?>(
     TResult? Function(
             PublicDailyStatus dailyStatus,
+            PublicPlatformStatus platformStatus,
             List<PairProfitItem> pairProfitPublicList,
             List<PairProfitItem> pairProfitAccountList,
             bool hasLoadingPairsProfitPublic,
@@ -342,6 +368,7 @@ extension StatsStatePatterns on StatsState {
       case _StatsState() when $default != null:
         return $default(
             _that.dailyStatus,
+            _that.platformStatus,
             _that.pairProfitPublicList,
             _that.pairProfitAccountList,
             _that.hasLoadingPairsProfitPublic,
@@ -359,6 +386,7 @@ extension StatsStatePatterns on StatsState {
 class _StatsState implements StatsState {
   const _StatsState(
       {this.dailyStatus = const PublicDailyStatus(),
+      this.platformStatus = const PublicPlatformStatus(),
       final List<PairProfitItem> pairProfitPublicList = const [],
       final List<PairProfitItem> pairProfitAccountList = const [],
       this.hasLoadingPairsProfitPublic = true,
@@ -371,6 +399,9 @@ class _StatsState implements StatsState {
   @override
   @JsonKey()
   final PublicDailyStatus dailyStatus;
+  @override
+  @JsonKey()
+  final PublicPlatformStatus platformStatus;
   final List<PairProfitItem> _pairProfitPublicList;
   @override
   @JsonKey()
@@ -419,6 +450,8 @@ class _StatsState implements StatsState {
             other is _StatsState &&
             (identical(other.dailyStatus, dailyStatus) ||
                 other.dailyStatus == dailyStatus) &&
+            (identical(other.platformStatus, platformStatus) ||
+                other.platformStatus == platformStatus) &&
             const DeepCollectionEquality()
                 .equals(other._pairProfitPublicList, _pairProfitPublicList) &&
             const DeepCollectionEquality()
@@ -441,6 +474,7 @@ class _StatsState implements StatsState {
   int get hashCode => Object.hash(
       runtimeType,
       dailyStatus,
+      platformStatus,
       const DeepCollectionEquality().hash(_pairProfitPublicList),
       const DeepCollectionEquality().hash(_pairProfitAccountList),
       hasLoadingPairsProfitPublic,
@@ -450,7 +484,7 @@ class _StatsState implements StatsState {
 
   @override
   String toString() {
-    return 'StatsState(dailyStatus: $dailyStatus, pairProfitPublicList: $pairProfitPublicList, pairProfitAccountList: $pairProfitAccountList, hasLoadingPairsProfitPublic: $hasLoadingPairsProfitPublic, hasLoadingPairsProfitAccount: $hasLoadingPairsProfitAccount, myTotalFeeSaved: $myTotalFeeSaved, platformTotalFeeSaved: $platformTotalFeeSaved)';
+    return 'StatsState(dailyStatus: $dailyStatus, platformStatus: $platformStatus, pairProfitPublicList: $pairProfitPublicList, pairProfitAccountList: $pairProfitAccountList, hasLoadingPairsProfitPublic: $hasLoadingPairsProfitPublic, hasLoadingPairsProfitAccount: $hasLoadingPairsProfitAccount, myTotalFeeSaved: $myTotalFeeSaved, platformTotalFeeSaved: $platformTotalFeeSaved)';
   }
 }
 
@@ -464,6 +498,7 @@ abstract mixin class _$StatsStateCopyWith<$Res>
   @useResult
   $Res call(
       {PublicDailyStatus dailyStatus,
+      PublicPlatformStatus platformStatus,
       List<PairProfitItem> pairProfitPublicList,
       List<PairProfitItem> pairProfitAccountList,
       bool hasLoadingPairsProfitPublic,
@@ -473,6 +508,8 @@ abstract mixin class _$StatsStateCopyWith<$Res>
 
   @override
   $PublicDailyStatusCopyWith<$Res> get dailyStatus;
+  @override
+  $PublicPlatformStatusCopyWith<$Res> get platformStatus;
 }
 
 /// @nodoc
@@ -488,6 +525,7 @@ class __$StatsStateCopyWithImpl<$Res> implements _$StatsStateCopyWith<$Res> {
   @pragma('vm:prefer-inline')
   $Res call({
     Object? dailyStatus = null,
+    Object? platformStatus = null,
     Object? pairProfitPublicList = null,
     Object? pairProfitAccountList = null,
     Object? hasLoadingPairsProfitPublic = null,
@@ -500,6 +538,10 @@ class __$StatsStateCopyWithImpl<$Res> implements _$StatsStateCopyWith<$Res> {
           ? _self.dailyStatus
           : dailyStatus // ignore: cast_nullable_to_non_nullable
               as PublicDailyStatus,
+      platformStatus: null == platformStatus
+          ? _self.platformStatus
+          : platformStatus // ignore: cast_nullable_to_non_nullable
+              as PublicPlatformStatus,
       pairProfitPublicList: null == pairProfitPublicList
           ? _self._pairProfitPublicList
           : pairProfitPublicList // ignore: cast_nullable_to_non_nullable
@@ -534,6 +576,16 @@ class __$StatsStateCopyWithImpl<$Res> implements _$StatsStateCopyWith<$Res> {
   $PublicDailyStatusCopyWith<$Res> get dailyStatus {
     return $PublicDailyStatusCopyWith<$Res>(_self.dailyStatus, (value) {
       return _then(_self.copyWith(dailyStatus: value));
+    });
+  }
+
+  /// Create a copy of StatsState
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @pragma('vm:prefer-inline')
+  $PublicPlatformStatusCopyWith<$Res> get platformStatus {
+    return $PublicPlatformStatusCopyWith<$Res>(_self.platformStatus, (value) {
+      return _then(_self.copyWith(platformStatus: value));
     });
   }
 }

@@ -5,6 +5,7 @@ import 'package:ignix/domain/public/entities/notices_info.dart';
 import 'package:ignix/domain/public/entities/pair_profit_item.dart';
 import 'package:ignix/domain/public/entities/public_app_info.dart';
 import 'package:ignix/domain/public/entities/public_daily_status_item.dart';
+import 'package:ignix/domain/public/entities/public_platform_status_item.dart';
 import 'package:ignix/domain/public/entities/public_rank_account_item.dart';
 import 'package:ignix/domain/public/entities/public_rank_contest_item.dart';
 import 'package:ignix/domain/public/entities/public_rank_position_item.dart';
@@ -34,6 +35,9 @@ abstract class PublicApiService {
   /// 每日统计
   @GET("/public/daily/stats")
   Future<BaseResponse<PublicDailyStatus>> getPublicDailyStatus();
+
+  @GET("/public/stats/platform")
+  Future<BaseResponse<PublicPlatformStatus>> getPublicPlatformStatus();
 
   /// 平台交易对数据
   @GET("/public/pair/profit/stats")

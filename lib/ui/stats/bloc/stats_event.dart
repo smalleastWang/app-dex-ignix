@@ -7,6 +7,8 @@ abstract class StatsEvent with _$StatsEvent {
   const factory StatsEvent.initial() = StatsInitial;
 
   const factory StatsEvent.getPublicDailyStatus() = GetDailyStatus;
+  
+  const factory StatsEvent.getPlatformStatus() = GetPlatformStatus;
 
   const factory StatsEvent.getPublicPairProfitStats() = GetPublicPairProfitStats;
 

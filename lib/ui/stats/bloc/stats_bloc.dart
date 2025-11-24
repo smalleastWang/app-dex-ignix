@@ -2,20 +2,24 @@ import 'dart:async';
 
 import 'package:ignix/domain/public/usecase/get_daily_status_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_pair_profit_use_case.dart';
+import 'package:ignix/domain/public/usecase/get_platform_status_use_case.dart';
 import 'package:ignix/ui/stats/bloc/stats_event.dart';
 import 'package:ignix/ui/stats/bloc/stats_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class StatsBloc extends Bloc<StatsEvent, StatsState> {
   final GetDailyStatusUseCase _getDailyStatusUseCase;
+  final GetPlatformStatusUseCase _getPlatformStatusUseCase;
   final GetPairProfitUseCase _getPairProfitUseCase;
 
   StatsBloc(
     this._getDailyStatusUseCase,
+    this._getPlatformStatusUseCase,
     this._getPairProfitUseCase,
   ) : super(StatsState()) {
     on<StatsInitial>(_onStatsInitial);
     on<GetDailyStatus>(_onGetDailyStatus);
+    on<GetPlatformStatus>(_onGetPlatformStatus);
     on<GetPublicPairProfitStats>(_onGetPublicPairProfitStats);
     on<GetAccountPairProfitStats>(_onGetAccountPairProfitStats);
 
@@ -35,6 +39,13 @@ class StatsBloc extends Bloc<StatsEvent, StatsState> {
     resp.fold(
       (failure) {},
       (success) => emit(state.copyWith(dailyStatus: success)),
+    );
+  }
+  Future<void> _onGetPlatformStatus(GetPlatformStatus event, Emitter<StatsState> emit) async {
+    final resp = await _getPlatformStatusUseCase.call(params: null);
+    resp.fold(
+      (failure) {},
+      (success) => emit(state.copyWith(platformStatus: success)),
     );
   }
 

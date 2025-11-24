@@ -52,6 +52,7 @@ extension StatsEventPatterns on StatsEvent {
   TResult maybeMap<TResult extends Object?>({
     TResult Function(StatsInitial value)? initial,
     TResult Function(GetDailyStatus value)? getPublicDailyStatus,
+    TResult Function(GetPlatformStatus value)? getPlatformStatus,
     TResult Function(GetPublicPairProfitStats value)? getPublicPairProfitStats,
     TResult Function(GetAccountPairProfitStats value)?
         getAccountPairProfitStats,
@@ -63,6 +64,8 @@ extension StatsEventPatterns on StatsEvent {
         return initial(_that);
       case GetDailyStatus() when getPublicDailyStatus != null:
         return getPublicDailyStatus(_that);
+      case GetPlatformStatus() when getPlatformStatus != null:
+        return getPlatformStatus(_that);
       case GetPublicPairProfitStats() when getPublicPairProfitStats != null:
         return getPublicPairProfitStats(_that);
       case GetAccountPairProfitStats() when getAccountPairProfitStats != null:
@@ -89,6 +92,7 @@ extension StatsEventPatterns on StatsEvent {
   TResult map<TResult extends Object?>({
     required TResult Function(StatsInitial value) initial,
     required TResult Function(GetDailyStatus value) getPublicDailyStatus,
+    required TResult Function(GetPlatformStatus value) getPlatformStatus,
     required TResult Function(GetPublicPairProfitStats value)
         getPublicPairProfitStats,
     required TResult Function(GetAccountPairProfitStats value)
@@ -100,6 +104,8 @@ extension StatsEventPatterns on StatsEvent {
         return initial(_that);
       case GetDailyStatus():
         return getPublicDailyStatus(_that);
+      case GetPlatformStatus():
+        return getPlatformStatus(_that);
       case GetPublicPairProfitStats():
         return getPublicPairProfitStats(_that);
       case GetAccountPairProfitStats():
@@ -125,6 +131,7 @@ extension StatsEventPatterns on StatsEvent {
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(StatsInitial value)? initial,
     TResult? Function(GetDailyStatus value)? getPublicDailyStatus,
+    TResult? Function(GetPlatformStatus value)? getPlatformStatus,
     TResult? Function(GetPublicPairProfitStats value)? getPublicPairProfitStats,
     TResult? Function(GetAccountPairProfitStats value)?
         getAccountPairProfitStats,
@@ -135,6 +142,8 @@ extension StatsEventPatterns on StatsEvent {
         return initial(_that);
       case GetDailyStatus() when getPublicDailyStatus != null:
         return getPublicDailyStatus(_that);
+      case GetPlatformStatus() when getPlatformStatus != null:
+        return getPlatformStatus(_that);
       case GetPublicPairProfitStats() when getPublicPairProfitStats != null:
         return getPublicPairProfitStats(_that);
       case GetAccountPairProfitStats() when getAccountPairProfitStats != null:
@@ -160,6 +169,7 @@ extension StatsEventPatterns on StatsEvent {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? initial,
     TResult Function()? getPublicDailyStatus,
+    TResult Function()? getPlatformStatus,
     TResult Function()? getPublicPairProfitStats,
     TResult Function()? getAccountPairProfitStats,
     required TResult orElse(),
@@ -170,6 +180,8 @@ extension StatsEventPatterns on StatsEvent {
         return initial();
       case GetDailyStatus() when getPublicDailyStatus != null:
         return getPublicDailyStatus();
+      case GetPlatformStatus() when getPlatformStatus != null:
+        return getPlatformStatus();
       case GetPublicPairProfitStats() when getPublicPairProfitStats != null:
         return getPublicPairProfitStats();
       case GetAccountPairProfitStats() when getAccountPairProfitStats != null:
@@ -196,6 +208,7 @@ extension StatsEventPatterns on StatsEvent {
   TResult when<TResult extends Object?>({
     required TResult Function() initial,
     required TResult Function() getPublicDailyStatus,
+    required TResult Function() getPlatformStatus,
     required TResult Function() getPublicPairProfitStats,
     required TResult Function() getAccountPairProfitStats,
   }) {
@@ -205,6 +218,8 @@ extension StatsEventPatterns on StatsEvent {
         return initial();
       case GetDailyStatus():
         return getPublicDailyStatus();
+      case GetPlatformStatus():
+        return getPlatformStatus();
       case GetPublicPairProfitStats():
         return getPublicPairProfitStats();
       case GetAccountPairProfitStats():
@@ -230,6 +245,7 @@ extension StatsEventPatterns on StatsEvent {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? initial,
     TResult? Function()? getPublicDailyStatus,
+    TResult? Function()? getPlatformStatus,
     TResult? Function()? getPublicPairProfitStats,
     TResult? Function()? getAccountPairProfitStats,
   }) {
@@ -239,6 +255,8 @@ extension StatsEventPatterns on StatsEvent {
         return initial();
       case GetDailyStatus() when getPublicDailyStatus != null:
         return getPublicDailyStatus();
+      case GetPlatformStatus() when getPlatformStatus != null:
+        return getPlatformStatus();
       case GetPublicPairProfitStats() when getPublicPairProfitStats != null:
         return getPublicPairProfitStats();
       case GetAccountPairProfitStats() when getAccountPairProfitStats != null:
@@ -286,6 +304,26 @@ class GetDailyStatus implements StatsEvent {
   @override
   String toString() {
     return 'StatsEvent.getPublicDailyStatus()';
+  }
+}
+
+/// @nodoc
+
+class GetPlatformStatus implements StatsEvent {
+  const GetPlatformStatus();
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType && other is GetPlatformStatus);
+  }
+
+  @override
+  int get hashCode => runtimeType.hashCode;
+
+  @override
+  String toString() {
+    return 'StatsEvent.getPlatformStatus()';
   }
 }
 

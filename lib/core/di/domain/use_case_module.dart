@@ -29,6 +29,7 @@ import 'package:ignix/domain/public/usecase/get_daily_status_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_home_pairs_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_notice_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_pair_profit_use_case.dart';
+import 'package:ignix/domain/public/usecase/get_platform_status_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_rank_account_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_rank_contest_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_rank_position_use_case.dart';
@@ -199,6 +200,8 @@ class UseCaseModule {
     getIt.registerFactory<GetTradeListUseCase>(() => GetTradeListUseCase(getIt<PublicRepository>()));
     getIt.registerFactory<GetPairProfitUseCase>(() => GetPairProfitUseCase(getIt<PublicRepository>()));
     getIt.registerFactory<GetDailyStatusUseCase>(() => GetDailyStatusUseCase(getIt<PublicRepository>()));
+    getIt.registerFactory<GetPlatformStatusUseCase>(() => GetPlatformStatusUseCase(getIt<PublicRepository>()));
+
     getIt.registerFactory<GetRankAccountUseCase>(() => GetRankAccountUseCase(getIt<PublicRepository>()));
     getIt.registerFactory<GetRankRebateUseCase>(() => GetRankRebateUseCase(getIt<PublicRepository>()));
     getIt.registerFactory<GetRankTradeUseCase>(() => GetRankTradeUseCase(getIt<PublicRepository>()));
