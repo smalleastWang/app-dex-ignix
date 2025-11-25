@@ -72,7 +72,7 @@ class _StatsScreenState extends State<StatsScreen> with TickerProviderStateMixin
         return BlocProvider(
           create: (_) => getIt<StatsBloc>()
             ..add(StatsEvent.getPublicPairProfitStats())
-            // ..add(StatsEvent.getAccountPairProfitStats())
+            ..add(StatsEvent.getAccountPairProfitStats())
             ..add(StatsEvent.getPlatformStatus()),
           child: BlocBuilder<StatsBloc, StatsState>(
             builder: (context, state) {

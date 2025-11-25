@@ -11,7 +11,6 @@ import 'package:ignix/domain/user/usecase/get_future_flag_use_case.dart';
 import 'package:ignix/domain/user/usecase/is_login_use_case.dart';
 import 'package:ignix/domain/user/usecase/set_future_flag_end_use_case.dart';
 import 'package:ignix/service/user_assets_service.dart';
-import 'package:ignix/ui/common/utils/string_utils.dart';
 import 'package:ignix/ui/quick_survey/dialog/quick_survey_dialog.dart';
 import 'package:ignix/ui/settings/bloc/account_event.dart';
 import 'package:ignix/ui/settings/bloc/account_state.dart';
