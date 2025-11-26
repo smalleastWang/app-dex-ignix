@@ -98,7 +98,7 @@
     <color name="btn_text_trade_clear_light">#FFFFFFFF</color>
 
     <color name="bg_trade_seek_bar_dark">#FF6740E9</color>
-    <color name="bg_trade_seek_bar_light">#FF0ABAB5</color>
+    <color name="bg_trade_seek_bar_light">#FF6740E9</color>
     <color name="trade_seek_bar_point_dark">#FFFFFFFF</color>
     <color name="trade_seek_bar_point_light">#FF313236</color>
     <color name="trade_seek_bar_point_text_dark">#FFA0A3A8</color>

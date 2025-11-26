@@ -94,19 +94,19 @@ class _StatsScreenState extends State<StatsScreen> with TickerProviderStateMixin
                                 children: [
                                   _buildItemChip(
                                     context.text.stats_total_trading_volume,
-                                    (state.platformStatus.totalTradingVolume?.toString())?.formattedOfUnitAt$ ?? "",
+                                    state.dailyStatus.totalSize?.formattedOfUnitAt$ ?? "",
                                   ),
                                   _buildItemChip(
                                     context.text.stats_total_traders,
-                                    (state.platformStatus.totalUsers?.toString())?.formattedOfUnit ?? "",
+                                    "${state.dailyStatus.totalTrader ?? ''}",
                                   ),
                                   _buildItemChip(
                                     context.text.stats_platform_total_fee_savings,
-                                    (state.platformStatus.savedFees?.toString())?.formattedOfUnitAt$ ?? "",
+                                    state.platformTotalFeeSaved.formattedOfUnitAt$,
                                   ),
                                   _buildItemChip(
                                     context.text.stats_my_total_fee_savings,
-                                    (state.platformStatus.userSavedFees?.toString())?.formattedOfUnitAt$ ?? "",
+                                    state.myTotalFeeSaved.formattedOfUnitAt$,
                                   ),
                                 ],
                               );

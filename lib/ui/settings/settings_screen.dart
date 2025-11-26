@@ -114,9 +114,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 //     height: 54.w,
                 //   ),
                 // ),
-                child: Assets.images_icons_ic_setting_face.image(
-                  width: 54.w,
-                  height: 54.w,
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(8.w),
+                  child: Assets.images_icons_ic_setting_face.image(
+                    width: 54.w,
+                    height: 54.w,
+                    fit: BoxFit.cover,
+                  ),
                 ),
               ),
               UiSizeBox.gapHorizontal(12.w),

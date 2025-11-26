@@ -146,8 +146,8 @@ class ColorName {
   /// Color: #FF6740E9
   static const Color bgTradeSeekBarDark = Color(0xFF6740E9);
 
-  /// Color: #FF0ABAB5
-  static const Color bgTradeSeekBarLight = Color(0xFF0ABAB5);
+  /// Color: #FF6740E9
+  static const Color bgTradeSeekBarLight = Color(0xFF6740E9);
 
   /// Color: #FF000000
   static const Color black = Color(0xFF000000);
