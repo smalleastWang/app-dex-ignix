@@ -6,7 +6,7 @@ part of 'user_api_service.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations,unused_element_parameter
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations
 
 class _UserApiService implements UserApiService {
   _UserApiService(this._dio, {this.baseUrl, this.errorLogger});
@@ -463,6 +463,48 @@ class _UserApiService implements UserApiService {
   }
 
   @override
+  Future<BaseResponse<ListResponse<InviteeListItemV3>>> getInviteeListV3({
+    int pageNum = 1,
+    int pageSize = 100,
+  }) async {
+    final _extra = <String, dynamic>{};
+    final queryParameters = <String, dynamic>{
+      r'page': pageNum,
+      r'page_size': pageSize,
+    };
+    final _headers = <String, dynamic>{};
+    const Map<String, dynamic>? _data = null;
+    final _options =
+        _setStreamType<BaseResponse<ListResponse<InviteeListItemV3>>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/account/rebate/invitees',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(
+            baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl),
+          ),
+    );
+    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
+    late BaseResponse<ListResponse<InviteeListItemV3>> _value;
+    try {
+      _value = BaseResponse<ListResponse<InviteeListItemV3>>.fromJson(
+        _result.data!,
+        (json) => ListResponse<InviteeListItemV3>.fromJson(
+          json as Map<String, dynamic>,
+          (json) => InviteeListItemV3.fromJson(json as Map<String, dynamic>),
+        ),
+      );
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options);
+      rethrow;
+    }
+    return _value;
+  }
+
+  @override
   Future<BaseResponse<ListResponse<RebateListItem>>> getRebateList({
     int pageNum = 1,
     int pageSize = 100,
@@ -502,6 +544,48 @@ class _UserApiService implements UserApiService {
   }
 
   @override
+  Future<BaseResponse<ListResponse<RebateListItemV3>>> getRebateListV3({
+    int pageNum = 1,
+    int pageSize = 100,
+  }) async {
+    final _extra = <String, dynamic>{};
+    final queryParameters = <String, dynamic>{
+      r'page': pageNum,
+      r'page_size': pageSize,
+    };
+    final _headers = <String, dynamic>{};
+    const Map<String, dynamic>? _data = null;
+    final _options =
+        _setStreamType<BaseResponse<ListResponse<RebateListItemV3>>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/account/rebate/split/history',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(
+            baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl),
+          ),
+    );
+    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
+    late BaseResponse<ListResponse<RebateListItemV3>> _value;
+    try {
+      _value = BaseResponse<ListResponse<RebateListItemV3>>.fromJson(
+        _result.data!,
+        (json) => ListResponse<RebateListItemV3>.fromJson(
+          json as Map<String, dynamic>,
+          (json) => RebateListItemV3.fromJson(json as Map<String, dynamic>),
+        ),
+      );
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options);
+      rethrow;
+    }
+    return _value;
+  }
+
+  @override
   Future<BaseResponse<RebateInfoItem>> getRebateInfo() async {
     final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
@@ -511,7 +595,7 @@ class _UserApiService implements UserApiService {
       Options(method: 'GET', headers: _headers, extra: _extra)
           .compose(
             _dio.options,
-            '/account/mrebate/info',
+            '/account/rebate/info',
             queryParameters: queryParameters,
             data: _data,
           )

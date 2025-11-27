@@ -15,8 +15,8 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$ReferralsState {
   RebateInfoItem get rebateInfo;
-  List<RebateListItem> get rebateList;
-  List<InviteeListItem> get inviteeList;
+  List<RebateListItemV3> get rebateList;
+  List<InviteeListItemV3> get inviteeList;
   bool get hasLoadingRebate;
   bool get hasLoadingInvitee;
   bool get hasLoadingSetReferralCode;
@@ -83,8 +83,8 @@ abstract mixin class $ReferralsStateCopyWith<$Res> {
   @useResult
   $Res call(
       {RebateInfoItem rebateInfo,
-      List<RebateListItem> rebateList,
-      List<InviteeListItem> inviteeList,
+      List<RebateListItemV3> rebateList,
+      List<InviteeListItemV3> inviteeList,
       bool hasLoadingRebate,
       bool hasLoadingInvitee,
       bool hasLoadingSetReferralCode,
@@ -124,11 +124,11 @@ class _$ReferralsStateCopyWithImpl<$Res>
       rebateList: null == rebateList
           ? _self.rebateList
           : rebateList // ignore: cast_nullable_to_non_nullable
-              as List<RebateListItem>,
+              as List<RebateListItemV3>,
       inviteeList: null == inviteeList
           ? _self.inviteeList
           : inviteeList // ignore: cast_nullable_to_non_nullable
-              as List<InviteeListItem>,
+              as List<InviteeListItemV3>,
       hasLoadingRebate: null == hasLoadingRebate
           ? _self.hasLoadingRebate
           : hasLoadingRebate // ignore: cast_nullable_to_non_nullable
@@ -258,8 +258,8 @@ extension ReferralsStatePatterns on ReferralsState {
   TResult maybeWhen<TResult extends Object?>(
     TResult Function(
             RebateInfoItem rebateInfo,
-            List<RebateListItem> rebateList,
-            List<InviteeListItem> inviteeList,
+            List<RebateListItemV3> rebateList,
+            List<InviteeListItemV3> inviteeList,
             bool hasLoadingRebate,
             bool hasLoadingInvitee,
             bool hasLoadingSetReferralCode,
@@ -302,8 +302,8 @@ extension ReferralsStatePatterns on ReferralsState {
   TResult when<TResult extends Object?>(
     TResult Function(
             RebateInfoItem rebateInfo,
-            List<RebateListItem> rebateList,
-            List<InviteeListItem> inviteeList,
+            List<RebateListItemV3> rebateList,
+            List<InviteeListItemV3> inviteeList,
             bool hasLoadingRebate,
             bool hasLoadingInvitee,
             bool hasLoadingSetReferralCode,
@@ -344,8 +344,8 @@ extension ReferralsStatePatterns on ReferralsState {
   TResult? whenOrNull<TResult extends Object?>(
     TResult? Function(
             RebateInfoItem rebateInfo,
-            List<RebateListItem> rebateList,
-            List<InviteeListItem> inviteeList,
+            List<RebateListItemV3> rebateList,
+            List<InviteeListItemV3> inviteeList,
             bool hasLoadingRebate,
             bool hasLoadingInvitee,
             bool hasLoadingSetReferralCode,
@@ -376,8 +376,8 @@ extension ReferralsStatePatterns on ReferralsState {
 class _ReferralsState implements ReferralsState {
   const _ReferralsState(
       {this.rebateInfo = const RebateInfoItem(),
-      final List<RebateListItem> rebateList = const [],
-      final List<InviteeListItem> inviteeList = const [],
+      final List<RebateListItemV3> rebateList = const [],
+      final List<InviteeListItemV3> inviteeList = const [],
       this.hasLoadingRebate = true,
       this.hasLoadingInvitee = true,
       this.hasLoadingSetReferralCode = false,
@@ -389,19 +389,19 @@ class _ReferralsState implements ReferralsState {
   @override
   @JsonKey()
   final RebateInfoItem rebateInfo;
-  final List<RebateListItem> _rebateList;
+  final List<RebateListItemV3> _rebateList;
   @override
   @JsonKey()
-  List<RebateListItem> get rebateList {
+  List<RebateListItemV3> get rebateList {
     if (_rebateList is EqualUnmodifiableListView) return _rebateList;
     // ignore: implicit_dynamic_type
     return EqualUnmodifiableListView(_rebateList);
   }
 
-  final List<InviteeListItem> _inviteeList;
+  final List<InviteeListItemV3> _inviteeList;
   @override
   @JsonKey()
-  List<InviteeListItem> get inviteeList {
+  List<InviteeListItemV3> get inviteeList {
     if (_inviteeList is EqualUnmodifiableListView) return _inviteeList;
     // ignore: implicit_dynamic_type
     return EqualUnmodifiableListView(_inviteeList);
@@ -484,8 +484,8 @@ abstract mixin class _$ReferralsStateCopyWith<$Res>
   @useResult
   $Res call(
       {RebateInfoItem rebateInfo,
-      List<RebateListItem> rebateList,
-      List<InviteeListItem> inviteeList,
+      List<RebateListItemV3> rebateList,
+      List<InviteeListItemV3> inviteeList,
       bool hasLoadingRebate,
       bool hasLoadingInvitee,
       bool hasLoadingSetReferralCode,
@@ -526,11 +526,11 @@ class __$ReferralsStateCopyWithImpl<$Res>
       rebateList: null == rebateList
           ? _self._rebateList
           : rebateList // ignore: cast_nullable_to_non_nullable
-              as List<RebateListItem>,
+              as List<RebateListItemV3>,
       inviteeList: null == inviteeList
           ? _self._inviteeList
           : inviteeList // ignore: cast_nullable_to_non_nullable
-              as List<InviteeListItem>,
+              as List<InviteeListItemV3>,
       hasLoadingRebate: null == hasLoadingRebate
           ? _self.hasLoadingRebate
           : hasLoadingRebate // ignore: cast_nullable_to_non_nullable

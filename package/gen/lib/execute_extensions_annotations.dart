@@ -1,0 +1,3 @@
+class GenerateExecuteExtensions {
+  const GenerateExecuteExtensions();
+}

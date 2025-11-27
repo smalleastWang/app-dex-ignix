@@ -20,11 +20,11 @@ mixin _$AccountInfo {
   @JsonKey(name: 'agr_state')
   bool? get agrState;
   @JsonKey(name: 'email')
-  String? get email;
-  @JsonKey(name: 'referral_code')
-  String? get referralCode;
+  String? get email; // @JsonKey(name: 'referral_code') String? referralCode,
   @JsonKey(name: 'sign_up_type')
-  String? get signUpType; // @JsonKey(name: 'user_name') String? userName,
+  String? get signUpType;
+  @JsonKey(name: 'invite_code')
+  String? get inviteCode; // @JsonKey(name: 'user_name') String? userName,
   @JsonKey(name: 'register_type')
   String? get registerType;
   @JsonKey(name: 'can_survey')
@@ -53,10 +53,10 @@ mixin _$AccountInfo {
             (identical(other.agrState, agrState) ||
                 other.agrState == agrState) &&
             (identical(other.email, email) || other.email == email) &&
-            (identical(other.referralCode, referralCode) ||
-                other.referralCode == referralCode) &&
             (identical(other.signUpType, signUpType) ||
                 other.signUpType == signUpType) &&
+            (identical(other.inviteCode, inviteCode) ||
+                other.inviteCode == inviteCode) &&
             (identical(other.registerType, registerType) ||
                 other.registerType == registerType) &&
             (identical(other.canSurvey, canSurvey) ||
@@ -70,11 +70,11 @@ mixin _$AccountInfo {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(runtimeType, address, agrState, email,
-      referralCode, signUpType, registerType, canSurvey, nickname, thirdParty);
+      signUpType, inviteCode, registerType, canSurvey, nickname, thirdParty);
 
   @override
   String toString() {
-    return 'AccountInfo(address: $address, agrState: $agrState, email: $email, referralCode: $referralCode, signUpType: $signUpType, registerType: $registerType, canSurvey: $canSurvey, nickname: $nickname, thirdParty: $thirdParty)';
+    return 'AccountInfo(address: $address, agrState: $agrState, email: $email, signUpType: $signUpType, inviteCode: $inviteCode, registerType: $registerType, canSurvey: $canSurvey, nickname: $nickname, thirdParty: $thirdParty)';
   }
 }
 
@@ -88,8 +88,8 @@ abstract mixin class $AccountInfoCopyWith<$Res> {
       {@JsonKey(name: 'address') String? address,
       @JsonKey(name: 'agr_state') bool? agrState,
       @JsonKey(name: 'email') String? email,
-      @JsonKey(name: 'referral_code') String? referralCode,
       @JsonKey(name: 'sign_up_type') String? signUpType,
+      @JsonKey(name: 'invite_code') String? inviteCode,
       @JsonKey(name: 'register_type') String? registerType,
       @JsonKey(name: 'can_survey') bool? canSurvey,
       @JsonKey(name: 'nickname') String? nickname,
@@ -113,8 +113,8 @@ class _$AccountInfoCopyWithImpl<$Res> implements $AccountInfoCopyWith<$Res> {
     Object? address = freezed,
     Object? agrState = freezed,
     Object? email = freezed,
-    Object? referralCode = freezed,
     Object? signUpType = freezed,
+    Object? inviteCode = freezed,
     Object? registerType = freezed,
     Object? canSurvey = freezed,
     Object? nickname = freezed,
@@ -133,13 +133,13 @@ class _$AccountInfoCopyWithImpl<$Res> implements $AccountInfoCopyWith<$Res> {
           ? _self.email
           : email // ignore: cast_nullable_to_non_nullable
               as String?,
-      referralCode: freezed == referralCode
-          ? _self.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
       signUpType: freezed == signUpType
           ? _self.signUpType
           : signUpType // ignore: cast_nullable_to_non_nullable
+              as String?,
+      inviteCode: freezed == inviteCode
+          ? _self.inviteCode
+          : inviteCode // ignore: cast_nullable_to_non_nullable
               as String?,
       registerType: freezed == registerType
           ? _self.registerType
@@ -272,8 +272,8 @@ extension AccountInfoPatterns on AccountInfo {
             @JsonKey(name: 'address') String? address,
             @JsonKey(name: 'agr_state') bool? agrState,
             @JsonKey(name: 'email') String? email,
-            @JsonKey(name: 'referral_code') String? referralCode,
             @JsonKey(name: 'sign_up_type') String? signUpType,
+            @JsonKey(name: 'invite_code') String? inviteCode,
             @JsonKey(name: 'register_type') String? registerType,
             @JsonKey(name: 'can_survey') bool? canSurvey,
             @JsonKey(name: 'nickname') String? nickname,
@@ -288,8 +288,8 @@ extension AccountInfoPatterns on AccountInfo {
             _that.address,
             _that.agrState,
             _that.email,
-            _that.referralCode,
             _that.signUpType,
+            _that.inviteCode,
             _that.registerType,
             _that.canSurvey,
             _that.nickname,
@@ -318,8 +318,8 @@ extension AccountInfoPatterns on AccountInfo {
             @JsonKey(name: 'address') String? address,
             @JsonKey(name: 'agr_state') bool? agrState,
             @JsonKey(name: 'email') String? email,
-            @JsonKey(name: 'referral_code') String? referralCode,
             @JsonKey(name: 'sign_up_type') String? signUpType,
+            @JsonKey(name: 'invite_code') String? inviteCode,
             @JsonKey(name: 'register_type') String? registerType,
             @JsonKey(name: 'can_survey') bool? canSurvey,
             @JsonKey(name: 'nickname') String? nickname,
@@ -333,8 +333,8 @@ extension AccountInfoPatterns on AccountInfo {
             _that.address,
             _that.agrState,
             _that.email,
-            _that.referralCode,
             _that.signUpType,
+            _that.inviteCode,
             _that.registerType,
             _that.canSurvey,
             _that.nickname,
@@ -362,8 +362,8 @@ extension AccountInfoPatterns on AccountInfo {
             @JsonKey(name: 'address') String? address,
             @JsonKey(name: 'agr_state') bool? agrState,
             @JsonKey(name: 'email') String? email,
-            @JsonKey(name: 'referral_code') String? referralCode,
             @JsonKey(name: 'sign_up_type') String? signUpType,
+            @JsonKey(name: 'invite_code') String? inviteCode,
             @JsonKey(name: 'register_type') String? registerType,
             @JsonKey(name: 'can_survey') bool? canSurvey,
             @JsonKey(name: 'nickname') String? nickname,
@@ -377,8 +377,8 @@ extension AccountInfoPatterns on AccountInfo {
             _that.address,
             _that.agrState,
             _that.email,
-            _that.referralCode,
             _that.signUpType,
+            _that.inviteCode,
             _that.registerType,
             _that.canSurvey,
             _that.nickname,
@@ -396,8 +396,8 @@ class _AccountInfo implements AccountInfo {
       {@JsonKey(name: 'address') this.address,
       @JsonKey(name: 'agr_state') this.agrState,
       @JsonKey(name: 'email') this.email,
-      @JsonKey(name: 'referral_code') this.referralCode,
       @JsonKey(name: 'sign_up_type') this.signUpType,
+      @JsonKey(name: 'invite_code') this.inviteCode,
       @JsonKey(name: 'register_type') this.registerType,
       @JsonKey(name: 'can_survey') this.canSurvey,
       @JsonKey(name: 'nickname') this.nickname,
@@ -415,12 +415,13 @@ class _AccountInfo implements AccountInfo {
   @override
   @JsonKey(name: 'email')
   final String? email;
-  @override
-  @JsonKey(name: 'referral_code')
-  final String? referralCode;
+// @JsonKey(name: 'referral_code') String? referralCode,
   @override
   @JsonKey(name: 'sign_up_type')
   final String? signUpType;
+  @override
+  @JsonKey(name: 'invite_code')
+  final String? inviteCode;
 // @JsonKey(name: 'user_name') String? userName,
   @override
   @JsonKey(name: 'register_type')
@@ -459,10 +460,10 @@ class _AccountInfo implements AccountInfo {
             (identical(other.agrState, agrState) ||
                 other.agrState == agrState) &&
             (identical(other.email, email) || other.email == email) &&
-            (identical(other.referralCode, referralCode) ||
-                other.referralCode == referralCode) &&
             (identical(other.signUpType, signUpType) ||
                 other.signUpType == signUpType) &&
+            (identical(other.inviteCode, inviteCode) ||
+                other.inviteCode == inviteCode) &&
             (identical(other.registerType, registerType) ||
                 other.registerType == registerType) &&
             (identical(other.canSurvey, canSurvey) ||
@@ -476,11 +477,11 @@ class _AccountInfo implements AccountInfo {
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(runtimeType, address, agrState, email,
-      referralCode, signUpType, registerType, canSurvey, nickname, thirdParty);
+      signUpType, inviteCode, registerType, canSurvey, nickname, thirdParty);
 
   @override
   String toString() {
-    return 'AccountInfo(address: $address, agrState: $agrState, email: $email, referralCode: $referralCode, signUpType: $signUpType, registerType: $registerType, canSurvey: $canSurvey, nickname: $nickname, thirdParty: $thirdParty)';
+    return 'AccountInfo(address: $address, agrState: $agrState, email: $email, signUpType: $signUpType, inviteCode: $inviteCode, registerType: $registerType, canSurvey: $canSurvey, nickname: $nickname, thirdParty: $thirdParty)';
   }
 }
 
@@ -496,8 +497,8 @@ abstract mixin class _$AccountInfoCopyWith<$Res>
       {@JsonKey(name: 'address') String? address,
       @JsonKey(name: 'agr_state') bool? agrState,
       @JsonKey(name: 'email') String? email,
-      @JsonKey(name: 'referral_code') String? referralCode,
       @JsonKey(name: 'sign_up_type') String? signUpType,
+      @JsonKey(name: 'invite_code') String? inviteCode,
       @JsonKey(name: 'register_type') String? registerType,
       @JsonKey(name: 'can_survey') bool? canSurvey,
       @JsonKey(name: 'nickname') String? nickname,
@@ -522,8 +523,8 @@ class __$AccountInfoCopyWithImpl<$Res> implements _$AccountInfoCopyWith<$Res> {
     Object? address = freezed,
     Object? agrState = freezed,
     Object? email = freezed,
-    Object? referralCode = freezed,
     Object? signUpType = freezed,
+    Object? inviteCode = freezed,
     Object? registerType = freezed,
     Object? canSurvey = freezed,
     Object? nickname = freezed,
@@ -542,13 +543,13 @@ class __$AccountInfoCopyWithImpl<$Res> implements _$AccountInfoCopyWith<$Res> {
           ? _self.email
           : email // ignore: cast_nullable_to_non_nullable
               as String?,
-      referralCode: freezed == referralCode
-          ? _self.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
       signUpType: freezed == signUpType
           ? _self.signUpType
           : signUpType // ignore: cast_nullable_to_non_nullable
+              as String?,
+      inviteCode: freezed == inviteCode
+          ? _self.inviteCode
+          : inviteCode // ignore: cast_nullable_to_non_nullable
               as String?,
       registerType: freezed == registerType
           ? _self.registerType

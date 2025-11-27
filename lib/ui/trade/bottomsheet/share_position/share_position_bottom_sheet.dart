@@ -108,7 +108,7 @@ class _SharePositionBottomSheetState extends State<SharePositionBottomSheet> {
 
   @override
   Widget build(BuildContext context) {
-    final referralCode = context.read<AccountBloc>().state.accountInfo.referralCode;
+    final inviteCode = context.read<AccountBloc>().state.accountInfo.inviteCode;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -284,7 +284,7 @@ class _SharePositionBottomSheetState extends State<SharePositionBottomSheet> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            "${context.text.trade_share_position_referral_code} $referralCode"
+                            "${context.text.trade_share_position_referral_code} $inviteCode"
                                 .toText(ColorName.black, 16.sp, fontWeight: FontWeight.w500),
                             RichText(
                               text: TextSpan(
@@ -312,7 +312,7 @@ class _SharePositionBottomSheetState extends State<SharePositionBottomSheet> {
                         padding: EdgeInsets.zero,
                         version: QrVersions.auto,
                         backgroundColor: Colors.white,
-                        data: "${Env.webSurfUrl}?r=$referralCode",
+                        data: "${Env.webSurfUrl}?r=$inviteCode",
                         size: 60.w,
                         errorCorrectionLevel: QrErrorCorrectLevel.H,
                       ),

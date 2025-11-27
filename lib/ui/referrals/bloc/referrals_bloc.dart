@@ -8,6 +8,8 @@ import 'package:ignix/domain/user/usecase/get_invitee_list_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_rebate_info_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_rebate_list_use_case.dart';
 import 'package:ignix/domain/user/usecase/set_referral_code_use_case.dart';
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/ui/settings/bloc/account_bloc.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -22,7 +24,8 @@ class ReferralsBloc extends Bloc<ReferralsEvent, ReferralsState> {
   final GetInviteeListUseCase _getInviteeListUseCase;
   final SetReferralCodeUseCase _setReferralCodeUseCase;
 
-  ReferralsBloc(this._getRebateInfoUseCase,
+  ReferralsBloc(
+      this._getRebateInfoUseCase,
       this._getRebateListUseCase,
       this._getInviteeListUseCase,
       this._setReferralCodeUseCase,) : super(ReferralsState()) {
@@ -30,7 +33,6 @@ class ReferralsBloc extends Bloc<ReferralsEvent, ReferralsState> {
     on<GetInviteeList>(_onGetInviteeList);
     on<GetRebateHistory>(_onGetRebateHistory);
     on<OpenReferralsManagementDashboardWeb>(_onLaunchUrl);
-
     on<InitialReferralCode>(_onInitialReferralCode);
     on<ValidateReferralCode>(_onValidateReferralCode);
     on<SetReferralCode>(_onSetReferralCode);
@@ -84,8 +86,9 @@ class ReferralsBloc extends Bloc<ReferralsEvent, ReferralsState> {
 
   Future<void> _onSetReferralCode(SetReferralCode event, Emitter<ReferralsState> emit) async {
     emit(state.copyWith(hasLoadingSetReferralCode: true));
+    final accountId = getIt<AccountBloc>().state.accountInfo.thirdParty?.accountId;
     SetReferralCodeRequest params = SetReferralCodeRequest(
-      accountId: state.rebateInfo.accountId,
+      accountId: accountId,
       referralCode: event.code,
     );
     final rebateList = await _setReferralCodeUseCase.call(params: params);
@@ -106,4 +109,5 @@ class ReferralsBloc extends Bloc<ReferralsEvent, ReferralsState> {
       throw Exception('Could not launch $url');
     }
   }
+
 }

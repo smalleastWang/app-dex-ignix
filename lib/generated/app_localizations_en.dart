@@ -661,7 +661,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get referrals_total_rebates => 'Total Rebates (\$)';
 
   @override
-  String get referrals_traders_referred => 'Traders Referred';
+  String get referrals_my_rebates => 'My Rebates  (\$)';
+
+  @override
+  String get referrals_today_rebates => 'Today Rebates (\$)';
+
+  @override
+  String get referrals_direct_indirect => 'Direct Referral/Indirect Referral';
 
   @override
   String get referrals_profit_share_referral_rete =>
@@ -674,13 +680,28 @@ class AppLocalizationsEn extends AppLocalizations {
   String get referrals_referral_rete => 'Referral Rate';
 
   @override
-  String get referrals_total_flat_fee => 'Total Flat Fee (\$)';
+  String get referrals_rebates_type => 'Rebates Type';
+
+  @override
+  String get referrals_trading_volume => 'Trading volume (\$)';
+
+  @override
+  String get referrals_fixed_fee => 'Fixed fee (\$)';
+
+  @override
+  String get referrals_profit_sharing => 'Profit Sharing (\$)';
+
+  @override
+  String get referrals_earn_points => 'Earn points';
+
+  @override
+  String get referrals_total_flat_fee => 'Fixed commission rebate (\$)';
 
   @override
   String get referrals_total_profit_share => 'Total Profit Share (\$)';
 
   @override
-  String get referrals_total_winnings => 'Total Winnings (\$)';
+  String get referrals_total_winnings => 'Profit sharing and rebates (\$)';
 
   @override
   String get referrals_invitee_list => 'Invitees List';

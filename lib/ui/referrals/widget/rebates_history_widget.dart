@@ -1,5 +1,6 @@
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/domain/user/entities/rebate_list_item.dart';
+import 'package:ignix/domain/user/entities/rebate_list_item_v3.dart';
 import 'package:ignix/ui/common/shared/ui_data_table.dart';
 import 'package:ignix/ui/common/shared/ui_loading.dart';
 import 'package:flutter/material.dart';
@@ -31,7 +32,7 @@ class _RebatesHistory extends State<RebatesHistoryWidget> with TickerProviderSta
         builder: (context, hasLoadingRebate) {
           return hasLoadingRebate
               ? UiLoadingWidget(isFont: true)
-              : BlocSelector<ReferralsBloc, ReferralsState, List<RebateListItem>>(
+              : BlocSelector<ReferralsBloc, ReferralsState, List<RebateListItemV3>>(
                   selector: (state) => state.rebateList,
                   builder: (context, rows) {
                     return UiDataTable.dataTable2(

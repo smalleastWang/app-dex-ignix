@@ -1,0 +1,7 @@
+builders:
+  execute_extensions:
+    import: "package:gen/builder.dart"
+    builder_factories: ["executeExtensions"]
+    build_extensions: {".dart": [".exec.g.dart"]}
+    auto_apply: dependents
+    build_to: source

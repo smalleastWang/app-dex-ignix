@@ -651,7 +651,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get referrals_total_rebates => '总返佣 (\$)';
 
   @override
-  String get referrals_traders_referred => '被推荐交易者';
+  String get referrals_my_rebates => '我的返佣 (\$)';
+
+  @override
+  String get referrals_today_rebates => '今日返佣 (\$)';
+
+  @override
+  String get referrals_direct_indirect => '直接推荐/间接推荐';
 
   @override
   String get referrals_profit_share_referral_rete => '盈利分成返佣比例';
@@ -663,13 +669,28 @@ class AppLocalizationsZh extends AppLocalizations {
   String get referrals_referral_rete => '推荐费率';
 
   @override
-  String get referrals_total_flat_fee => '固定手续费总额 (\$)';
+  String get referrals_rebates_type => '返佣类型';
+
+  @override
+  String get referrals_trading_volume => '交易量 (\$)';
+
+  @override
+  String get referrals_fixed_fee => '固定手续费 (\$)';
+
+  @override
+  String get referrals_profit_sharing => '盈利分成 (\$)';
+
+  @override
+  String get referrals_earn_points => '获得积分';
+
+  @override
+  String get referrals_total_flat_fee => '固定手续费返佣 (\$)';
 
   @override
   String get referrals_total_profit_share => '总盈利分成 (\$)';
 
   @override
-  String get referrals_total_winnings => '总盈利 (\$)';
+  String get referrals_total_winnings => '盈利分成返佣 (\$)';
 
   @override
   String get referrals_invitee_list => '被邀请人列表';

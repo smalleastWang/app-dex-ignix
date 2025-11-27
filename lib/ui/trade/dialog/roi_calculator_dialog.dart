@@ -73,7 +73,7 @@ class RoiCalculatorDialog extends StatelessWidget {
                             ..onTap = () {
                               final isDarkBrightness = context.read<ThemeBloc>().state.isDarkBrightness;
                               final url =
-                                  "${Env.calculatorUrl}$symbolName$coinName/?l=${context.read<LanguageBloc>().state.languageCode}&colorMode=${isDarkBrightness ? "dark" : "light"}";
+                                  "${Env.calculatorUrl}?type=$symbolName$coinName&l=${context.read<LanguageBloc>().state.languageCode}&colorMode=${isDarkBrightness ? "dark" : "light"}";
                               WebviewScreenRoute(uri: Uri.parse(url)).push(context);
                               Navigator.of(context).pop();
                             },

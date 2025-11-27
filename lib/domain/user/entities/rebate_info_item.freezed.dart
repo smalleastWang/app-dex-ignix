@@ -14,48 +14,68 @@ T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$RebateInfoItem {
-  @JsonKey(name: 'account_id')
-  String? get accountId;
-  @JsonKey(name: 'referral_code')
-  String? get referralCode;
-  @JsonKey(name: 'referrer_id')
-  String? get referrerId;
-  @JsonKey(name: 'rebate_agent_level')
-  int? get rebateAgentLevel;
-  @JsonKey(name: 'rebate_agent_0')
-  bool? get rebateAgent0;
-  @JsonKey(name: 'traders_referred')
-  int? get tradersReferred;
-  @JsonKey(name: 'my_teams')
-  int? get myTeams;
-  @JsonKey(name: 'total_earning')
-  String? get totalEarning;
-  @JsonKey(name: 'my_pool_tvl')
-  String? get myPoolTvl;
-  @JsonKey(name: 'split_rate')
-  String? get splitRate;
-  @JsonKey(name: 'split_amount')
-  String? get splitAmount;
-  @JsonKey(name: 'rebate_rate_flat')
-  String? get rebateRateFlat;
-  @JsonKey(name: 'rebate_rate_share')
-  String? get rebateRateShare;
-  @JsonKey(name: 'total_deposit')
-  String? get totalDeposit;
-  @JsonKey(name: 'total_flat_fee')
-  String? get totalFlatFee;
-  @JsonKey(name: 'total_volume_flat')
-  String? get totalVolumeFlat;
-  @JsonKey(name: 'total_volume_share')
-  String? get totalVolumeShare;
-  @JsonKey(name: 'total_profit_share')
-  String? get totalProfitShare;
-  @JsonKey(name: 'total_rebate_flat')
-  String? get totalRebateFlat;
-  @JsonKey(name: 'total_rebate_share')
-  String? get totalRebateShare;
-  @JsonKey(name: 'referral_data')
-  ReferralData? get referralData;
+// {
+//   "user_id": 134,
+//   "nickname": "IGNIX_134",
+//   "invite_code": "",
+//   "inviter_id": "",
+//   "total_rebate": 0,
+//   "today_rebate": 0,
+//   "interval_invited": 0,
+//   "invited_traders": 0,
+//   "profit_sharing": 30,
+//   "fixed_rebate_rate": 30,
+//   "total_profit": 0,
+//   "total_fee": 0,
+//   "rebate_level": "V1",
+//   "invite_url": "",
+//   "invite_qr_code": "",
+//   "total_income": 200,
+//   "withdrawable_amount": 200,
+//   "total_points": 200,
+//   "point_balance": 200,
+//   "today_points": 0
+// }
+  @JsonKey(name: 'user_id')
+  int? get userId;
+  @JsonKey(name: 'nickname')
+  String? get nickname;
+  @JsonKey(name: 'invite_code')
+  String? get inviteCode;
+  @JsonKey(name: 'inviter_id')
+  String? get inviterId;
+  @JsonKey(name: 'total_rebate')
+  num? get totalRebate;
+  @JsonKey(name: 'today_rebate')
+  num? get todayRebate;
+  @JsonKey(name: 'interval_invited')
+  num? get intervalInvited;
+  @JsonKey(name: 'invited_traders')
+  num? get invitedTraders;
+  @JsonKey(name: 'profit_sharing')
+  num? get profitSharing;
+  @JsonKey(name: 'fixed_rebate_rate')
+  num? get fixedRebateRate;
+  @JsonKey(name: 'total_profit')
+  num? get totalProfit;
+  @JsonKey(name: 'total_fee')
+  num? get totalFee;
+  @JsonKey(name: 'rebate_level')
+  String? get rebateLevel;
+  @JsonKey(name: 'invite_url')
+  String? get inviteUrl;
+  @JsonKey(name: 'invite_qr_code')
+  String? get inviteQrCode;
+  @JsonKey(name: 'total_income')
+  num? get totalIncome;
+  @JsonKey(name: 'withdrawable_amount')
+  num? get withdrawableAmount;
+  @JsonKey(name: 'total_points')
+  num? get totalPoints;
+  @JsonKey(name: 'point_balance')
+  num? get pointBalance;
+  @JsonKey(name: 'today_points')
+  num? get todayPoints;
 
   /// Create a copy of RebateInfoItem
   /// with the given fields replaced by the non-null parameter values.
@@ -73,79 +93,76 @@ mixin _$RebateInfoItem {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is RebateInfoItem &&
-            (identical(other.accountId, accountId) ||
-                other.accountId == accountId) &&
-            (identical(other.referralCode, referralCode) ||
-                other.referralCode == referralCode) &&
-            (identical(other.referrerId, referrerId) ||
-                other.referrerId == referrerId) &&
-            (identical(other.rebateAgentLevel, rebateAgentLevel) ||
-                other.rebateAgentLevel == rebateAgentLevel) &&
-            (identical(other.rebateAgent0, rebateAgent0) ||
-                other.rebateAgent0 == rebateAgent0) &&
-            (identical(other.tradersReferred, tradersReferred) ||
-                other.tradersReferred == tradersReferred) &&
-            (identical(other.myTeams, myTeams) || other.myTeams == myTeams) &&
-            (identical(other.totalEarning, totalEarning) ||
-                other.totalEarning == totalEarning) &&
-            (identical(other.myPoolTvl, myPoolTvl) ||
-                other.myPoolTvl == myPoolTvl) &&
-            (identical(other.splitRate, splitRate) ||
-                other.splitRate == splitRate) &&
-            (identical(other.splitAmount, splitAmount) ||
-                other.splitAmount == splitAmount) &&
-            (identical(other.rebateRateFlat, rebateRateFlat) ||
-                other.rebateRateFlat == rebateRateFlat) &&
-            (identical(other.rebateRateShare, rebateRateShare) ||
-                other.rebateRateShare == rebateRateShare) &&
-            (identical(other.totalDeposit, totalDeposit) ||
-                other.totalDeposit == totalDeposit) &&
-            (identical(other.totalFlatFee, totalFlatFee) ||
-                other.totalFlatFee == totalFlatFee) &&
-            (identical(other.totalVolumeFlat, totalVolumeFlat) ||
-                other.totalVolumeFlat == totalVolumeFlat) &&
-            (identical(other.totalVolumeShare, totalVolumeShare) ||
-                other.totalVolumeShare == totalVolumeShare) &&
-            (identical(other.totalProfitShare, totalProfitShare) ||
-                other.totalProfitShare == totalProfitShare) &&
-            (identical(other.totalRebateFlat, totalRebateFlat) ||
-                other.totalRebateFlat == totalRebateFlat) &&
-            (identical(other.totalRebateShare, totalRebateShare) ||
-                other.totalRebateShare == totalRebateShare) &&
-            (identical(other.referralData, referralData) ||
-                other.referralData == referralData));
+            (identical(other.userId, userId) || other.userId == userId) &&
+            (identical(other.nickname, nickname) ||
+                other.nickname == nickname) &&
+            (identical(other.inviteCode, inviteCode) ||
+                other.inviteCode == inviteCode) &&
+            (identical(other.inviterId, inviterId) ||
+                other.inviterId == inviterId) &&
+            (identical(other.totalRebate, totalRebate) ||
+                other.totalRebate == totalRebate) &&
+            (identical(other.todayRebate, todayRebate) ||
+                other.todayRebate == todayRebate) &&
+            (identical(other.intervalInvited, intervalInvited) ||
+                other.intervalInvited == intervalInvited) &&
+            (identical(other.invitedTraders, invitedTraders) ||
+                other.invitedTraders == invitedTraders) &&
+            (identical(other.profitSharing, profitSharing) ||
+                other.profitSharing == profitSharing) &&
+            (identical(other.fixedRebateRate, fixedRebateRate) ||
+                other.fixedRebateRate == fixedRebateRate) &&
+            (identical(other.totalProfit, totalProfit) ||
+                other.totalProfit == totalProfit) &&
+            (identical(other.totalFee, totalFee) ||
+                other.totalFee == totalFee) &&
+            (identical(other.rebateLevel, rebateLevel) ||
+                other.rebateLevel == rebateLevel) &&
+            (identical(other.inviteUrl, inviteUrl) ||
+                other.inviteUrl == inviteUrl) &&
+            (identical(other.inviteQrCode, inviteQrCode) ||
+                other.inviteQrCode == inviteQrCode) &&
+            (identical(other.totalIncome, totalIncome) ||
+                other.totalIncome == totalIncome) &&
+            (identical(other.withdrawableAmount, withdrawableAmount) ||
+                other.withdrawableAmount == withdrawableAmount) &&
+            (identical(other.totalPoints, totalPoints) ||
+                other.totalPoints == totalPoints) &&
+            (identical(other.pointBalance, pointBalance) ||
+                other.pointBalance == pointBalance) &&
+            (identical(other.todayPoints, todayPoints) ||
+                other.todayPoints == todayPoints));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
-        accountId,
-        referralCode,
-        referrerId,
-        rebateAgentLevel,
-        rebateAgent0,
-        tradersReferred,
-        myTeams,
-        totalEarning,
-        myPoolTvl,
-        splitRate,
-        splitAmount,
-        rebateRateFlat,
-        rebateRateShare,
-        totalDeposit,
-        totalFlatFee,
-        totalVolumeFlat,
-        totalVolumeShare,
-        totalProfitShare,
-        totalRebateFlat,
-        totalRebateShare,
-        referralData
+        userId,
+        nickname,
+        inviteCode,
+        inviterId,
+        totalRebate,
+        todayRebate,
+        intervalInvited,
+        invitedTraders,
+        profitSharing,
+        fixedRebateRate,
+        totalProfit,
+        totalFee,
+        rebateLevel,
+        inviteUrl,
+        inviteQrCode,
+        totalIncome,
+        withdrawableAmount,
+        totalPoints,
+        pointBalance,
+        todayPoints
       ]);
 
   @override
   String toString() {
-    return 'RebateInfoItem(accountId: $accountId, referralCode: $referralCode, referrerId: $referrerId, rebateAgentLevel: $rebateAgentLevel, rebateAgent0: $rebateAgent0, tradersReferred: $tradersReferred, myTeams: $myTeams, totalEarning: $totalEarning, myPoolTvl: $myPoolTvl, splitRate: $splitRate, splitAmount: $splitAmount, rebateRateFlat: $rebateRateFlat, rebateRateShare: $rebateRateShare, totalDeposit: $totalDeposit, totalFlatFee: $totalFlatFee, totalVolumeFlat: $totalVolumeFlat, totalVolumeShare: $totalVolumeShare, totalProfitShare: $totalProfitShare, totalRebateFlat: $totalRebateFlat, totalRebateShare: $totalRebateShare, referralData: $referralData)';
+    return 'RebateInfoItem(userId: $userId, nickname: $nickname, inviteCode: $inviteCode, inviterId: $inviterId, totalRebate: $totalRebate, todayRebate: $todayRebate, intervalInvited: $intervalInvited, invitedTraders: $invitedTraders, profitSharing: $profitSharing, fixedRebateRate: $fixedRebateRate, totalProfit: $totalProfit, totalFee: $totalFee, rebateLevel: $rebateLevel, inviteUrl: $inviteUrl, inviteQrCode: $inviteQrCode, totalIncome: $totalIncome, withdrawableAmount: $withdrawableAmount, totalPoints: $totalPoints, pointBalance: $pointBalance, todayPoints: $todayPoints)';
   }
 }
 
@@ -156,29 +173,26 @@ abstract mixin class $RebateInfoItemCopyWith<$Res> {
       _$RebateInfoItemCopyWithImpl;
   @useResult
   $Res call(
-      {@JsonKey(name: 'account_id') String? accountId,
-      @JsonKey(name: 'referral_code') String? referralCode,
-      @JsonKey(name: 'referrer_id') String? referrerId,
-      @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
-      @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
-      @JsonKey(name: 'traders_referred') int? tradersReferred,
-      @JsonKey(name: 'my_teams') int? myTeams,
-      @JsonKey(name: 'total_earning') String? totalEarning,
-      @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
-      @JsonKey(name: 'split_rate') String? splitRate,
-      @JsonKey(name: 'split_amount') String? splitAmount,
-      @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-      @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-      @JsonKey(name: 'total_deposit') String? totalDeposit,
-      @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-      @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-      @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-      @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-      @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-      @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
-      @JsonKey(name: 'referral_data') ReferralData? referralData});
-
-  $ReferralDataCopyWith<$Res>? get referralData;
+      {@JsonKey(name: 'user_id') int? userId,
+      @JsonKey(name: 'nickname') String? nickname,
+      @JsonKey(name: 'invite_code') String? inviteCode,
+      @JsonKey(name: 'inviter_id') String? inviterId,
+      @JsonKey(name: 'total_rebate') num? totalRebate,
+      @JsonKey(name: 'today_rebate') num? todayRebate,
+      @JsonKey(name: 'interval_invited') num? intervalInvited,
+      @JsonKey(name: 'invited_traders') num? invitedTraders,
+      @JsonKey(name: 'profit_sharing') num? profitSharing,
+      @JsonKey(name: 'fixed_rebate_rate') num? fixedRebateRate,
+      @JsonKey(name: 'total_profit') num? totalProfit,
+      @JsonKey(name: 'total_fee') num? totalFee,
+      @JsonKey(name: 'rebate_level') String? rebateLevel,
+      @JsonKey(name: 'invite_url') String? inviteUrl,
+      @JsonKey(name: 'invite_qr_code') String? inviteQrCode,
+      @JsonKey(name: 'total_income') num? totalIncome,
+      @JsonKey(name: 'withdrawable_amount') num? withdrawableAmount,
+      @JsonKey(name: 'total_points') num? totalPoints,
+      @JsonKey(name: 'point_balance') num? pointBalance,
+      @JsonKey(name: 'today_points') num? todayPoints});
 }
 
 /// @nodoc
@@ -194,128 +208,109 @@ class _$RebateInfoItemCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? accountId = freezed,
-    Object? referralCode = freezed,
-    Object? referrerId = freezed,
-    Object? rebateAgentLevel = freezed,
-    Object? rebateAgent0 = freezed,
-    Object? tradersReferred = freezed,
-    Object? myTeams = freezed,
-    Object? totalEarning = freezed,
-    Object? myPoolTvl = freezed,
-    Object? splitRate = freezed,
-    Object? splitAmount = freezed,
-    Object? rebateRateFlat = freezed,
-    Object? rebateRateShare = freezed,
-    Object? totalDeposit = freezed,
-    Object? totalFlatFee = freezed,
-    Object? totalVolumeFlat = freezed,
-    Object? totalVolumeShare = freezed,
-    Object? totalProfitShare = freezed,
-    Object? totalRebateFlat = freezed,
-    Object? totalRebateShare = freezed,
-    Object? referralData = freezed,
+    Object? userId = freezed,
+    Object? nickname = freezed,
+    Object? inviteCode = freezed,
+    Object? inviterId = freezed,
+    Object? totalRebate = freezed,
+    Object? todayRebate = freezed,
+    Object? intervalInvited = freezed,
+    Object? invitedTraders = freezed,
+    Object? profitSharing = freezed,
+    Object? fixedRebateRate = freezed,
+    Object? totalProfit = freezed,
+    Object? totalFee = freezed,
+    Object? rebateLevel = freezed,
+    Object? inviteUrl = freezed,
+    Object? inviteQrCode = freezed,
+    Object? totalIncome = freezed,
+    Object? withdrawableAmount = freezed,
+    Object? totalPoints = freezed,
+    Object? pointBalance = freezed,
+    Object? todayPoints = freezed,
   }) {
     return _then(_self.copyWith(
-      accountId: freezed == accountId
-          ? _self.accountId
-          : accountId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralCode: freezed == referralCode
-          ? _self.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referrerId: freezed == referrerId
-          ? _self.referrerId
-          : referrerId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      rebateAgentLevel: freezed == rebateAgentLevel
-          ? _self.rebateAgentLevel
-          : rebateAgentLevel // ignore: cast_nullable_to_non_nullable
+      userId: freezed == userId
+          ? _self.userId
+          : userId // ignore: cast_nullable_to_non_nullable
               as int?,
-      rebateAgent0: freezed == rebateAgent0
-          ? _self.rebateAgent0
-          : rebateAgent0 // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      tradersReferred: freezed == tradersReferred
-          ? _self.tradersReferred
-          : tradersReferred // ignore: cast_nullable_to_non_nullable
-              as int?,
-      myTeams: freezed == myTeams
-          ? _self.myTeams
-          : myTeams // ignore: cast_nullable_to_non_nullable
-              as int?,
-      totalEarning: freezed == totalEarning
-          ? _self.totalEarning
-          : totalEarning // ignore: cast_nullable_to_non_nullable
+      nickname: freezed == nickname
+          ? _self.nickname
+          : nickname // ignore: cast_nullable_to_non_nullable
               as String?,
-      myPoolTvl: freezed == myPoolTvl
-          ? _self.myPoolTvl
-          : myPoolTvl // ignore: cast_nullable_to_non_nullable
+      inviteCode: freezed == inviteCode
+          ? _self.inviteCode
+          : inviteCode // ignore: cast_nullable_to_non_nullable
               as String?,
-      splitRate: freezed == splitRate
-          ? _self.splitRate
-          : splitRate // ignore: cast_nullable_to_non_nullable
+      inviterId: freezed == inviterId
+          ? _self.inviterId
+          : inviterId // ignore: cast_nullable_to_non_nullable
               as String?,
-      splitAmount: freezed == splitAmount
-          ? _self.splitAmount
-          : splitAmount // ignore: cast_nullable_to_non_nullable
+      totalRebate: freezed == totalRebate
+          ? _self.totalRebate
+          : totalRebate // ignore: cast_nullable_to_non_nullable
+              as num?,
+      todayRebate: freezed == todayRebate
+          ? _self.todayRebate
+          : todayRebate // ignore: cast_nullable_to_non_nullable
+              as num?,
+      intervalInvited: freezed == intervalInvited
+          ? _self.intervalInvited
+          : intervalInvited // ignore: cast_nullable_to_non_nullable
+              as num?,
+      invitedTraders: freezed == invitedTraders
+          ? _self.invitedTraders
+          : invitedTraders // ignore: cast_nullable_to_non_nullable
+              as num?,
+      profitSharing: freezed == profitSharing
+          ? _self.profitSharing
+          : profitSharing // ignore: cast_nullable_to_non_nullable
+              as num?,
+      fixedRebateRate: freezed == fixedRebateRate
+          ? _self.fixedRebateRate
+          : fixedRebateRate // ignore: cast_nullable_to_non_nullable
+              as num?,
+      totalProfit: freezed == totalProfit
+          ? _self.totalProfit
+          : totalProfit // ignore: cast_nullable_to_non_nullable
+              as num?,
+      totalFee: freezed == totalFee
+          ? _self.totalFee
+          : totalFee // ignore: cast_nullable_to_non_nullable
+              as num?,
+      rebateLevel: freezed == rebateLevel
+          ? _self.rebateLevel
+          : rebateLevel // ignore: cast_nullable_to_non_nullable
               as String?,
-      rebateRateFlat: freezed == rebateRateFlat
-          ? _self.rebateRateFlat
-          : rebateRateFlat // ignore: cast_nullable_to_non_nullable
+      inviteUrl: freezed == inviteUrl
+          ? _self.inviteUrl
+          : inviteUrl // ignore: cast_nullable_to_non_nullable
               as String?,
-      rebateRateShare: freezed == rebateRateShare
-          ? _self.rebateRateShare
-          : rebateRateShare // ignore: cast_nullable_to_non_nullable
+      inviteQrCode: freezed == inviteQrCode
+          ? _self.inviteQrCode
+          : inviteQrCode // ignore: cast_nullable_to_non_nullable
               as String?,
-      totalDeposit: freezed == totalDeposit
-          ? _self.totalDeposit
-          : totalDeposit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalFlatFee: freezed == totalFlatFee
-          ? _self.totalFlatFee
-          : totalFlatFee // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeFlat: freezed == totalVolumeFlat
-          ? _self.totalVolumeFlat
-          : totalVolumeFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeShare: freezed == totalVolumeShare
-          ? _self.totalVolumeShare
-          : totalVolumeShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalProfitShare: freezed == totalProfitShare
-          ? _self.totalProfitShare
-          : totalProfitShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateFlat: freezed == totalRebateFlat
-          ? _self.totalRebateFlat
-          : totalRebateFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateShare: freezed == totalRebateShare
-          ? _self.totalRebateShare
-          : totalRebateShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralData: freezed == referralData
-          ? _self.referralData
-          : referralData // ignore: cast_nullable_to_non_nullable
-              as ReferralData?,
+      totalIncome: freezed == totalIncome
+          ? _self.totalIncome
+          : totalIncome // ignore: cast_nullable_to_non_nullable
+              as num?,
+      withdrawableAmount: freezed == withdrawableAmount
+          ? _self.withdrawableAmount
+          : withdrawableAmount // ignore: cast_nullable_to_non_nullable
+              as num?,
+      totalPoints: freezed == totalPoints
+          ? _self.totalPoints
+          : totalPoints // ignore: cast_nullable_to_non_nullable
+              as num?,
+      pointBalance: freezed == pointBalance
+          ? _self.pointBalance
+          : pointBalance // ignore: cast_nullable_to_non_nullable
+              as num?,
+      todayPoints: freezed == todayPoints
+          ? _self.todayPoints
+          : todayPoints // ignore: cast_nullable_to_non_nullable
+              as num?,
     ));
-  }
-
-  /// Create a copy of RebateInfoItem
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferralDataCopyWith<$Res>? get referralData {
-    if (_self.referralData == null) {
-      return null;
-    }
-
-    return $ReferralDataCopyWith<$Res>(_self.referralData!, (value) {
-      return _then(_self.copyWith(referralData: value));
-    });
   }
 }
 
@@ -413,27 +408,26 @@ extension RebateInfoItemPatterns on RebateInfoItem {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>(
     TResult Function(
-            @JsonKey(name: 'account_id') String? accountId,
-            @JsonKey(name: 'referral_code') String? referralCode,
-            @JsonKey(name: 'referrer_id') String? referrerId,
-            @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
-            @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
-            @JsonKey(name: 'traders_referred') int? tradersReferred,
-            @JsonKey(name: 'my_teams') int? myTeams,
-            @JsonKey(name: 'total_earning') String? totalEarning,
-            @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
-            @JsonKey(name: 'split_rate') String? splitRate,
-            @JsonKey(name: 'split_amount') String? splitAmount,
-            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-            @JsonKey(name: 'total_deposit') String? totalDeposit,
-            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-            @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
-            @JsonKey(name: 'referral_data') ReferralData? referralData)?
+            @JsonKey(name: 'user_id') int? userId,
+            @JsonKey(name: 'nickname') String? nickname,
+            @JsonKey(name: 'invite_code') String? inviteCode,
+            @JsonKey(name: 'inviter_id') String? inviterId,
+            @JsonKey(name: 'total_rebate') num? totalRebate,
+            @JsonKey(name: 'today_rebate') num? todayRebate,
+            @JsonKey(name: 'interval_invited') num? intervalInvited,
+            @JsonKey(name: 'invited_traders') num? invitedTraders,
+            @JsonKey(name: 'profit_sharing') num? profitSharing,
+            @JsonKey(name: 'fixed_rebate_rate') num? fixedRebateRate,
+            @JsonKey(name: 'total_profit') num? totalProfit,
+            @JsonKey(name: 'total_fee') num? totalFee,
+            @JsonKey(name: 'rebate_level') String? rebateLevel,
+            @JsonKey(name: 'invite_url') String? inviteUrl,
+            @JsonKey(name: 'invite_qr_code') String? inviteQrCode,
+            @JsonKey(name: 'total_income') num? totalIncome,
+            @JsonKey(name: 'withdrawable_amount') num? withdrawableAmount,
+            @JsonKey(name: 'total_points') num? totalPoints,
+            @JsonKey(name: 'point_balance') num? pointBalance,
+            @JsonKey(name: 'today_points') num? todayPoints)?
         $default, {
     required TResult orElse(),
   }) {
@@ -441,27 +435,26 @@ extension RebateInfoItemPatterns on RebateInfoItem {
     switch (_that) {
       case _RebateInfoItem() when $default != null:
         return $default(
-            _that.accountId,
-            _that.referralCode,
-            _that.referrerId,
-            _that.rebateAgentLevel,
-            _that.rebateAgent0,
-            _that.tradersReferred,
-            _that.myTeams,
-            _that.totalEarning,
-            _that.myPoolTvl,
-            _that.splitRate,
-            _that.splitAmount,
-            _that.rebateRateFlat,
-            _that.rebateRateShare,
-            _that.totalDeposit,
-            _that.totalFlatFee,
-            _that.totalVolumeFlat,
-            _that.totalVolumeShare,
-            _that.totalProfitShare,
-            _that.totalRebateFlat,
-            _that.totalRebateShare,
-            _that.referralData);
+            _that.userId,
+            _that.nickname,
+            _that.inviteCode,
+            _that.inviterId,
+            _that.totalRebate,
+            _that.todayRebate,
+            _that.intervalInvited,
+            _that.invitedTraders,
+            _that.profitSharing,
+            _that.fixedRebateRate,
+            _that.totalProfit,
+            _that.totalFee,
+            _that.rebateLevel,
+            _that.inviteUrl,
+            _that.inviteQrCode,
+            _that.totalIncome,
+            _that.withdrawableAmount,
+            _that.totalPoints,
+            _that.pointBalance,
+            _that.todayPoints);
       case _:
         return orElse();
     }
@@ -483,54 +476,52 @@ extension RebateInfoItemPatterns on RebateInfoItem {
   @optionalTypeArgs
   TResult when<TResult extends Object?>(
     TResult Function(
-            @JsonKey(name: 'account_id') String? accountId,
-            @JsonKey(name: 'referral_code') String? referralCode,
-            @JsonKey(name: 'referrer_id') String? referrerId,
-            @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
-            @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
-            @JsonKey(name: 'traders_referred') int? tradersReferred,
-            @JsonKey(name: 'my_teams') int? myTeams,
-            @JsonKey(name: 'total_earning') String? totalEarning,
-            @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
-            @JsonKey(name: 'split_rate') String? splitRate,
-            @JsonKey(name: 'split_amount') String? splitAmount,
-            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-            @JsonKey(name: 'total_deposit') String? totalDeposit,
-            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-            @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
-            @JsonKey(name: 'referral_data') ReferralData? referralData)
+            @JsonKey(name: 'user_id') int? userId,
+            @JsonKey(name: 'nickname') String? nickname,
+            @JsonKey(name: 'invite_code') String? inviteCode,
+            @JsonKey(name: 'inviter_id') String? inviterId,
+            @JsonKey(name: 'total_rebate') num? totalRebate,
+            @JsonKey(name: 'today_rebate') num? todayRebate,
+            @JsonKey(name: 'interval_invited') num? intervalInvited,
+            @JsonKey(name: 'invited_traders') num? invitedTraders,
+            @JsonKey(name: 'profit_sharing') num? profitSharing,
+            @JsonKey(name: 'fixed_rebate_rate') num? fixedRebateRate,
+            @JsonKey(name: 'total_profit') num? totalProfit,
+            @JsonKey(name: 'total_fee') num? totalFee,
+            @JsonKey(name: 'rebate_level') String? rebateLevel,
+            @JsonKey(name: 'invite_url') String? inviteUrl,
+            @JsonKey(name: 'invite_qr_code') String? inviteQrCode,
+            @JsonKey(name: 'total_income') num? totalIncome,
+            @JsonKey(name: 'withdrawable_amount') num? withdrawableAmount,
+            @JsonKey(name: 'total_points') num? totalPoints,
+            @JsonKey(name: 'point_balance') num? pointBalance,
+            @JsonKey(name: 'today_points') num? todayPoints)
         $default,
   ) {
     final _that = this;
     switch (_that) {
       case _RebateInfoItem():
         return $default(
-            _that.accountId,
-            _that.referralCode,
-            _that.referrerId,
-            _that.rebateAgentLevel,
-            _that.rebateAgent0,
-            _that.tradersReferred,
-            _that.myTeams,
-            _that.totalEarning,
-            _that.myPoolTvl,
-            _that.splitRate,
-            _that.splitAmount,
-            _that.rebateRateFlat,
-            _that.rebateRateShare,
-            _that.totalDeposit,
-            _that.totalFlatFee,
-            _that.totalVolumeFlat,
-            _that.totalVolumeShare,
-            _that.totalProfitShare,
-            _that.totalRebateFlat,
-            _that.totalRebateShare,
-            _that.referralData);
+            _that.userId,
+            _that.nickname,
+            _that.inviteCode,
+            _that.inviterId,
+            _that.totalRebate,
+            _that.todayRebate,
+            _that.intervalInvited,
+            _that.invitedTraders,
+            _that.profitSharing,
+            _that.fixedRebateRate,
+            _that.totalProfit,
+            _that.totalFee,
+            _that.rebateLevel,
+            _that.inviteUrl,
+            _that.inviteQrCode,
+            _that.totalIncome,
+            _that.withdrawableAmount,
+            _that.totalPoints,
+            _that.pointBalance,
+            _that.todayPoints);
       case _:
         throw StateError('Unexpected subclass');
     }
@@ -551,54 +542,52 @@ extension RebateInfoItemPatterns on RebateInfoItem {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>(
     TResult? Function(
-            @JsonKey(name: 'account_id') String? accountId,
-            @JsonKey(name: 'referral_code') String? referralCode,
-            @JsonKey(name: 'referrer_id') String? referrerId,
-            @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
-            @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
-            @JsonKey(name: 'traders_referred') int? tradersReferred,
-            @JsonKey(name: 'my_teams') int? myTeams,
-            @JsonKey(name: 'total_earning') String? totalEarning,
-            @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
-            @JsonKey(name: 'split_rate') String? splitRate,
-            @JsonKey(name: 'split_amount') String? splitAmount,
-            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-            @JsonKey(name: 'total_deposit') String? totalDeposit,
-            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-            @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
-            @JsonKey(name: 'referral_data') ReferralData? referralData)?
+            @JsonKey(name: 'user_id') int? userId,
+            @JsonKey(name: 'nickname') String? nickname,
+            @JsonKey(name: 'invite_code') String? inviteCode,
+            @JsonKey(name: 'inviter_id') String? inviterId,
+            @JsonKey(name: 'total_rebate') num? totalRebate,
+            @JsonKey(name: 'today_rebate') num? todayRebate,
+            @JsonKey(name: 'interval_invited') num? intervalInvited,
+            @JsonKey(name: 'invited_traders') num? invitedTraders,
+            @JsonKey(name: 'profit_sharing') num? profitSharing,
+            @JsonKey(name: 'fixed_rebate_rate') num? fixedRebateRate,
+            @JsonKey(name: 'total_profit') num? totalProfit,
+            @JsonKey(name: 'total_fee') num? totalFee,
+            @JsonKey(name: 'rebate_level') String? rebateLevel,
+            @JsonKey(name: 'invite_url') String? inviteUrl,
+            @JsonKey(name: 'invite_qr_code') String? inviteQrCode,
+            @JsonKey(name: 'total_income') num? totalIncome,
+            @JsonKey(name: 'withdrawable_amount') num? withdrawableAmount,
+            @JsonKey(name: 'total_points') num? totalPoints,
+            @JsonKey(name: 'point_balance') num? pointBalance,
+            @JsonKey(name: 'today_points') num? todayPoints)?
         $default,
   ) {
     final _that = this;
     switch (_that) {
       case _RebateInfoItem() when $default != null:
         return $default(
-            _that.accountId,
-            _that.referralCode,
-            _that.referrerId,
-            _that.rebateAgentLevel,
-            _that.rebateAgent0,
-            _that.tradersReferred,
-            _that.myTeams,
-            _that.totalEarning,
-            _that.myPoolTvl,
-            _that.splitRate,
-            _that.splitAmount,
-            _that.rebateRateFlat,
-            _that.rebateRateShare,
-            _that.totalDeposit,
-            _that.totalFlatFee,
-            _that.totalVolumeFlat,
-            _that.totalVolumeShare,
-            _that.totalProfitShare,
-            _that.totalRebateFlat,
-            _that.totalRebateShare,
-            _that.referralData);
+            _that.userId,
+            _that.nickname,
+            _that.inviteCode,
+            _that.inviterId,
+            _that.totalRebate,
+            _that.todayRebate,
+            _that.intervalInvited,
+            _that.invitedTraders,
+            _that.profitSharing,
+            _that.fixedRebateRate,
+            _that.totalProfit,
+            _that.totalFee,
+            _that.rebateLevel,
+            _that.inviteUrl,
+            _that.inviteQrCode,
+            _that.totalIncome,
+            _that.withdrawableAmount,
+            _that.totalPoints,
+            _that.pointBalance,
+            _that.todayPoints);
       case _:
         return null;
     }
@@ -609,93 +598,111 @@ extension RebateInfoItemPatterns on RebateInfoItem {
 @JsonSerializable()
 class _RebateInfoItem implements RebateInfoItem {
   const _RebateInfoItem(
-      {@JsonKey(name: 'account_id') this.accountId,
-      @JsonKey(name: 'referral_code') this.referralCode,
-      @JsonKey(name: 'referrer_id') this.referrerId,
-      @JsonKey(name: 'rebate_agent_level') this.rebateAgentLevel,
-      @JsonKey(name: 'rebate_agent_0') this.rebateAgent0,
-      @JsonKey(name: 'traders_referred') this.tradersReferred,
-      @JsonKey(name: 'my_teams') this.myTeams,
-      @JsonKey(name: 'total_earning') this.totalEarning,
-      @JsonKey(name: 'my_pool_tvl') this.myPoolTvl,
-      @JsonKey(name: 'split_rate') this.splitRate,
-      @JsonKey(name: 'split_amount') this.splitAmount,
-      @JsonKey(name: 'rebate_rate_flat') this.rebateRateFlat,
-      @JsonKey(name: 'rebate_rate_share') this.rebateRateShare,
-      @JsonKey(name: 'total_deposit') this.totalDeposit,
-      @JsonKey(name: 'total_flat_fee') this.totalFlatFee,
-      @JsonKey(name: 'total_volume_flat') this.totalVolumeFlat,
-      @JsonKey(name: 'total_volume_share') this.totalVolumeShare,
-      @JsonKey(name: 'total_profit_share') this.totalProfitShare,
-      @JsonKey(name: 'total_rebate_flat') this.totalRebateFlat,
-      @JsonKey(name: 'total_rebate_share') this.totalRebateShare,
-      @JsonKey(name: 'referral_data') this.referralData});
+      {@JsonKey(name: 'user_id') this.userId,
+      @JsonKey(name: 'nickname') this.nickname,
+      @JsonKey(name: 'invite_code') this.inviteCode,
+      @JsonKey(name: 'inviter_id') this.inviterId,
+      @JsonKey(name: 'total_rebate') this.totalRebate,
+      @JsonKey(name: 'today_rebate') this.todayRebate,
+      @JsonKey(name: 'interval_invited') this.intervalInvited,
+      @JsonKey(name: 'invited_traders') this.invitedTraders,
+      @JsonKey(name: 'profit_sharing') this.profitSharing,
+      @JsonKey(name: 'fixed_rebate_rate') this.fixedRebateRate,
+      @JsonKey(name: 'total_profit') this.totalProfit,
+      @JsonKey(name: 'total_fee') this.totalFee,
+      @JsonKey(name: 'rebate_level') this.rebateLevel,
+      @JsonKey(name: 'invite_url') this.inviteUrl,
+      @JsonKey(name: 'invite_qr_code') this.inviteQrCode,
+      @JsonKey(name: 'total_income') this.totalIncome,
+      @JsonKey(name: 'withdrawable_amount') this.withdrawableAmount,
+      @JsonKey(name: 'total_points') this.totalPoints,
+      @JsonKey(name: 'point_balance') this.pointBalance,
+      @JsonKey(name: 'today_points') this.todayPoints});
   factory _RebateInfoItem.fromJson(Map<String, dynamic> json) =>
       _$RebateInfoItemFromJson(json);
 
+// {
+//   "user_id": 134,
+//   "nickname": "IGNIX_134",
+//   "invite_code": "",
+//   "inviter_id": "",
+//   "total_rebate": 0,
+//   "today_rebate": 0,
+//   "interval_invited": 0,
+//   "invited_traders": 0,
+//   "profit_sharing": 30,
+//   "fixed_rebate_rate": 30,
+//   "total_profit": 0,
+//   "total_fee": 0,
+//   "rebate_level": "V1",
+//   "invite_url": "",
+//   "invite_qr_code": "",
+//   "total_income": 200,
+//   "withdrawable_amount": 200,
+//   "total_points": 200,
+//   "point_balance": 200,
+//   "today_points": 0
+// }
   @override
-  @JsonKey(name: 'account_id')
-  final String? accountId;
+  @JsonKey(name: 'user_id')
+  final int? userId;
   @override
-  @JsonKey(name: 'referral_code')
-  final String? referralCode;
+  @JsonKey(name: 'nickname')
+  final String? nickname;
   @override
-  @JsonKey(name: 'referrer_id')
-  final String? referrerId;
+  @JsonKey(name: 'invite_code')
+  final String? inviteCode;
   @override
-  @JsonKey(name: 'rebate_agent_level')
-  final int? rebateAgentLevel;
+  @JsonKey(name: 'inviter_id')
+  final String? inviterId;
   @override
-  @JsonKey(name: 'rebate_agent_0')
-  final bool? rebateAgent0;
+  @JsonKey(name: 'total_rebate')
+  final num? totalRebate;
   @override
-  @JsonKey(name: 'traders_referred')
-  final int? tradersReferred;
+  @JsonKey(name: 'today_rebate')
+  final num? todayRebate;
   @override
-  @JsonKey(name: 'my_teams')
-  final int? myTeams;
+  @JsonKey(name: 'interval_invited')
+  final num? intervalInvited;
   @override
-  @JsonKey(name: 'total_earning')
-  final String? totalEarning;
+  @JsonKey(name: 'invited_traders')
+  final num? invitedTraders;
   @override
-  @JsonKey(name: 'my_pool_tvl')
-  final String? myPoolTvl;
+  @JsonKey(name: 'profit_sharing')
+  final num? profitSharing;
   @override
-  @JsonKey(name: 'split_rate')
-  final String? splitRate;
+  @JsonKey(name: 'fixed_rebate_rate')
+  final num? fixedRebateRate;
   @override
-  @JsonKey(name: 'split_amount')
-  final String? splitAmount;
+  @JsonKey(name: 'total_profit')
+  final num? totalProfit;
   @override
-  @JsonKey(name: 'rebate_rate_flat')
-  final String? rebateRateFlat;
+  @JsonKey(name: 'total_fee')
+  final num? totalFee;
   @override
-  @JsonKey(name: 'rebate_rate_share')
-  final String? rebateRateShare;
+  @JsonKey(name: 'rebate_level')
+  final String? rebateLevel;
   @override
-  @JsonKey(name: 'total_deposit')
-  final String? totalDeposit;
+  @JsonKey(name: 'invite_url')
+  final String? inviteUrl;
   @override
-  @JsonKey(name: 'total_flat_fee')
-  final String? totalFlatFee;
+  @JsonKey(name: 'invite_qr_code')
+  final String? inviteQrCode;
   @override
-  @JsonKey(name: 'total_volume_flat')
-  final String? totalVolumeFlat;
+  @JsonKey(name: 'total_income')
+  final num? totalIncome;
   @override
-  @JsonKey(name: 'total_volume_share')
-  final String? totalVolumeShare;
+  @JsonKey(name: 'withdrawable_amount')
+  final num? withdrawableAmount;
   @override
-  @JsonKey(name: 'total_profit_share')
-  final String? totalProfitShare;
+  @JsonKey(name: 'total_points')
+  final num? totalPoints;
   @override
-  @JsonKey(name: 'total_rebate_flat')
-  final String? totalRebateFlat;
+  @JsonKey(name: 'point_balance')
+  final num? pointBalance;
   @override
-  @JsonKey(name: 'total_rebate_share')
-  final String? totalRebateShare;
-  @override
-  @JsonKey(name: 'referral_data')
-  final ReferralData? referralData;
+  @JsonKey(name: 'today_points')
+  final num? todayPoints;
 
   /// Create a copy of RebateInfoItem
   /// with the given fields replaced by the non-null parameter values.
@@ -717,79 +724,76 @@ class _RebateInfoItem implements RebateInfoItem {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _RebateInfoItem &&
-            (identical(other.accountId, accountId) ||
-                other.accountId == accountId) &&
-            (identical(other.referralCode, referralCode) ||
-                other.referralCode == referralCode) &&
-            (identical(other.referrerId, referrerId) ||
-                other.referrerId == referrerId) &&
-            (identical(other.rebateAgentLevel, rebateAgentLevel) ||
-                other.rebateAgentLevel == rebateAgentLevel) &&
-            (identical(other.rebateAgent0, rebateAgent0) ||
-                other.rebateAgent0 == rebateAgent0) &&
-            (identical(other.tradersReferred, tradersReferred) ||
-                other.tradersReferred == tradersReferred) &&
-            (identical(other.myTeams, myTeams) || other.myTeams == myTeams) &&
-            (identical(other.totalEarning, totalEarning) ||
-                other.totalEarning == totalEarning) &&
-            (identical(other.myPoolTvl, myPoolTvl) ||
-                other.myPoolTvl == myPoolTvl) &&
-            (identical(other.splitRate, splitRate) ||
-                other.splitRate == splitRate) &&
-            (identical(other.splitAmount, splitAmount) ||
-                other.splitAmount == splitAmount) &&
-            (identical(other.rebateRateFlat, rebateRateFlat) ||
-                other.rebateRateFlat == rebateRateFlat) &&
-            (identical(other.rebateRateShare, rebateRateShare) ||
-                other.rebateRateShare == rebateRateShare) &&
-            (identical(other.totalDeposit, totalDeposit) ||
-                other.totalDeposit == totalDeposit) &&
-            (identical(other.totalFlatFee, totalFlatFee) ||
-                other.totalFlatFee == totalFlatFee) &&
-            (identical(other.totalVolumeFlat, totalVolumeFlat) ||
-                other.totalVolumeFlat == totalVolumeFlat) &&
-            (identical(other.totalVolumeShare, totalVolumeShare) ||
-                other.totalVolumeShare == totalVolumeShare) &&
-            (identical(other.totalProfitShare, totalProfitShare) ||
-                other.totalProfitShare == totalProfitShare) &&
-            (identical(other.totalRebateFlat, totalRebateFlat) ||
-                other.totalRebateFlat == totalRebateFlat) &&
-            (identical(other.totalRebateShare, totalRebateShare) ||
-                other.totalRebateShare == totalRebateShare) &&
-            (identical(other.referralData, referralData) ||
-                other.referralData == referralData));
+            (identical(other.userId, userId) || other.userId == userId) &&
+            (identical(other.nickname, nickname) ||
+                other.nickname == nickname) &&
+            (identical(other.inviteCode, inviteCode) ||
+                other.inviteCode == inviteCode) &&
+            (identical(other.inviterId, inviterId) ||
+                other.inviterId == inviterId) &&
+            (identical(other.totalRebate, totalRebate) ||
+                other.totalRebate == totalRebate) &&
+            (identical(other.todayRebate, todayRebate) ||
+                other.todayRebate == todayRebate) &&
+            (identical(other.intervalInvited, intervalInvited) ||
+                other.intervalInvited == intervalInvited) &&
+            (identical(other.invitedTraders, invitedTraders) ||
+                other.invitedTraders == invitedTraders) &&
+            (identical(other.profitSharing, profitSharing) ||
+                other.profitSharing == profitSharing) &&
+            (identical(other.fixedRebateRate, fixedRebateRate) ||
+                other.fixedRebateRate == fixedRebateRate) &&
+            (identical(other.totalProfit, totalProfit) ||
+                other.totalProfit == totalProfit) &&
+            (identical(other.totalFee, totalFee) ||
+                other.totalFee == totalFee) &&
+            (identical(other.rebateLevel, rebateLevel) ||
+                other.rebateLevel == rebateLevel) &&
+            (identical(other.inviteUrl, inviteUrl) ||
+                other.inviteUrl == inviteUrl) &&
+            (identical(other.inviteQrCode, inviteQrCode) ||
+                other.inviteQrCode == inviteQrCode) &&
+            (identical(other.totalIncome, totalIncome) ||
+                other.totalIncome == totalIncome) &&
+            (identical(other.withdrawableAmount, withdrawableAmount) ||
+                other.withdrawableAmount == withdrawableAmount) &&
+            (identical(other.totalPoints, totalPoints) ||
+                other.totalPoints == totalPoints) &&
+            (identical(other.pointBalance, pointBalance) ||
+                other.pointBalance == pointBalance) &&
+            (identical(other.todayPoints, todayPoints) ||
+                other.todayPoints == todayPoints));
   }
 
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
-        accountId,
-        referralCode,
-        referrerId,
-        rebateAgentLevel,
-        rebateAgent0,
-        tradersReferred,
-        myTeams,
-        totalEarning,
-        myPoolTvl,
-        splitRate,
-        splitAmount,
-        rebateRateFlat,
-        rebateRateShare,
-        totalDeposit,
-        totalFlatFee,
-        totalVolumeFlat,
-        totalVolumeShare,
-        totalProfitShare,
-        totalRebateFlat,
-        totalRebateShare,
-        referralData
+        userId,
+        nickname,
+        inviteCode,
+        inviterId,
+        totalRebate,
+        todayRebate,
+        intervalInvited,
+        invitedTraders,
+        profitSharing,
+        fixedRebateRate,
+        totalProfit,
+        totalFee,
+        rebateLevel,
+        inviteUrl,
+        inviteQrCode,
+        totalIncome,
+        withdrawableAmount,
+        totalPoints,
+        pointBalance,
+        todayPoints
       ]);
 
   @override
   String toString() {
-    return 'RebateInfoItem(accountId: $accountId, referralCode: $referralCode, referrerId: $referrerId, rebateAgentLevel: $rebateAgentLevel, rebateAgent0: $rebateAgent0, tradersReferred: $tradersReferred, myTeams: $myTeams, totalEarning: $totalEarning, myPoolTvl: $myPoolTvl, splitRate: $splitRate, splitAmount: $splitAmount, rebateRateFlat: $rebateRateFlat, rebateRateShare: $rebateRateShare, totalDeposit: $totalDeposit, totalFlatFee: $totalFlatFee, totalVolumeFlat: $totalVolumeFlat, totalVolumeShare: $totalVolumeShare, totalProfitShare: $totalProfitShare, totalRebateFlat: $totalRebateFlat, totalRebateShare: $totalRebateShare, referralData: $referralData)';
+    return 'RebateInfoItem(userId: $userId, nickname: $nickname, inviteCode: $inviteCode, inviterId: $inviterId, totalRebate: $totalRebate, todayRebate: $todayRebate, intervalInvited: $intervalInvited, invitedTraders: $invitedTraders, profitSharing: $profitSharing, fixedRebateRate: $fixedRebateRate, totalProfit: $totalProfit, totalFee: $totalFee, rebateLevel: $rebateLevel, inviteUrl: $inviteUrl, inviteQrCode: $inviteQrCode, totalIncome: $totalIncome, withdrawableAmount: $withdrawableAmount, totalPoints: $totalPoints, pointBalance: $pointBalance, todayPoints: $todayPoints)';
   }
 }
 
@@ -802,30 +806,26 @@ abstract mixin class _$RebateInfoItemCopyWith<$Res>
   @override
   @useResult
   $Res call(
-      {@JsonKey(name: 'account_id') String? accountId,
-      @JsonKey(name: 'referral_code') String? referralCode,
-      @JsonKey(name: 'referrer_id') String? referrerId,
-      @JsonKey(name: 'rebate_agent_level') int? rebateAgentLevel,
-      @JsonKey(name: 'rebate_agent_0') bool? rebateAgent0,
-      @JsonKey(name: 'traders_referred') int? tradersReferred,
-      @JsonKey(name: 'my_teams') int? myTeams,
-      @JsonKey(name: 'total_earning') String? totalEarning,
-      @JsonKey(name: 'my_pool_tvl') String? myPoolTvl,
-      @JsonKey(name: 'split_rate') String? splitRate,
-      @JsonKey(name: 'split_amount') String? splitAmount,
-      @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-      @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-      @JsonKey(name: 'total_deposit') String? totalDeposit,
-      @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-      @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-      @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-      @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-      @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-      @JsonKey(name: 'total_rebate_share') String? totalRebateShare,
-      @JsonKey(name: 'referral_data') ReferralData? referralData});
-
-  @override
-  $ReferralDataCopyWith<$Res>? get referralData;
+      {@JsonKey(name: 'user_id') int? userId,
+      @JsonKey(name: 'nickname') String? nickname,
+      @JsonKey(name: 'invite_code') String? inviteCode,
+      @JsonKey(name: 'inviter_id') String? inviterId,
+      @JsonKey(name: 'total_rebate') num? totalRebate,
+      @JsonKey(name: 'today_rebate') num? todayRebate,
+      @JsonKey(name: 'interval_invited') num? intervalInvited,
+      @JsonKey(name: 'invited_traders') num? invitedTraders,
+      @JsonKey(name: 'profit_sharing') num? profitSharing,
+      @JsonKey(name: 'fixed_rebate_rate') num? fixedRebateRate,
+      @JsonKey(name: 'total_profit') num? totalProfit,
+      @JsonKey(name: 'total_fee') num? totalFee,
+      @JsonKey(name: 'rebate_level') String? rebateLevel,
+      @JsonKey(name: 'invite_url') String? inviteUrl,
+      @JsonKey(name: 'invite_qr_code') String? inviteQrCode,
+      @JsonKey(name: 'total_income') num? totalIncome,
+      @JsonKey(name: 'withdrawable_amount') num? withdrawableAmount,
+      @JsonKey(name: 'total_points') num? totalPoints,
+      @JsonKey(name: 'point_balance') num? pointBalance,
+      @JsonKey(name: 'today_points') num? todayPoints});
 }
 
 /// @nodoc
@@ -841,747 +841,108 @@ class __$RebateInfoItemCopyWithImpl<$Res>
   @override
   @pragma('vm:prefer-inline')
   $Res call({
-    Object? accountId = freezed,
-    Object? referralCode = freezed,
-    Object? referrerId = freezed,
-    Object? rebateAgentLevel = freezed,
-    Object? rebateAgent0 = freezed,
-    Object? tradersReferred = freezed,
-    Object? myTeams = freezed,
-    Object? totalEarning = freezed,
-    Object? myPoolTvl = freezed,
-    Object? splitRate = freezed,
-    Object? splitAmount = freezed,
-    Object? rebateRateFlat = freezed,
-    Object? rebateRateShare = freezed,
-    Object? totalDeposit = freezed,
-    Object? totalFlatFee = freezed,
-    Object? totalVolumeFlat = freezed,
-    Object? totalVolumeShare = freezed,
-    Object? totalProfitShare = freezed,
-    Object? totalRebateFlat = freezed,
-    Object? totalRebateShare = freezed,
-    Object? referralData = freezed,
+    Object? userId = freezed,
+    Object? nickname = freezed,
+    Object? inviteCode = freezed,
+    Object? inviterId = freezed,
+    Object? totalRebate = freezed,
+    Object? todayRebate = freezed,
+    Object? intervalInvited = freezed,
+    Object? invitedTraders = freezed,
+    Object? profitSharing = freezed,
+    Object? fixedRebateRate = freezed,
+    Object? totalProfit = freezed,
+    Object? totalFee = freezed,
+    Object? rebateLevel = freezed,
+    Object? inviteUrl = freezed,
+    Object? inviteQrCode = freezed,
+    Object? totalIncome = freezed,
+    Object? withdrawableAmount = freezed,
+    Object? totalPoints = freezed,
+    Object? pointBalance = freezed,
+    Object? todayPoints = freezed,
   }) {
     return _then(_RebateInfoItem(
-      accountId: freezed == accountId
-          ? _self.accountId
-          : accountId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralCode: freezed == referralCode
-          ? _self.referralCode
-          : referralCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referrerId: freezed == referrerId
-          ? _self.referrerId
-          : referrerId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      rebateAgentLevel: freezed == rebateAgentLevel
-          ? _self.rebateAgentLevel
-          : rebateAgentLevel // ignore: cast_nullable_to_non_nullable
+      userId: freezed == userId
+          ? _self.userId
+          : userId // ignore: cast_nullable_to_non_nullable
               as int?,
-      rebateAgent0: freezed == rebateAgent0
-          ? _self.rebateAgent0
-          : rebateAgent0 // ignore: cast_nullable_to_non_nullable
-              as bool?,
-      tradersReferred: freezed == tradersReferred
-          ? _self.tradersReferred
-          : tradersReferred // ignore: cast_nullable_to_non_nullable
-              as int?,
-      myTeams: freezed == myTeams
-          ? _self.myTeams
-          : myTeams // ignore: cast_nullable_to_non_nullable
-              as int?,
-      totalEarning: freezed == totalEarning
-          ? _self.totalEarning
-          : totalEarning // ignore: cast_nullable_to_non_nullable
+      nickname: freezed == nickname
+          ? _self.nickname
+          : nickname // ignore: cast_nullable_to_non_nullable
               as String?,
-      myPoolTvl: freezed == myPoolTvl
-          ? _self.myPoolTvl
-          : myPoolTvl // ignore: cast_nullable_to_non_nullable
+      inviteCode: freezed == inviteCode
+          ? _self.inviteCode
+          : inviteCode // ignore: cast_nullable_to_non_nullable
               as String?,
-      splitRate: freezed == splitRate
-          ? _self.splitRate
-          : splitRate // ignore: cast_nullable_to_non_nullable
+      inviterId: freezed == inviterId
+          ? _self.inviterId
+          : inviterId // ignore: cast_nullable_to_non_nullable
               as String?,
-      splitAmount: freezed == splitAmount
-          ? _self.splitAmount
-          : splitAmount // ignore: cast_nullable_to_non_nullable
+      totalRebate: freezed == totalRebate
+          ? _self.totalRebate
+          : totalRebate // ignore: cast_nullable_to_non_nullable
+              as num?,
+      todayRebate: freezed == todayRebate
+          ? _self.todayRebate
+          : todayRebate // ignore: cast_nullable_to_non_nullable
+              as num?,
+      intervalInvited: freezed == intervalInvited
+          ? _self.intervalInvited
+          : intervalInvited // ignore: cast_nullable_to_non_nullable
+              as num?,
+      invitedTraders: freezed == invitedTraders
+          ? _self.invitedTraders
+          : invitedTraders // ignore: cast_nullable_to_non_nullable
+              as num?,
+      profitSharing: freezed == profitSharing
+          ? _self.profitSharing
+          : profitSharing // ignore: cast_nullable_to_non_nullable
+              as num?,
+      fixedRebateRate: freezed == fixedRebateRate
+          ? _self.fixedRebateRate
+          : fixedRebateRate // ignore: cast_nullable_to_non_nullable
+              as num?,
+      totalProfit: freezed == totalProfit
+          ? _self.totalProfit
+          : totalProfit // ignore: cast_nullable_to_non_nullable
+              as num?,
+      totalFee: freezed == totalFee
+          ? _self.totalFee
+          : totalFee // ignore: cast_nullable_to_non_nullable
+              as num?,
+      rebateLevel: freezed == rebateLevel
+          ? _self.rebateLevel
+          : rebateLevel // ignore: cast_nullable_to_non_nullable
               as String?,
-      rebateRateFlat: freezed == rebateRateFlat
-          ? _self.rebateRateFlat
-          : rebateRateFlat // ignore: cast_nullable_to_non_nullable
+      inviteUrl: freezed == inviteUrl
+          ? _self.inviteUrl
+          : inviteUrl // ignore: cast_nullable_to_non_nullable
               as String?,
-      rebateRateShare: freezed == rebateRateShare
-          ? _self.rebateRateShare
-          : rebateRateShare // ignore: cast_nullable_to_non_nullable
+      inviteQrCode: freezed == inviteQrCode
+          ? _self.inviteQrCode
+          : inviteQrCode // ignore: cast_nullable_to_non_nullable
               as String?,
-      totalDeposit: freezed == totalDeposit
-          ? _self.totalDeposit
-          : totalDeposit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalFlatFee: freezed == totalFlatFee
-          ? _self.totalFlatFee
-          : totalFlatFee // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeFlat: freezed == totalVolumeFlat
-          ? _self.totalVolumeFlat
-          : totalVolumeFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeShare: freezed == totalVolumeShare
-          ? _self.totalVolumeShare
-          : totalVolumeShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalProfitShare: freezed == totalProfitShare
-          ? _self.totalProfitShare
-          : totalProfitShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateFlat: freezed == totalRebateFlat
-          ? _self.totalRebateFlat
-          : totalRebateFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateShare: freezed == totalRebateShare
-          ? _self.totalRebateShare
-          : totalRebateShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      referralData: freezed == referralData
-          ? _self.referralData
-          : referralData // ignore: cast_nullable_to_non_nullable
-              as ReferralData?,
-    ));
-  }
-
-  /// Create a copy of RebateInfoItem
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferralDataCopyWith<$Res>? get referralData {
-    if (_self.referralData == null) {
-      return null;
-    }
-
-    return $ReferralDataCopyWith<$Res>(_self.referralData!, (value) {
-      return _then(_self.copyWith(referralData: value));
-    });
-  }
-}
-
-/// @nodoc
-mixin _$ReferralData {
-  @JsonKey(name: 'split_rate')
-  String? get splitRate;
-  @JsonKey(name: 'split_amount')
-  String? get splitAmount;
-  @JsonKey(name: 'rebate_rate_flat')
-  String? get rebateRateFlat;
-  @JsonKey(name: 'rebate_rate_share')
-  String? get rebateRateShare;
-  @JsonKey(name: 'total_deposit')
-  String? get totalDeposit;
-  @JsonKey(name: 'total_flat_fee')
-  String? get totalFlatFee;
-  @JsonKey(name: 'total_volume_flat')
-  String? get totalVolumeFlat;
-  @JsonKey(name: 'total_volume_share')
-  String? get totalVolumeShare;
-  @JsonKey(name: 'total_profit_share')
-  String? get totalProfitShare;
-  @JsonKey(name: 'total_rebate_flat')
-  String? get totalRebateFlat;
-  @JsonKey(name: 'total_rebate_share')
-  String? get totalRebateShare;
-
-  /// Create a copy of ReferralData
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @pragma('vm:prefer-inline')
-  $ReferralDataCopyWith<ReferralData> get copyWith =>
-      _$ReferralDataCopyWithImpl<ReferralData>(
-          this as ReferralData, _$identity);
-
-  /// Serializes this ReferralData to a JSON map.
-  Map<String, dynamic> toJson();
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is ReferralData &&
-            (identical(other.splitRate, splitRate) ||
-                other.splitRate == splitRate) &&
-            (identical(other.splitAmount, splitAmount) ||
-                other.splitAmount == splitAmount) &&
-            (identical(other.rebateRateFlat, rebateRateFlat) ||
-                other.rebateRateFlat == rebateRateFlat) &&
-            (identical(other.rebateRateShare, rebateRateShare) ||
-                other.rebateRateShare == rebateRateShare) &&
-            (identical(other.totalDeposit, totalDeposit) ||
-                other.totalDeposit == totalDeposit) &&
-            (identical(other.totalFlatFee, totalFlatFee) ||
-                other.totalFlatFee == totalFlatFee) &&
-            (identical(other.totalVolumeFlat, totalVolumeFlat) ||
-                other.totalVolumeFlat == totalVolumeFlat) &&
-            (identical(other.totalVolumeShare, totalVolumeShare) ||
-                other.totalVolumeShare == totalVolumeShare) &&
-            (identical(other.totalProfitShare, totalProfitShare) ||
-                other.totalProfitShare == totalProfitShare) &&
-            (identical(other.totalRebateFlat, totalRebateFlat) ||
-                other.totalRebateFlat == totalRebateFlat) &&
-            (identical(other.totalRebateShare, totalRebateShare) ||
-                other.totalRebateShare == totalRebateShare));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      splitRate,
-      splitAmount,
-      rebateRateFlat,
-      rebateRateShare,
-      totalDeposit,
-      totalFlatFee,
-      totalVolumeFlat,
-      totalVolumeShare,
-      totalProfitShare,
-      totalRebateFlat,
-      totalRebateShare);
-
-  @override
-  String toString() {
-    return 'ReferralData(splitRate: $splitRate, splitAmount: $splitAmount, rebateRateFlat: $rebateRateFlat, rebateRateShare: $rebateRateShare, totalDeposit: $totalDeposit, totalFlatFee: $totalFlatFee, totalVolumeFlat: $totalVolumeFlat, totalVolumeShare: $totalVolumeShare, totalProfitShare: $totalProfitShare, totalRebateFlat: $totalRebateFlat, totalRebateShare: $totalRebateShare)';
-  }
-}
-
-/// @nodoc
-abstract mixin class $ReferralDataCopyWith<$Res> {
-  factory $ReferralDataCopyWith(
-          ReferralData value, $Res Function(ReferralData) _then) =
-      _$ReferralDataCopyWithImpl;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'split_rate') String? splitRate,
-      @JsonKey(name: 'split_amount') String? splitAmount,
-      @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-      @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-      @JsonKey(name: 'total_deposit') String? totalDeposit,
-      @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-      @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-      @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-      @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-      @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-      @JsonKey(name: 'total_rebate_share') String? totalRebateShare});
-}
-
-/// @nodoc
-class _$ReferralDataCopyWithImpl<$Res> implements $ReferralDataCopyWith<$Res> {
-  _$ReferralDataCopyWithImpl(this._self, this._then);
-
-  final ReferralData _self;
-  final $Res Function(ReferralData) _then;
-
-  /// Create a copy of ReferralData
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? splitRate = freezed,
-    Object? splitAmount = freezed,
-    Object? rebateRateFlat = freezed,
-    Object? rebateRateShare = freezed,
-    Object? totalDeposit = freezed,
-    Object? totalFlatFee = freezed,
-    Object? totalVolumeFlat = freezed,
-    Object? totalVolumeShare = freezed,
-    Object? totalProfitShare = freezed,
-    Object? totalRebateFlat = freezed,
-    Object? totalRebateShare = freezed,
-  }) {
-    return _then(_self.copyWith(
-      splitRate: freezed == splitRate
-          ? _self.splitRate
-          : splitRate // ignore: cast_nullable_to_non_nullable
-              as String?,
-      splitAmount: freezed == splitAmount
-          ? _self.splitAmount
-          : splitAmount // ignore: cast_nullable_to_non_nullable
-              as String?,
-      rebateRateFlat: freezed == rebateRateFlat
-          ? _self.rebateRateFlat
-          : rebateRateFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      rebateRateShare: freezed == rebateRateShare
-          ? _self.rebateRateShare
-          : rebateRateShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalDeposit: freezed == totalDeposit
-          ? _self.totalDeposit
-          : totalDeposit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalFlatFee: freezed == totalFlatFee
-          ? _self.totalFlatFee
-          : totalFlatFee // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeFlat: freezed == totalVolumeFlat
-          ? _self.totalVolumeFlat
-          : totalVolumeFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeShare: freezed == totalVolumeShare
-          ? _self.totalVolumeShare
-          : totalVolumeShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalProfitShare: freezed == totalProfitShare
-          ? _self.totalProfitShare
-          : totalProfitShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateFlat: freezed == totalRebateFlat
-          ? _self.totalRebateFlat
-          : totalRebateFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateShare: freezed == totalRebateShare
-          ? _self.totalRebateShare
-          : totalRebateShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
-  }
-}
-
-/// Adds pattern-matching-related methods to [ReferralData].
-extension ReferralDataPatterns on ReferralData {
-  /// A variant of `map` that fallback to returning `orElse`.
-  ///
-  /// It is equivalent to doing:
-  /// ```dart
-  /// switch (sealedClass) {
-  ///   case final Subclass value:
-  ///     return ...;
-  ///   case _:
-  ///     return orElse();
-  /// }
-  /// ```
-
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>(
-    TResult Function(_ReferralData value)? $default, {
-    required TResult orElse(),
-  }) {
-    final _that = this;
-    switch (_that) {
-      case _ReferralData() when $default != null:
-        return $default(_that);
-      case _:
-        return orElse();
-    }
-  }
-
-  /// A `switch`-like method, using callbacks.
-  ///
-  /// Callbacks receives the raw object, upcasted.
-  /// It is equivalent to doing:
-  /// ```dart
-  /// switch (sealedClass) {
-  ///   case final Subclass value:
-  ///     return ...;
-  ///   case final Subclass2 value:
-  ///     return ...;
-  /// }
-  /// ```
-
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>(
-    TResult Function(_ReferralData value) $default,
-  ) {
-    final _that = this;
-    switch (_that) {
-      case _ReferralData():
-        return $default(_that);
-      case _:
-        throw StateError('Unexpected subclass');
-    }
-  }
-
-  /// A variant of `map` that fallback to returning `null`.
-  ///
-  /// It is equivalent to doing:
-  /// ```dart
-  /// switch (sealedClass) {
-  ///   case final Subclass value:
-  ///     return ...;
-  ///   case _:
-  ///     return null;
-  /// }
-  /// ```
-
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>(
-    TResult? Function(_ReferralData value)? $default,
-  ) {
-    final _that = this;
-    switch (_that) {
-      case _ReferralData() when $default != null:
-        return $default(_that);
-      case _:
-        return null;
-    }
-  }
-
-  /// A variant of `when` that fallback to an `orElse` callback.
-  ///
-  /// It is equivalent to doing:
-  /// ```dart
-  /// switch (sealedClass) {
-  ///   case Subclass(:final field):
-  ///     return ...;
-  ///   case _:
-  ///     return orElse();
-  /// }
-  /// ```
-
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>(
-    TResult Function(
-            @JsonKey(name: 'split_rate') String? splitRate,
-            @JsonKey(name: 'split_amount') String? splitAmount,
-            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-            @JsonKey(name: 'total_deposit') String? totalDeposit,
-            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-            @JsonKey(name: 'total_rebate_share') String? totalRebateShare)?
-        $default, {
-    required TResult orElse(),
-  }) {
-    final _that = this;
-    switch (_that) {
-      case _ReferralData() when $default != null:
-        return $default(
-            _that.splitRate,
-            _that.splitAmount,
-            _that.rebateRateFlat,
-            _that.rebateRateShare,
-            _that.totalDeposit,
-            _that.totalFlatFee,
-            _that.totalVolumeFlat,
-            _that.totalVolumeShare,
-            _that.totalProfitShare,
-            _that.totalRebateFlat,
-            _that.totalRebateShare);
-      case _:
-        return orElse();
-    }
-  }
-
-  /// A `switch`-like method, using callbacks.
-  ///
-  /// As opposed to `map`, this offers destructuring.
-  /// It is equivalent to doing:
-  /// ```dart
-  /// switch (sealedClass) {
-  ///   case Subclass(:final field):
-  ///     return ...;
-  ///   case Subclass2(:final field2):
-  ///     return ...;
-  /// }
-  /// ```
-
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>(
-    TResult Function(
-            @JsonKey(name: 'split_rate') String? splitRate,
-            @JsonKey(name: 'split_amount') String? splitAmount,
-            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-            @JsonKey(name: 'total_deposit') String? totalDeposit,
-            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-            @JsonKey(name: 'total_rebate_share') String? totalRebateShare)
-        $default,
-  ) {
-    final _that = this;
-    switch (_that) {
-      case _ReferralData():
-        return $default(
-            _that.splitRate,
-            _that.splitAmount,
-            _that.rebateRateFlat,
-            _that.rebateRateShare,
-            _that.totalDeposit,
-            _that.totalFlatFee,
-            _that.totalVolumeFlat,
-            _that.totalVolumeShare,
-            _that.totalProfitShare,
-            _that.totalRebateFlat,
-            _that.totalRebateShare);
-      case _:
-        throw StateError('Unexpected subclass');
-    }
-  }
-
-  /// A variant of `when` that fallback to returning `null`
-  ///
-  /// It is equivalent to doing:
-  /// ```dart
-  /// switch (sealedClass) {
-  ///   case Subclass(:final field):
-  ///     return ...;
-  ///   case _:
-  ///     return null;
-  /// }
-  /// ```
-
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(
-            @JsonKey(name: 'split_rate') String? splitRate,
-            @JsonKey(name: 'split_amount') String? splitAmount,
-            @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-            @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-            @JsonKey(name: 'total_deposit') String? totalDeposit,
-            @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-            @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-            @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-            @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-            @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-            @JsonKey(name: 'total_rebate_share') String? totalRebateShare)?
-        $default,
-  ) {
-    final _that = this;
-    switch (_that) {
-      case _ReferralData() when $default != null:
-        return $default(
-            _that.splitRate,
-            _that.splitAmount,
-            _that.rebateRateFlat,
-            _that.rebateRateShare,
-            _that.totalDeposit,
-            _that.totalFlatFee,
-            _that.totalVolumeFlat,
-            _that.totalVolumeShare,
-            _that.totalProfitShare,
-            _that.totalRebateFlat,
-            _that.totalRebateShare);
-      case _:
-        return null;
-    }
-  }
-}
-
-/// @nodoc
-@JsonSerializable()
-class _ReferralData implements ReferralData {
-  const _ReferralData(
-      {@JsonKey(name: 'split_rate') this.splitRate,
-      @JsonKey(name: 'split_amount') this.splitAmount,
-      @JsonKey(name: 'rebate_rate_flat') this.rebateRateFlat,
-      @JsonKey(name: 'rebate_rate_share') this.rebateRateShare,
-      @JsonKey(name: 'total_deposit') this.totalDeposit,
-      @JsonKey(name: 'total_flat_fee') this.totalFlatFee,
-      @JsonKey(name: 'total_volume_flat') this.totalVolumeFlat,
-      @JsonKey(name: 'total_volume_share') this.totalVolumeShare,
-      @JsonKey(name: 'total_profit_share') this.totalProfitShare,
-      @JsonKey(name: 'total_rebate_flat') this.totalRebateFlat,
-      @JsonKey(name: 'total_rebate_share') this.totalRebateShare});
-  factory _ReferralData.fromJson(Map<String, dynamic> json) =>
-      _$ReferralDataFromJson(json);
-
-  @override
-  @JsonKey(name: 'split_rate')
-  final String? splitRate;
-  @override
-  @JsonKey(name: 'split_amount')
-  final String? splitAmount;
-  @override
-  @JsonKey(name: 'rebate_rate_flat')
-  final String? rebateRateFlat;
-  @override
-  @JsonKey(name: 'rebate_rate_share')
-  final String? rebateRateShare;
-  @override
-  @JsonKey(name: 'total_deposit')
-  final String? totalDeposit;
-  @override
-  @JsonKey(name: 'total_flat_fee')
-  final String? totalFlatFee;
-  @override
-  @JsonKey(name: 'total_volume_flat')
-  final String? totalVolumeFlat;
-  @override
-  @JsonKey(name: 'total_volume_share')
-  final String? totalVolumeShare;
-  @override
-  @JsonKey(name: 'total_profit_share')
-  final String? totalProfitShare;
-  @override
-  @JsonKey(name: 'total_rebate_flat')
-  final String? totalRebateFlat;
-  @override
-  @JsonKey(name: 'total_rebate_share')
-  final String? totalRebateShare;
-
-  /// Create a copy of ReferralData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @pragma('vm:prefer-inline')
-  _$ReferralDataCopyWith<_ReferralData> get copyWith =>
-      __$ReferralDataCopyWithImpl<_ReferralData>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$ReferralDataToJson(
-      this,
-    );
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _ReferralData &&
-            (identical(other.splitRate, splitRate) ||
-                other.splitRate == splitRate) &&
-            (identical(other.splitAmount, splitAmount) ||
-                other.splitAmount == splitAmount) &&
-            (identical(other.rebateRateFlat, rebateRateFlat) ||
-                other.rebateRateFlat == rebateRateFlat) &&
-            (identical(other.rebateRateShare, rebateRateShare) ||
-                other.rebateRateShare == rebateRateShare) &&
-            (identical(other.totalDeposit, totalDeposit) ||
-                other.totalDeposit == totalDeposit) &&
-            (identical(other.totalFlatFee, totalFlatFee) ||
-                other.totalFlatFee == totalFlatFee) &&
-            (identical(other.totalVolumeFlat, totalVolumeFlat) ||
-                other.totalVolumeFlat == totalVolumeFlat) &&
-            (identical(other.totalVolumeShare, totalVolumeShare) ||
-                other.totalVolumeShare == totalVolumeShare) &&
-            (identical(other.totalProfitShare, totalProfitShare) ||
-                other.totalProfitShare == totalProfitShare) &&
-            (identical(other.totalRebateFlat, totalRebateFlat) ||
-                other.totalRebateFlat == totalRebateFlat) &&
-            (identical(other.totalRebateShare, totalRebateShare) ||
-                other.totalRebateShare == totalRebateShare));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      splitRate,
-      splitAmount,
-      rebateRateFlat,
-      rebateRateShare,
-      totalDeposit,
-      totalFlatFee,
-      totalVolumeFlat,
-      totalVolumeShare,
-      totalProfitShare,
-      totalRebateFlat,
-      totalRebateShare);
-
-  @override
-  String toString() {
-    return 'ReferralData(splitRate: $splitRate, splitAmount: $splitAmount, rebateRateFlat: $rebateRateFlat, rebateRateShare: $rebateRateShare, totalDeposit: $totalDeposit, totalFlatFee: $totalFlatFee, totalVolumeFlat: $totalVolumeFlat, totalVolumeShare: $totalVolumeShare, totalProfitShare: $totalProfitShare, totalRebateFlat: $totalRebateFlat, totalRebateShare: $totalRebateShare)';
-  }
-}
-
-/// @nodoc
-abstract mixin class _$ReferralDataCopyWith<$Res>
-    implements $ReferralDataCopyWith<$Res> {
-  factory _$ReferralDataCopyWith(
-          _ReferralData value, $Res Function(_ReferralData) _then) =
-      __$ReferralDataCopyWithImpl;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'split_rate') String? splitRate,
-      @JsonKey(name: 'split_amount') String? splitAmount,
-      @JsonKey(name: 'rebate_rate_flat') String? rebateRateFlat,
-      @JsonKey(name: 'rebate_rate_share') String? rebateRateShare,
-      @JsonKey(name: 'total_deposit') String? totalDeposit,
-      @JsonKey(name: 'total_flat_fee') String? totalFlatFee,
-      @JsonKey(name: 'total_volume_flat') String? totalVolumeFlat,
-      @JsonKey(name: 'total_volume_share') String? totalVolumeShare,
-      @JsonKey(name: 'total_profit_share') String? totalProfitShare,
-      @JsonKey(name: 'total_rebate_flat') String? totalRebateFlat,
-      @JsonKey(name: 'total_rebate_share') String? totalRebateShare});
-}
-
-/// @nodoc
-class __$ReferralDataCopyWithImpl<$Res>
-    implements _$ReferralDataCopyWith<$Res> {
-  __$ReferralDataCopyWithImpl(this._self, this._then);
-
-  final _ReferralData _self;
-  final $Res Function(_ReferralData) _then;
-
-  /// Create a copy of ReferralData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $Res call({
-    Object? splitRate = freezed,
-    Object? splitAmount = freezed,
-    Object? rebateRateFlat = freezed,
-    Object? rebateRateShare = freezed,
-    Object? totalDeposit = freezed,
-    Object? totalFlatFee = freezed,
-    Object? totalVolumeFlat = freezed,
-    Object? totalVolumeShare = freezed,
-    Object? totalProfitShare = freezed,
-    Object? totalRebateFlat = freezed,
-    Object? totalRebateShare = freezed,
-  }) {
-    return _then(_ReferralData(
-      splitRate: freezed == splitRate
-          ? _self.splitRate
-          : splitRate // ignore: cast_nullable_to_non_nullable
-              as String?,
-      splitAmount: freezed == splitAmount
-          ? _self.splitAmount
-          : splitAmount // ignore: cast_nullable_to_non_nullable
-              as String?,
-      rebateRateFlat: freezed == rebateRateFlat
-          ? _self.rebateRateFlat
-          : rebateRateFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      rebateRateShare: freezed == rebateRateShare
-          ? _self.rebateRateShare
-          : rebateRateShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalDeposit: freezed == totalDeposit
-          ? _self.totalDeposit
-          : totalDeposit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalFlatFee: freezed == totalFlatFee
-          ? _self.totalFlatFee
-          : totalFlatFee // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeFlat: freezed == totalVolumeFlat
-          ? _self.totalVolumeFlat
-          : totalVolumeFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalVolumeShare: freezed == totalVolumeShare
-          ? _self.totalVolumeShare
-          : totalVolumeShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalProfitShare: freezed == totalProfitShare
-          ? _self.totalProfitShare
-          : totalProfitShare // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateFlat: freezed == totalRebateFlat
-          ? _self.totalRebateFlat
-          : totalRebateFlat // ignore: cast_nullable_to_non_nullable
-              as String?,
-      totalRebateShare: freezed == totalRebateShare
-          ? _self.totalRebateShare
-          : totalRebateShare // ignore: cast_nullable_to_non_nullable
-              as String?,
+      totalIncome: freezed == totalIncome
+          ? _self.totalIncome
+          : totalIncome // ignore: cast_nullable_to_non_nullable
+              as num?,
+      withdrawableAmount: freezed == withdrawableAmount
+          ? _self.withdrawableAmount
+          : withdrawableAmount // ignore: cast_nullable_to_non_nullable
+              as num?,
+      totalPoints: freezed == totalPoints
+          ? _self.totalPoints
+          : totalPoints // ignore: cast_nullable_to_non_nullable
+              as num?,
+      pointBalance: freezed == pointBalance
+          ? _self.pointBalance
+          : pointBalance // ignore: cast_nullable_to_non_nullable
+              as num?,
+      todayPoints: freezed == todayPoints
+          ? _self.todayPoints
+          : todayPoints // ignore: cast_nullable_to_non_nullable
+              as num?,
     ));
   }
 }

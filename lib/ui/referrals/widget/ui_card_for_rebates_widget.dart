@@ -1,5 +1,5 @@
 import 'package:ignix/core/extensions/context_ext.dart';
-import 'package:ignix/domain/user/entities/rebate_list_item.dart';
+import 'package:ignix/domain/user/entities/rebate_list_item_v3.dart';
 import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/common/shared/ui_text.dart';
@@ -9,7 +9,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class UiCardForRebatesWidget extends StatefulWidget {
-  final RebateListItem item;
+  final RebateListItemV3 item;
   final VoidCallback? onCopy;
 
   const UiCardForRebatesWidget({
@@ -48,6 +48,14 @@ class _UiCardForRebates extends State<UiCardForRebatesWidget> {
               Expanded(
                 child: _bulidForItem(
                   context,
+                  context.text.referrals_time,
+                  widget.item.time.formatIsoyyyyMMdd,
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                ),
+              ),
+              Expanded(
+                child: _bulidForItem(
+                  context,
                   context.text.referrals_user_id,
                   widget.item.accountId,
                   onCopy: () => Clipboard.setData(ClipboardData(text: "${widget.item.accountId}")),
@@ -57,15 +65,7 @@ class _UiCardForRebates extends State<UiCardForRebatesWidget> {
                 child: _bulidForItem(
                   context,
                   context.text.referrals_nickname,
-                  widget.item.userName,
-                ),
-              ),
-              Expanded(
-                child: _bulidForItem(
-                  context,
-                  context.text.referrals_time,
-                  widget.item.createdAt.formatIsoyyyyMMdd,
-                  crossAxisAlignment: CrossAxisAlignment.end,
+                  widget.item.nickname,
                 ),
               ),
             ],
@@ -76,22 +76,22 @@ class _UiCardForRebates extends State<UiCardForRebatesWidget> {
               Expanded(
                 child: _bulidForItem(
                   context,
-                  context.text.referrals_referral_rete,
-                  widget.item.rebateRate.formattedOfPercent1,
+                  context.text.referrals_rebates_type,
+                  widget.item.totalFee != null && widget.item.totalFee! > 0 ? '固定费率' : '盈利分成',
                 ),
               ),
               Expanded(
                 child: _bulidForItem(
                   context,
-                  context.text.referrals_total_flat_fee,
-                  widget.item.tradeFeeFlat?.formatted2 ?? "0",
+                  context.text.referrals_trading_volume,
+                  '${widget.item.volumeOfBusiness ?? 0}'.formatted2,
                 ),
               ),
               Expanded(
                 child: _bulidForItem(
                   context,
-                  context.text.referrals_total_winnings,
-                  widget.item.tradePnlShare,
+                  context.text.referrals_fixed_fee,
+                  '${widget.item.totalFee ?? 0}'.formatted2,
                   crossAxisAlignment: CrossAxisAlignment.end,
                 ),
               ),
@@ -99,13 +99,29 @@ class _UiCardForRebates extends State<UiCardForRebatesWidget> {
           ),
           UiSizeBox.gapVertical(12.w),
           Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            crossAxisAlignment: CrossAxisAlignment.start,
+            // mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            // crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _bulidForItem(
-                context,
-                context.text.referrals_rebates_rebates,
-                "${widget.item.rebate} ${widget.item.coinName}",
+              Expanded(
+                child: _bulidForItem(
+                  context,
+                  context.text.referrals_profit_sharing,
+                  '${widget.item.totalProfit ?? 0}'.formatted2,
+                ),
+              ),
+              Expanded(
+                child: _bulidForItem(
+                  context,
+                  context.text.referrals_earn_points,
+                 '${widget.item.earnPoint ?? '--'}',
+                ),
+              ),
+              Expanded(
+                child: _bulidForItem(
+                  context,
+                  context.text.referrals_my_rebates,
+                  "${widget.item.rebateAmount ?? 0}".formatted2,
+                ),
               ),
             ],
           ),

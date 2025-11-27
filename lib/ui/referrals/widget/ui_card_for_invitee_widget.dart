@@ -1,5 +1,5 @@
 import 'package:ignix/core/extensions/context_ext.dart';
-import 'package:ignix/domain/user/entities/invitee_list_item.dart';
+import 'package:ignix/domain/user/entities/invitee_list_item_v3.dart';
 import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/common/shared/ui_text.dart';
@@ -9,7 +9,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class UiCardForInviteeWidget extends StatefulWidget {
-  final InviteeListItem item;
+  final InviteeListItemV3 item;
   final VoidCallback? onCopy;
 
   const UiCardForInviteeWidget({
@@ -57,14 +57,14 @@ class _UiCardForRebatesState extends State<UiCardForInviteeWidget> {
                 child: _bulidForItem(
                   context,
                   context.text.referrals_nickname,
-                  widget.item.userName,
+                  widget.item.nickname,
                 ),
               ),
               Expanded(
                 child: _bulidForItem(
                   context,
                   context.text.referrals_invitation_time,
-                  widget.item.invitationTime.formatIsoyyyyMMdd,
+                  widget.item.createdAt.formatIsoyyyyMMdd,
                   crossAxisAlignment: CrossAxisAlignment.end,
                 ),
               ),
@@ -76,23 +76,22 @@ class _UiCardForRebatesState extends State<UiCardForInviteeWidget> {
               Expanded(
                 child: _bulidForItem(
                   context,
-                  context.text.referrals_total_winnings,
-                  widget.item.personalData?.totalProfitShare.formatted2,
-                ),
-              ),
-              Expanded(
-                child: _bulidForItem(
-                  context,
                   context.text.referrals_total_flat_fee,
-                  widget.item.personalData?.totalFlatFee?.formatted2,
+                  widget.item.totalFee.formatted2,
                 ),
               ),
               Expanded(
                 child: _bulidForItem(
                   context,
-                  context.text.referrals_total_rebates,
-                  "${(widget.item.personalData?.totalRebateShare.toDouble ?? 0) + (widget.item.personalData?.totalRebateFlat.toDouble ?? 0)}"
-                      .formatted2,
+                  context.text.referrals_total_winnings,
+                  widget.item.totalProfit?.formatted2,
+                ),
+              ),
+              Expanded(
+                child: _bulidForItem(
+                  context,
+                  context.text.referrals_my_rebates,
+                  "${(widget.item.totalRebate)}".formatted2,
                   crossAxisAlignment: CrossAxisAlignment.end,
                 ),
               ),

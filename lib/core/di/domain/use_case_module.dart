@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/data/user/sources/user_api_service.dart';
 import 'package:ignix/domain/market/repositories/market_repository.dart';
 import 'package:ignix/domain/market/usecase/get_k_line_data_use_case.dart';
 import 'package:ignix/domain/pool/repositories/pool_repository.dart';
@@ -254,8 +255,8 @@ class UseCaseModule {
     getIt.registerFactory<SetReferralCodeUseCase>(() => SetReferralCodeUseCase(getIt<UserRepository>()));
 
     // 反佣
-    getIt.registerFactory<GetInviteeListUseCase>(() => GetInviteeListUseCase(getIt<UserRepository>()));
-    getIt.registerFactory<GetRebateListUseCase>(() => GetRebateListUseCase(getIt<UserRepository>()));
+    getIt.registerFactory<GetInviteeListUseCase>(() => GetInviteeListUseCase(getIt<UserApiService>()));
+    getIt.registerFactory<GetRebateListUseCase>(() => GetRebateListUseCase(getIt<UserApiService>()));
     getIt.registerFactory<GetRebateInfoUseCase>(() => GetRebateInfoUseCase(getIt<UserRepository>()));
 
     // 交易

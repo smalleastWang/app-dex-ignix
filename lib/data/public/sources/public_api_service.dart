@@ -16,9 +16,11 @@ import 'package:ignix/domain/public/entities/trading_configs.dart';
 import 'package:dio/dio.dart';
 import 'package:retrofit/error_logger.dart';
 import 'package:retrofit/http.dart';
+import 'package:gen/execute_extensions_annotations.dart';
 
 part 'public_api_service.g.dart';
 
+@GenerateExecuteExtensions()
 @RestApi()
 abstract class PublicApiService {
   factory PublicApiService(Dio dio) = _PublicApiService;

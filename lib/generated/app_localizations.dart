@@ -1328,11 +1328,23 @@ abstract class AppLocalizations {
   /// **'Total Rebates (\$)'**
   String get referrals_total_rebates;
 
-  /// No description provided for @referrals_traders_referred.
+  /// No description provided for @referrals_my_rebates.
   ///
   /// In en, this message translates to:
-  /// **'Traders Referred'**
-  String get referrals_traders_referred;
+  /// **'My Rebates  (\$)'**
+  String get referrals_my_rebates;
+
+  /// No description provided for @referrals_today_rebates.
+  ///
+  /// In en, this message translates to:
+  /// **'Today Rebates (\$)'**
+  String get referrals_today_rebates;
+
+  /// No description provided for @referrals_direct_indirect.
+  ///
+  /// In en, this message translates to:
+  /// **'Direct Referral/Indirect Referral'**
+  String get referrals_direct_indirect;
 
   /// No description provided for @referrals_profit_share_referral_rete.
   ///
@@ -1352,10 +1364,40 @@ abstract class AppLocalizations {
   /// **'Referral Rate'**
   String get referrals_referral_rete;
 
+  /// No description provided for @referrals_rebates_type.
+  ///
+  /// In en, this message translates to:
+  /// **'Rebates Type'**
+  String get referrals_rebates_type;
+
+  /// No description provided for @referrals_trading_volume.
+  ///
+  /// In en, this message translates to:
+  /// **'Trading volume (\$)'**
+  String get referrals_trading_volume;
+
+  /// No description provided for @referrals_fixed_fee.
+  ///
+  /// In en, this message translates to:
+  /// **'Fixed fee (\$)'**
+  String get referrals_fixed_fee;
+
+  /// No description provided for @referrals_profit_sharing.
+  ///
+  /// In en, this message translates to:
+  /// **'Profit Sharing (\$)'**
+  String get referrals_profit_sharing;
+
+  /// No description provided for @referrals_earn_points.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn points'**
+  String get referrals_earn_points;
+
   /// No description provided for @referrals_total_flat_fee.
   ///
   /// In en, this message translates to:
-  /// **'Total Flat Fee (\$)'**
+  /// **'Fixed commission rebate (\$)'**
   String get referrals_total_flat_fee;
 
   /// No description provided for @referrals_total_profit_share.
@@ -1367,7 +1409,7 @@ abstract class AppLocalizations {
   /// No description provided for @referrals_total_winnings.
   ///
   /// In en, this message translates to:
-  /// **'Total Winnings (\$)'**
+  /// **'Profit sharing and rebates (\$)'**
   String get referrals_total_winnings;
 
   /// No description provided for @referrals_invitee_list.

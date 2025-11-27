@@ -61,22 +61,21 @@ class _ReferralsScreenState extends State<ReferralsScreen> {
                                     TitleWidget(title: context.text.referrals),
                                     HeaderWidget(),
                                     UiSizeBox.gapVertical(16.w),
-                                    (rebateInfo.rebateAgent0 ?? false) == false
-                                        ? CenterWidget()
-                                        : TipWidget(
-                                            tip: context.text.referrals_info_1,
-                                            info: context.text.referrals_info_2,
-                                            onTap: () => context
-                                                .read<ReferralsBloc>()
-                                                .add(ReferralsEvent.openReferralsManagementDashboardWeb()),
-                                          ),
+                                    CenterWidget(),
+                                    // TipWidget(
+                                    //     tip: context.text.referrals_info_1,
+                                    //     info: context.text.referrals_info_2,
+                                    //     onTap: () => context
+                                    //         .read<ReferralsBloc>()
+                                    //         .add(ReferralsEvent.openReferralsManagementDashboardWeb()),
+                                    //   ),
                                   ],
                                 ),
                               ),
                             ],
                             body: Column(
                               children: [
-                                if ((rebateInfo.rebateAgent0 ?? false) == false) Expanded(child: FooterWidget()),
+                                Expanded(child: FooterWidget()),
                               ],
                             ),
                           )),

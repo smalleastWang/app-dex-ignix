@@ -10,6 +10,7 @@ import 'package:ignix/ui/common/shared/ui_button.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/common/shared/ui_text.dart';
 import 'package:ignix/ui/common/utils/string_utils.dart';
+import 'package:ignix/ui/routes/app_routes.dart';
 import 'package:ignix/ui/settings/bloc/account_bloc.dart';
 import 'package:ignix/ui/settings/bloc/account_state.dart';
 import 'package:flutter/material.dart';
@@ -77,10 +78,10 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                                     _bulidInfoItem(
                                       context,
                                       title: context.text.referrals_your_referral_code,
-                                      content: accountInfo.referralCode ?? "",
+                                      content: accountInfo.inviteCode ?? "",
                                       isCopy: _isCopyCode,
                                       onTap: () {
-                                        Clipboard.setData(ClipboardData(text: accountInfo.referralCode ?? ""));
+                                        Clipboard.setData(ClipboardData(text: accountInfo.inviteCode ?? ""));
                                         _timerCopyCode?.cancel();
                                         _timerCopyCode = Timer(Duration(seconds: 3), () {
                                           setState(() {
@@ -95,11 +96,11 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                                     _bulidInfoItem(
                                       context,
                                       title: context.text.referrals_your_referral_link,
-                                      content: "${Env.webSurfUrl}?r=${accountInfo.referralCode}",
+                                      content: "${Env.webSurfUrl}?r=${accountInfo.inviteCode}",
                                       isCopy: _isCopyLink,
                                       onTap: () {
                                         Clipboard.setData(
-                                            ClipboardData(text: "${Env.webSurfUrl}?r=${accountInfo.referralCode}"));
+                                            ClipboardData(text: "${Env.webSurfUrl}?r=${accountInfo.inviteCode}"));
                                         _timerCopyLink?.cancel();
                                         _timerCopyLink = Timer(Duration(seconds: 3), () {
                                           setState(() {
@@ -123,8 +124,7 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                                       isHiddenQrCode: false,
                                       onTap: () => ReferralQrCodeShareSheet.show(context),
                                     ),
-                                    if (rebateInfo.rebateAgent0 == false)
-                                      rebateInfo.referrerId.toDouble < 1
+                                      rebateInfo.inviterId.toDouble < 1
                                           ? _bulidInfoItem(
                                               context,
                                               title: context.text.referrals_my_inviter,
@@ -136,7 +136,7 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                                           : _bulidInfoItem(
                                               context,
                                               title: context.text.referrals_my_inviter,
-                                              content: rebateInfo.referrerId,
+                                              content: rebateInfo.inviterId,
                                               isHiddenCopy: true,
                                               isHiddenIconOfContent: false,
                                               onTap: () => BindInviterCodeSheet.show(context),
@@ -144,30 +144,44 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                                   ],
                                 ),
                                 UiSizeBox.gapVertical(12.w),
-                                UiButton.btnOfStyle1(
-                                  context,
-                                  width: 240.w,
-                                  onPressed: () async {
-                                    try {
-                                      await Share.shareXFiles(
-                                        [XFile(await WidgetUtils.widgetToImageGetFilePath(previewContainer))],
-                                      );
-                                    } catch (error) {
-                                      if (!context.mounted) return;
+                                Row(
+                                  children: [
+                                    UiButton.btnOfStyle1(
+                                      context,
+                                      width: 116.w,
+                                      onPressed: () async {
+                                        try {
+                                          await Share.shareXFiles(
+                                            [XFile(await WidgetUtils.widgetToImageGetFilePath(previewContainer))],
+                                          );
+                                        } catch (error) {
+                                          if (!context.mounted) return;
 
-                                      toastification.show(
-                                        context: context,
-                                        type: ToastificationType.error,
-                                        style: ToastificationStyle.flatColored,
-                                        title: Text(context.text.trade_share_position_share_failed),
-                                        alignment: Alignment.topCenter,
-                                        autoCloseDuration: const Duration(seconds: 4),
-                                        borderRadius: BorderRadius.circular(12.0),
-                                      );
-                                    }
-                                  },
-                                  title: context.text.referrals_share_now,
-                                ),
+                                          toastification.show(
+                                            context: context,
+                                            type: ToastificationType.error,
+                                            style: ToastificationStyle.flatColored,
+                                            title: Text(context.text.trade_share_position_share_failed),
+                                            alignment: Alignment.topCenter,
+                                            autoCloseDuration: const Duration(seconds: 4),
+                                            borderRadius: BorderRadius.circular(12.0),
+                                          );
+                                        }
+                                      },
+                                      title: context.text.referrals_share_now,
+                                    ),
+                                    UiSizeBox.gapHorizontal(8.w),
+                                    UiButton.btnOfStyle1(
+                                      context,
+                                      width: 116.w,
+                                      onPressed: () async {
+                                        WebviewScreenRoute(uri: Uri.parse('https://ignix.gitbook.io/ignix-docs/group-2/referral-program')).push(context);
+                                      },
+                                      title: '查看返佣规则',
+                                    ),
+                                  ],
+                                )
+                                
                               ],
                             ),
                           ),
@@ -271,7 +285,7 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                 QrImageView(
                   version: QrVersions.auto,
                   backgroundColor: Colors.white,
-                  data: "${Env.webSurfUrl}?r=${state.rebateInfo.referralCode}",
+                  data: "${Env.webSurfUrl}?r=${state.rebateInfo.inviteCode}",
                   size: 100.w,
                   errorCorrectionLevel: QrErrorCorrectLevel.H,
                   embeddedImage: Assets.images_ic_launcher_ic_launcher.provider(),

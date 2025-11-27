@@ -1,5 +1,6 @@
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/domain/user/entities/invitee_list_item.dart';
+import 'package:ignix/domain/user/entities/invitee_list_item_v3.dart';
 import 'package:ignix/ui/common/shared/ui_data_table.dart';
 import 'package:ignix/ui/common/shared/ui_loading.dart';
 import 'package:ignix/ui/referrals/widget/ui_card_for_invitee_widget.dart';
@@ -32,7 +33,7 @@ class _InviteeList extends State<InviteeListWidget> with TickerProviderStateMixi
         builder: (context, hasLoadingInvitee) {
           return hasLoadingInvitee
               ? UiLoadingWidget(isFont: true)
-              : BlocSelector<ReferralsBloc, ReferralsState, List<InviteeListItem>>(
+              : BlocSelector<ReferralsBloc, ReferralsState, List<InviteeListItemV3>>(
                   selector: (state) => state.inviteeList,
                   builder: (context, rows) {
                     return UiDataTable.dataTable2(

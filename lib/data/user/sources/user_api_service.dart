@@ -1,3 +1,4 @@
+import 'package:gen/execute_extensions_annotations.dart';
 import 'package:ignix/data/base/base_list_response.dart';
 import 'package:ignix/data/base/base_response.dart';
 import 'package:ignix/data/base/list_response.dart';
@@ -8,6 +9,7 @@ import 'package:ignix/domain/user/entities/assets_record_item.dart';
 import 'package:ignix/domain/user/entities/campaign_conf.dart';
 import 'package:ignix/domain/user/entities/campaign_user.dart';
 import 'package:ignix/domain/user/entities/invitee_list_item.dart';
+import 'package:ignix/domain/user/entities/invitee_list_item_v3.dart';
 import 'package:ignix/domain/user/entities/login_auth_token_resp.dart';
 import 'package:ignix/domain/user/entities/nonce_for_login.dart';
 import 'package:ignix/domain/user/entities/open_order_item.dart';
@@ -16,6 +18,7 @@ import 'package:ignix/domain/user/entities/position_list_response.dart';
 import 'package:ignix/domain/user/entities/qr_status_resp.dart';
 import 'package:ignix/domain/user/entities/rebate_info_item.dart';
 import 'package:ignix/domain/user/entities/rebate_list_item.dart';
+import 'package:ignix/domain/user/entities/rebate_list_item_v3.dart';
 import 'package:ignix/domain/user/entities/submit_order_result.dart';
 import 'package:ignix/domain/user/entities/submit_update_open_order_tp_sl_result.dart';
 import 'package:ignix/domain/user/entities/submit_update_position_collateral_result.dart';
@@ -29,6 +32,7 @@ import 'package:retrofit/http.dart';
 
 part 'user_api_service.g.dart';
 
+@GenerateExecuteExtensions()
 @RestApi()
 abstract class UserApiService {
   factory UserApiService(Dio dio) = _UserApiService;
@@ -104,6 +108,13 @@ abstract class UserApiService {
     @Query("page_size") int pageSize = 100,
   });
 
+  @GET("/account/rebate/invitees")
+  Future<BaseResponse<ListResponse<InviteeListItemV3>>> getInviteeListV3({
+    @Query("page") int pageNum = 1,
+    @Query("page_size") int pageSize = 100,
+  });
+
+
   /// 返佣明细列表(rebate list)
   @GET("/account/mrebate/history")
   Future<BaseResponse<ListResponse<RebateListItem>>> getRebateList({
@@ -111,8 +122,14 @@ abstract class UserApiService {
     @Query("page_size") int pageSize = 100,
   });
 
+  @GET("/account/rebate/split/history")
+  Future<BaseResponse<ListResponse<RebateListItemV3>>> getRebateListV3({
+    @Query("page") int pageNum = 1,
+    @Query("page_size") int pageSize = 100,
+  });
+
   /// 返佣(rebate info)
-  @GET("/account/mrebate/info")
+  @GET("/account/rebate/info")
   Future<BaseResponse<RebateInfoItem>> getRebateInfo();
 
   /// 管理-设置推荐人(set referrer)

@@ -47,7 +47,7 @@ class ReferralQrCodeShareSheet {
                 QrImageView(
                   version: QrVersions.auto,
                   backgroundColor: Colors.white,
-                  data: "${Env.webSurfUrl}?r=${state.rebateInfo.referralCode}",
+                  data: "${Env.webSurfUrl}?r=${state.rebateInfo.inviteCode}",
                   size: 200.w,
                   errorCorrectionLevel: QrErrorCorrectLevel.H,
                   embeddedImage: Assets.images_ic_launcher_ic_launcher.provider(),

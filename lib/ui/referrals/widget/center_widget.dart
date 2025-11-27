@@ -35,37 +35,38 @@ class _CenterState extends State<CenterWidget> {
               _bulidRowWithItem(
                 context,
                 title: context.text.referrals_total_rebates,
-                content: "${value.totalRebateShare.toDouble + value.totalRebateFlat.toDouble}".formatted2,
+                content: "${value.totalRebate ?? ''}".formatted2,
               ),
               UiSizeBox.gapVertical(12.w),
               _bulidRowWithItem(
                 context,
-                title: context.text.referrals_traders_referred,
-                content: "${value.tradersReferred ?? "--"}",
+                title: context.text.referrals_today_rebates,
+                content: "${value.todayRebate ?? "--"}",
               ),
               UiSizeBox.gapVertical(12.w),
               _bulidRowWithItem(
                 context,
-                title: "${context.text.fee_mode_pnl} / ${context.text.referrals_flat_fee_referral_rete}",
-                content: "${value.rebateRateShare.formattedOfPercent0} / ${value.rebateRateFlat.formattedOfPercent0}",
+                title: context.text.referrals_direct_indirect,
+                content: '${value.invitedTraders} / ${value.intervalInvited}',
               ),
-              // UiSizeBox.gapVertical(12.w),
-              // _bulidRowWithItem(
-              //   context,
-              //   title: context.text.referrals_flat_fee_referral_rete,
-              //   content: value.rebateRateFlat.formattedOfPercent2,
-              // ),
+              UiSizeBox.gapVertical(12.w),
+              _bulidRowWithItem(
+                context,
+                title: "${context.text.fee_mode_pnl}/${context.text.referrals_flat_fee_referral_rete}",
+                content: "${value.profitSharing  ?? "--"} / ${value.fixedRebateRate ?? "--"}",
+              ),
+              
               UiSizeBox.gapVertical(12.w),
               _bulidRowWithItem(
                 context,
                 title: context.text.referrals_total_flat_fee,
-                content: value.referralData?.totalFlatFee.formatted2 ?? "--",
+                content: '${value.totalFee ?? "--"}',
               ),
               UiSizeBox.gapVertical(12.w),
               _bulidRowWithItem(
                 context,
                 title: context.text.referrals_total_winnings,
-                content: value.referralData?.totalProfitShare.formatted2 ?? "--",
+                content: '${value.totalProfit ?? "--"}',
               ),
             ],
           );
