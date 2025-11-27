@@ -13,6 +13,7 @@ abstract class AccountInfo with _$AccountInfo {
     @JsonKey(name: 'referral_code') String? referralCode,
     @JsonKey(name: 'sign_up_type') String? signUpType,
     // @JsonKey(name: 'user_name') String? userName,
+    @JsonKey(name: 'register_type') String? registerType,
     @JsonKey(name: 'can_survey') bool? canSurvey,
     @JsonKey(name: 'nickname') String? nickname,
     @JsonKey(name: 'third_party') ThirdParty? thirdParty,

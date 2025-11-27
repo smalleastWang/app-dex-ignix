@@ -12,6 +12,7 @@ _AccountInfo _$AccountInfoFromJson(Map<String, dynamic> json) => _AccountInfo(
       email: json['email'] as String?,
       referralCode: json['referral_code'] as String?,
       signUpType: json['sign_up_type'] as String?,
+      registerType: json['register_type'] as String?,
       canSurvey: json['can_survey'] as bool?,
       nickname: json['nickname'] as String?,
       thirdParty: json['third_party'] == null
@@ -26,6 +27,7 @@ Map<String, dynamic> _$AccountInfoToJson(_AccountInfo instance) =>
       'email': instance.email,
       'referral_code': instance.referralCode,
       'sign_up_type': instance.signUpType,
+      'register_type': instance.registerType,
       'can_survey': instance.canSurvey,
       'nickname': instance.nickname,
       'third_party': instance.thirdParty,

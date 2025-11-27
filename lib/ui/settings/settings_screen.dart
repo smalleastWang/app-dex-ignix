@@ -311,7 +311,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             mainAxisAlignment: MainAxisAlignment.center,
             crossAxisAlignment: CrossAxisAlignment.start,
             // children: context.read<WalletConnectProvider>().isConnected
-            children: accountInfo.signUpType == "wallet"
+            children: accountInfo.registerType == "wallet"
                 ? [
                     _bulidUserInfoList(
                       context,
