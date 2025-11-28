@@ -20,7 +20,7 @@ class HeaderWidget extends StatelessWidget {
           onTap: () => SettingsScreenRoute().push(context),
           child: ClipRRect(
             borderRadius: BorderRadius.circular(8.w),
-            child: Assets.images_ic_launcher_ic_launcher.image(
+            child: Assets.images_icons_home_logo.image(
               fit: BoxFit.contain,
               width: 28.w,
               height: 28.w,

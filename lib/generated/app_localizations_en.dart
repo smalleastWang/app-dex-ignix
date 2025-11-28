@@ -569,6 +569,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get referrals_share_now => 'Share Now';
 
   @override
+  String get referrals_look_rule => 'View commission rules';
+
+  @override
   String get settings_preference => 'Preference';
 
   @override

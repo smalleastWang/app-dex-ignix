@@ -560,6 +560,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get referrals_share_now => '立即分享';
 
   @override
+  String get referrals_look_rule => '查看返佣规则';
+
+  @override
   String get settings_preference => '偏好';
 
   @override

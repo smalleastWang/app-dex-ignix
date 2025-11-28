@@ -49,8 +49,11 @@ class _ReferralsScreenState extends State<ReferralsScreen> {
                     selector: (state) => state.rebateInfo,
                     builder: (context, rebateInfo) {
                       return Scaffold(
+                        appBar: AppBar(
+                          title: TitleWidget(title: context.text.referrals),
+                        ),
                         body: SafeArea(
-                          child: UiSize.screenPaddingHorizontalAndTop(NestedScrollView(
+                          child: UiSize.screenPaddingHorizontal(NestedScrollView(
                             physics: ClampingScrollPhysics(),
                             headerSliverBuilder: (context, innerScrolled) => [
                               SliverToBoxAdapter(
@@ -58,7 +61,7 @@ class _ReferralsScreenState extends State<ReferralsScreen> {
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   mainAxisSize: MainAxisSize.min,
                                   children: [
-                                    TitleWidget(title: context.text.referrals),
+                                    // TitleWidget(title: context.text.referrals),
                                     HeaderWidget(),
                                     UiSizeBox.gapVertical(16.w),
                                     CenterWidget(),

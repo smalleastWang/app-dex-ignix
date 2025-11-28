@@ -96,6 +96,10 @@ class Assets {
   static const AssetGenImage images_icons_bg_version_upload_error =
       AssetGenImage('assets/images/icons/bg_version_upload_error.png');
 
+  /// File path: assets/images/icons/home_logo.png
+  static const AssetGenImage images_icons_home_logo =
+      AssetGenImage('assets/images/icons/home_logo.png');
+
   /// File path: assets/images/icons/ic_add.svg
   static const SvgGenImage images_icons_ic_add =
       SvgGenImage('assets/images/icons/ic_add.svg');
@@ -615,6 +619,7 @@ class Assets {
         images_icons_bg_referrals_light,
         images_icons_bg_version_upload,
         images_icons_bg_version_upload_error,
+        images_icons_home_logo,
         images_icons_ic_add,
         images_icons_ic_adv_merge,
         images_icons_ic_adv_open,

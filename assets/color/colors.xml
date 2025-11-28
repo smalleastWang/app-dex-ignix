@@ -23,10 +23,10 @@
     <color name="label_value_dark">#FFFFFFFF</color>
     <color name="label_value_light">#FF111111</color>
 
-    <color name="price_up_dark">#FF6740E9</color>
-    <color name="price_up_light">#FF6740E9</color>
-    <color name="price_down_dark">#FFF54C5F</color>
-    <color name="price_down_light">#FFE72E2E</color>
+    <color name="price_up_dark">#FF16A22F</color>
+    <color name="price_up_light">#FF16A22F</color>
+    <color name="price_down_dark">#FFC1395D</color>
+    <color name="price_down_light">#FFC1395D</color>
 
     <color name="tab_indicator_dark">#FF6740E9</color>
     <color name="tab_indicator_light">#FF6740E9</color>

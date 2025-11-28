@@ -44,14 +44,16 @@ class _FooterState extends State<LeaderboardScreen> with TickerProviderStateMixi
       child: BlocBuilder<LeaderboardBloc, LeaderboardState>(
         builder: (context, state) {
           return Scaffold(
+            appBar: AppBar(
+              title: TitleWidget(title: context.text.stats_leaderboard),
+            ),
             body: SafeArea(
-              child: UiSize.screenPaddingHorizontalAndTop(
+              child: UiSize.screenPaddingHorizontal(
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    TitleWidget(title: context.text.stats_leaderboard),
-                    UiSizeBox.gapVertical(16.w),
+                    // UiSizeBox.gapVertical(16.w),
                     UiTabBar.style2(
                       context,
                       tabs: [

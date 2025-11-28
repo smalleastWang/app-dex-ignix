@@ -1148,6 +1148,12 @@ abstract class AppLocalizations {
   /// **'Share Now'**
   String get referrals_share_now;
 
+  /// No description provided for @referrals_look_rule.
+  ///
+  /// In en, this message translates to:
+  /// **'View commission rules'**
+  String get referrals_look_rule;
+
   /// No description provided for @settings_preference.
   ///
   /// In en, this message translates to:

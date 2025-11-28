@@ -335,17 +335,17 @@ class ColorName {
   /// Color: #FF111111
   static const Color popupOptionUncheckedTextLight = Color(0xFF111111);
 
-  /// Color: #FFF54C5F
-  static const Color priceDownDark = Color(0xFFF54C5F);
+  /// Color: #FFC1395D
+  static const Color priceDownDark = Color(0xFFC1395D);
 
-  /// Color: #FFE72E2E
-  static const Color priceDownLight = Color(0xFFE72E2E);
+  /// Color: #FFC1395D
+  static const Color priceDownLight = Color(0xFFC1395D);
 
-  /// Color: #FF6740E9
-  static const Color priceUpDark = Color(0xFF6740E9);
+  /// Color: #FF16A22F
+  static const Color priceUpDark = Color(0xFF16A22F);
 
-  /// Color: #FF6740E9
-  static const Color priceUpLight = Color(0xFF6740E9);
+  /// Color: #FF16A22F
+  static const Color priceUpLight = Color(0xFF16A22F);
 
   /// Color: #FFFFFFFF
   static const Color quickOptionSelectedTextDark = Color(0xFFFFFFFF);

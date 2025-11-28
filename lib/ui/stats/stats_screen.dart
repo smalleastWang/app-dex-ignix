@@ -77,15 +77,16 @@ class _StatsScreenState extends State<StatsScreen> with TickerProviderStateMixin
           child: BlocBuilder<StatsBloc, StatsState>(
             builder: (context, state) {
               return Scaffold(
+                appBar: AppBar(
+                  title: TitleWidget(title: context.text.stats),
+                ),
                 body: SafeArea(
-                  child: UiSize.screenPaddingHorizontalAndTop(
+                  child: UiSize.screenPaddingHorizontal(
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        TitleWidget(title: context.text.stats),
                         if (!futureFlag) ...[
-                          UiSizeBox.gapVertical(16.w),
                           BlocBuilder<StatsBloc, StatsState>(
                             builder: (context, state) {
                               return Wrap(

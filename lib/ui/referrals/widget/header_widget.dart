@@ -72,7 +72,7 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                           Expanded(
                             child: Column(
                               children: [
-                                UiSizeBox.gapVertical(12.w),
+                                // UiSizeBox.gapVertical(12.w),
                                 Row(
                                   children: [
                                     _bulidInfoItem(
@@ -177,7 +177,7 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                                       onPressed: () async {
                                         WebviewScreenRoute(uri: Uri.parse('https://ignix.gitbook.io/ignix-docs/group-2/referral-program')).push(context);
                                       },
-                                      title: '查看返佣规则',
+                                      title: context.text.referrals_share_now,
                                     ),
                                   ],
                                 )

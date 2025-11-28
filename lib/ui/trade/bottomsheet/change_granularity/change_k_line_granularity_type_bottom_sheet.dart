@@ -59,6 +59,7 @@ class ChangeKLineGranularityTypeBottomSheet extends StatelessWidget {
                       margin: EdgeInsets.only(right: row.last == granularity ? 0 : 8.w),
                       padding: EdgeInsets.symmetric(vertical: 8.w, horizontal: 12.w),
                       decoration: BoxDecoration(
+                        color: isSelected ? ColorName.main : Colors.transparent,
                         border: Border.all(color: isSelected ? ColorName.white : ColorName.ff929292, width: 1.w),
                         borderRadius: BorderRadius.circular(16.w),
                       ),
