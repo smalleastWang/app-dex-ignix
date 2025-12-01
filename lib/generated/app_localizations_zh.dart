@@ -744,7 +744,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get referrals_sheet_your_inviter_code => '上级推荐码';
 
   @override
-  String get referrals_sheet_info => '请输入上级邀请人的推荐码（6位字母数字组合，在他的返佣页面查看）。';
+  String get referrals_sheet_info => '请输入上级邀请人的推荐码（8位字母数字组合，在他的返佣页面查看）。';
 
   @override
   String get referrals_info_1 => '已加入SURF邀请返佣，点击查看更多';

@@ -133,7 +133,7 @@ abstract class UserApiService {
   Future<BaseResponse<RebateInfoItem>> getRebateInfo();
 
   /// 管理-设置推荐人(set referrer)
-  @POST("/account/mrebate/referrer/set")
+  @POST("/account/rebate/set")
   Future<BaseResponse> setReferralCode({
     @Body(nullToAbsent: true) required Map<String, dynamic> params,
   });

@@ -60,20 +60,20 @@ class _CenterState extends State<CenterWidget> {
                   _bulidRowWithItem(
                     context,
                     title: "${context.text.fee_mode_pnl}/${context.text.referrals_flat_fee_referral_rete}",
-                    content: "${value.profitSharing  ?? "--"} / ${value.fixedRebateRate ?? "--"}",
+                    content: "${value.profitSharing != null ? '${value.profitSharing}%' : '--'} / ${value.fixedRebateRate != null ? '${value.fixedRebateRate}%' : '--'}",
                   ),
                   
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
                     context,
                     title: context.text.referrals_total_flat_fee,
-                    content: '${value.totalFee ?? "--"}',
+                    content: '${value.totalFee ?? "--"}'.formatted2,
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
                     context,
                     title: context.text.referrals_total_winnings,
-                    content: '${value.totalProfit ?? "--"}',
+                    content: '${value.totalProfit ?? "--"}'.formatted2,
                   ),
                 ],
               )
