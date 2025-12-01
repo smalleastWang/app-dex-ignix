@@ -88,26 +88,26 @@ class _CenterState extends State<CenterWidget> {
                 children: [
                   _bulidRowWithItem(
                     context,
-                    title: context.text.referrals_total_rebates,
+                    title: context.text.referrals_total_revenue,
                     content: "${value.totalRebate ?? ''}".formatted2,
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
                     context,
-                    title: context.text.referrals_today_rebates,
-                    content: "${value.todayRebate ?? "--"}",
+                    title: context.text.referrals_total_points,
+                    content: "${value.todayPoints ?? "--"}",
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
                     context,
-                    title: context.text.referrals_direct_indirect,
-                    content: '${value.invitedTraders} / ${value.intervalInvited}',
+                    title: context.text.referrals_points_balance,
+                    content: '${value.pointBalance ?? "--"}',
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
                     context,
-                    title: "${context.text.fee_mode_pnl}/${context.text.referrals_flat_fee_referral_rete}",
-                    content: "${value.profitSharing  ?? "--"} / ${value.fixedRebateRate ?? "--"}",
+                    title: context.text.referrals_today_points,
+                    content: "${value.todayPoints ?? '--'}",
                   ),
                 ],
               )

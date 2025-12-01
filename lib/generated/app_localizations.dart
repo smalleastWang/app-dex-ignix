@@ -1430,6 +1430,30 @@ abstract class AppLocalizations {
   /// **'My points data'**
   String get referrals_my_points_data;
 
+  /// No description provided for @referrals_total_revenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Total revenue (\$)'**
+  String get referrals_total_revenue;
+
+  /// No description provided for @referrals_total_points.
+  ///
+  /// In en, this message translates to:
+  /// **'Total points'**
+  String get referrals_total_points;
+
+  /// No description provided for @referrals_points_balance.
+  ///
+  /// In en, this message translates to:
+  /// **'Points balance'**
+  String get referrals_points_balance;
+
+  /// No description provided for @referrals_today_points.
+  ///
+  /// In en, this message translates to:
+  /// **'New points added today'**
+  String get referrals_today_points;
+
   /// No description provided for @referrals_invitee_list.
   ///
   /// In en, this message translates to:

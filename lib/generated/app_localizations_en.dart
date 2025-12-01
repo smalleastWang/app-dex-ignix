@@ -713,6 +713,18 @@ class AppLocalizationsEn extends AppLocalizations {
   String get referrals_my_points_data => 'My points data';
 
   @override
+  String get referrals_total_revenue => 'Total revenue (\$)';
+
+  @override
+  String get referrals_total_points => 'Total points';
+
+  @override
+  String get referrals_points_balance => 'Points balance';
+
+  @override
+  String get referrals_today_points => 'New points added today';
+
+  @override
   String get referrals_invitee_list => 'Invitees List';
 
   @override

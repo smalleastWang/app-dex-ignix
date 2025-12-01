@@ -702,6 +702,18 @@ class AppLocalizationsZh extends AppLocalizations {
   String get referrals_my_points_data => '我的积分数据';
 
   @override
+  String get referrals_total_revenue => '总收益 (\$)';
+
+  @override
+  String get referrals_total_points => '总积分';
+
+  @override
+  String get referrals_points_balance => '积分余额';
+
+  @override
+  String get referrals_today_points => '今日新增积分';
+
+  @override
   String get referrals_invitee_list => '被邀请人列表';
 
   @override
