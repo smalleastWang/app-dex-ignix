@@ -177,7 +177,7 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                                       onPressed: () async {
                                         WebviewScreenRoute(uri: Uri.parse('https://ignix.gitbook.io/ignix-docs/group-2/referral-program')).push(context);
                                       },
-                                      title: context.text.referrals_share_now,
+                                      title: context.text.referrals_look_rule,
                                     ),
                                   ],
                                 )

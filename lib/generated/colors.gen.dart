@@ -260,8 +260,8 @@ class ColorName {
   /// Color: #FF1E1E20
   static const Color iconLight = Color(0xFF1E1E20);
 
-  /// Color: #FFC1395D
-  static const Color klineCandlestickStyleClassicDown = Color(0xFFC1395D);
+  /// Color: #FFB00020
+  static const Color klineCandlestickStyleClassicDown = Color(0xFFB00020);
 
   /// Color: #FF16A22F
   static const Color klineCandlestickStyleClassicUp = Color(0xFF16A22F);
@@ -335,11 +335,11 @@ class ColorName {
   /// Color: #FF111111
   static const Color popupOptionUncheckedTextLight = Color(0xFF111111);
 
-  /// Color: #FFC1395D
-  static const Color priceDownDark = Color(0xFFC1395D);
+  /// Color: #FFB00020
+  static const Color priceDownDark = Color(0xFFB00020);
 
-  /// Color: #FFC1395D
-  static const Color priceDownLight = Color(0xFFC1395D);
+  /// Color: #FFB00020
+  static const Color priceDownLight = Color(0xFFB00020);
 
   /// Color: #FF16A22F
   static const Color priceUpDark = Color(0xFF16A22F);

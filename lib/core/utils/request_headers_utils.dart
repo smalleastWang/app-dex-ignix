@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/env.dart';
 import 'package:ignix/domain/settings/usecase/get_language_use_case.dart';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -24,7 +25,7 @@ class RequestHeadersUtils {
   }
 
   static Future<String> getUserAgent() async {
-    return "surf_one_mobile_app_one_surf_app";
+    return Env.deviceType;
   }
 
   static Future<String> getVersionName() async {

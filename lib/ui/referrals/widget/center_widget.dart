@@ -26,15 +26,13 @@ class _CenterState extends State<CenterWidget> {
   @override
   Widget build(BuildContext context) {
 
-
-
     return BlocSelector<ReferralsBloc, ReferralsState, RebateInfoItem>(
       selector: (state) => state.rebateInfo,
       builder: (context, value) {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            SubTitleWidget(title: '我的邀请数据'),
+            SubTitleWidget(title: context.text.referrals_my_invite_data),
             UiCard.card(
               context,
               Column(
@@ -81,7 +79,7 @@ class _CenterState extends State<CenterWidget> {
               )
             ),
             UiSizeBox.gapVertical(12.w),
-            SubTitleWidget(title: '我的积分数据'),
+            SubTitleWidget(title: context.text.referrals_my_points_data),
             UiCard.card(
               context,
               Column(

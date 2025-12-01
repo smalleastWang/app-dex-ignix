@@ -1,6 +1,7 @@
 import 'package:ignix/core/wrapper/surf_talker_wrapper.dart';
 import 'package:ignix/domain/transfer/req/transfer_action_type.dart';
 import 'package:ignix/ui/campaign/campaign_screen.dart';
+import 'package:ignix/ui/debug/proxy_talker_button.dart';
 import 'package:ignix/ui/debug/widget_test_screen.dart';
 import 'package:ignix/ui/discover/discover_screen.dart';
 import 'package:ignix/ui/discover_search/discover_search_screen.dart';
@@ -44,6 +45,7 @@ part 'app_routes.g.dart';
 
 class AppRoutes {
   static const String talker = "/talker";
+  static const String proxyTalker = "/proxy_talker";
   static const String widgetTest = "/widget_test";
 
   static const String welcome = "/welcome";

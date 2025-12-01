@@ -1418,6 +1418,18 @@ abstract class AppLocalizations {
   /// **'Profit sharing and rebates (\$)'**
   String get referrals_total_winnings;
 
+  /// No description provided for @referrals_my_invite_data.
+  ///
+  /// In en, this message translates to:
+  /// **'My invitation data'**
+  String get referrals_my_invite_data;
+
+  /// No description provided for @referrals_my_points_data.
+  ///
+  /// In en, this message translates to:
+  /// **'My points data'**
+  String get referrals_my_points_data;
+
   /// No description provided for @referrals_invitee_list.
   ///
   /// In en, this message translates to:

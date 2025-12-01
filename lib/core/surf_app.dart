@@ -33,6 +33,7 @@ import 'package:ignix/ui/common/themes/theme/theme_event.dart';
 import 'package:ignix/ui/common/themes/theme/theme_state.dart';
 import 'package:ignix/ui/common/widgets/loading/loading_widget.dart';
 import 'package:ignix/ui/common/widgets/network_latency_listener.dart';
+import 'package:ignix/ui/debug/proxy_talker_button.dart';
 import 'package:ignix/ui/debug/talker_floating_button.dart';
 import 'package:ignix/ui/settings_about_us/upload/download_manager.dart';
 import 'package:ignix/ui/settings_about_us/upload/update_dialog.dart';
@@ -108,6 +109,7 @@ class _SurfAppState extends State<SurfApp> with WidgetsBindingObserver {
                                       children: [
                                         LoadingWidget(child: NetworkLatencyListener(child: child!)),
                                         (Env.isSit || kDebugMode) ? TalkerFloatingButton() : SizedBox.shrink(),
+                                        // (Env.isSit || kDebugMode) ? ProxyTalkerButton() : SizedBox.shrink(),
                                       ],
                                     ),
                                   ),

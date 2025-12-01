@@ -37,7 +37,7 @@ class UserAssetsTopic implements WebSocketTopic {
   static final UserAssetsTopic instance = UserAssetsTopic._();
 
   @override
-  String get value => 'asset';
+  String get value => 'dex_asset';
 }
 
 class PoolTopic implements WebSocketTopic {

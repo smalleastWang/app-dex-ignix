@@ -291,6 +291,8 @@
   "referrals_total_flat_fee": "Fixed commission rebate ($)",
   "referrals_total_profit_share": "Total Profit Share ($)",
   "referrals_total_winnings": "Profit sharing and rebates ($)",
+  "referrals_my_invite_data": "My invitation data",
+  "referrals_my_points_data": "My points data",
   "referrals_invitee_list": "Invitees List",
   "referrals_rebates_history": "Rebates History",
   "referrals_user_id": "User ID",

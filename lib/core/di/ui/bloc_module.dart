@@ -133,6 +133,7 @@ import 'package:ignix/ui/common/bloc/auth/auth_bloc.dart';
 import 'package:ignix/ui/common/bloc/network_latency/network_latency_bloc.dart';
 import 'package:ignix/ui/common/themes/theme/theme_bloc.dart';
 import 'package:ignix/ui/common/widgets/loading/bloc/loading_bloc.dart';
+import 'package:ignix/ui/debug/bloc/proxy_talker_bloc.dart';
 import 'package:ignix/ui/discover/bloc/discover/discover_bloc.dart';
 import 'package:ignix/ui/trade/bloc/innovation/innovation_bloc.dart';
 import 'package:ignix/ui/discover/bloc/public_trade/public_trade_bloc.dart';
@@ -186,6 +187,7 @@ class BLoCModule {
     );
 
     getIt.registerFactory(() => LoadingBloc());
+    getIt.registerFactory(() => ProxyTalkerBloc());
 
     getIt.registerFactory(() => WelcomeBloc(
           getIt<NonceForLoginUseCase>(),

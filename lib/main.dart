@@ -18,8 +18,12 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'dart:io';
 
 void main() async {
+  if (kDebugMode) {
+    // HttpOverrides.global = _DebugProxyHttpOverrides();
+  }
   WidgetsFlutterBinding.ensureInitialized();
   await setupPreferredOrientations();
 
@@ -65,3 +69,12 @@ initializeFirebase() async {
     };
   }
 }
+// class _DebugProxyHttpOverrides extends HttpOverrides {
+//   @override
+//   HttpClient createHttpClient(SecurityContext? context) {
+//     final client = super.createHttpClient(context);
+//     client.findProxy = (uri) => 'PROXY 127.0.0.1:9090';
+//     client.badCertificateCallback = (cert, host, port) => true;
+//     return client;
+//   }
+// }

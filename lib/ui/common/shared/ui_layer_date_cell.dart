@@ -8,6 +8,7 @@ import 'package:ignix/ui/common/shared/ui_text.dart';
 import 'package:ignix/ui/common/widgets/price_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:ignix/ui/trade/widget/k_line/types/candlestick_style_type.dart';
 
 class SurfCardDataRow {
   String? coinName;
@@ -659,10 +660,10 @@ class UiLayerDateCell {
           height: 26.w,
           decoration: BoxDecoration(
             color: title.startsWith("-")
-                ? context.colorScheme.error
+                ? CandlestickStyleType.classic.downColor
                 : title.startsWith("+")
-                    ? context.colorScheme.primary
-                    : context.colorScheme.onPrimary,
+                    ? CandlestickStyleType.classic.upColor
+                    : context.colorScheme.error,
             borderRadius: BorderRadius.circular(8.w),
           ),
           child: Center(

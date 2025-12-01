@@ -289,6 +289,8 @@
   "referrals_total_flat_fee": "固定手续费返佣 ($)",
   "referrals_total_profit_share": "总盈利分成 ($)",
   "referrals_total_winnings": "盈利分成返佣 ($)",
+  "referrals_my_invite_data": "我的邀请数据",
+  "referrals_my_points_data": "我的积分数据",
   "referrals_profit_share_referral_rete": "盈利分成返佣比例",
   "referrals_flat_fee_referral_rete": "固定手续费返佣比例",
   "referrals_invitee_list": "被邀请人列表",

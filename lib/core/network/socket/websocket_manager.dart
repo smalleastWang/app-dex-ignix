@@ -1,6 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
+import 'package:ignix/core/env.dart';
 import 'package:ignix/domain/shared/usecase/network_latency_checker_use_case.dart';
 
 import 'package:ignix/core/extensions/dynamic_ext.dart';
@@ -88,10 +90,9 @@ class WebsocketManager {
         _scheduleReconnect(DisconnectReason.networkError);
         return;
       }
-
       Uri socketUrl = Uri.parse(NetworkConstants.wssBaseUrl).replace(
         path: "ws/public/realtime",
-        queryParameters: {"PLATFORM": await RequestHeadersUtils.getPlatform(), "Authorization": _userToken},
+        queryParameters: { "PLATFORM": await RequestHeadersUtils.getPlatform(), "Authorization": _userToken, "app_id": Env.appId},
       );
 
       if (isLinkDesktopWallet == true) {
@@ -103,6 +104,7 @@ class WebsocketManager {
       "WebSocket, connect url = $socketUrl".log();
 
       _channel = IOWebSocketChannel.connect(socketUrl, headers: await RequestHeadersUtils.getRequestHeaders());
+      
       "WebSocket, connect success".log();
 
       _updateState(WebSocketState.connected);
@@ -157,6 +159,8 @@ class WebsocketManager {
       _handleDisconnection(DisconnectReason.networkError);
     }
   }
+
+
 
   DisconnectReason _classifyDisconnectReason(int? closeCode, String? closeReason) {
     if (closeCode == null) return DisconnectReason.unknown;

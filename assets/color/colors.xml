@@ -25,8 +25,8 @@
 
     <color name="price_up_dark">#FF16A22F</color>
     <color name="price_up_light">#FF16A22F</color>
-    <color name="price_down_dark">#FFC1395D</color>
-    <color name="price_down_light">#FFC1395D</color>
+    <color name="price_down_dark">#FFB00020</color>
+    <color name="price_down_light">#FFB00020</color>
 
     <color name="tab_indicator_dark">#FF6740E9</color>
     <color name="tab_indicator_light">#FF6740E9</color>
@@ -170,7 +170,7 @@
     <color name="kline_grid_light">#FF1E1E20</color>
     
     <color name="kline_candlestick_style_classic_up">#FF16A22F</color>
-    <color name="kline_candlestick_style_classic_down">#FFC1395D</color>
+    <color name="kline_candlestick_style_classic_down">#FFB00020</color>
     <color name="kline_candlestick_style_surf_up">#FF6740E9</color>
     <color name="kline_candlestick_style_surf_down">#FFE72E2E</color>
 
