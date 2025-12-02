@@ -260,17 +260,17 @@ class ColorName {
   /// Color: #FF1E1E20
   static const Color iconLight = Color(0xFF1E1E20);
 
-  /// Color: #FFB00020
-  static const Color klineCandlestickStyleClassicDown = Color(0xFFB00020);
-
   /// Color: #FF16A22F
-  static const Color klineCandlestickStyleClassicUp = Color(0xFF16A22F);
+  static const Color klineCandlestickStyleClassicDown = Color(0xFF16A22F);
 
-  /// Color: #FFE72E2E
-  static const Color klineCandlestickStyleSurfDown = Color(0xFFE72E2E);
+  /// Color: #FFB00020
+  static const Color klineCandlestickStyleClassicUp = Color(0xFFB00020);
 
   /// Color: #FF6740E9
-  static const Color klineCandlestickStyleSurfUp = Color(0xFF6740E9);
+  static const Color klineCandlestickStyleSurfDown = Color(0xFF6740E9);
+
+  /// Color: #FFE72E2E
+  static const Color klineCandlestickStyleSurfUp = Color(0xFFE72E2E);
 
   /// Color: #FFF7931A
   static const Color klineCrosshairDark = Color(0xFFF7931A);

@@ -1273,6 +1273,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get trade_open_orders => 'Open Orders';
 
   @override
+  String get trade_order_book => 'Order book';
+
+  @override
   String get trade_symbol => 'Symbol';
 
   @override

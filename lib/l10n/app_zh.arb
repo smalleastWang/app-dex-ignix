@@ -533,6 +533,7 @@
   "trade_short": "做空",
   "trade_active_positions": "持仓",
   "trade_open_orders": "挂单",
+  "trade_order_book": "订单簿",
   "trade_symbol": "交易对",
   "trade_size_leverage": "数量 / 杠杆",
   "trade_pnl": "盈亏 ($)",

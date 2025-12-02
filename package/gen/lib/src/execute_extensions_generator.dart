@@ -31,6 +31,9 @@ class ExecuteExtensionsGenerator extends GeneratorForAnnotation<GenerateExecuteE
       final paramsSig = _paramsSignature(method);
       final argsCall = _argsCall(method);
       _collectImportUris(method.returnType, importUris);
+      for (final p in method.parameters) {
+        _collectImportUris(p.type, importUris);
+      }
 
       if (returnType.startsWith('Future<BaseResponse<')) {
         final inner = _extractInner(returnType, 'Future<BaseResponse<');
@@ -38,10 +41,16 @@ class ExecuteExtensionsGenerator extends GeneratorForAnnotation<GenerateExecuteE
         continue;
       }
 
+      // Handle raw BaseResponse without type arguments
+      if (returnType == 'Future<BaseResponse>' || returnType.startsWith('Future<BaseResponse>')) {
+        methodsOut.writeln("Future<Either<Failure, dynamic>> ${name}E($paramsSig) { return executeRequest(() => $name($argsCall)); }");
+        continue;
+      }
+
       if (returnType.startsWith('Future<HttpResponse<')) {
         final inner = _extractInner(returnType, 'Future<HttpResponse<');
         if (inner == 'void') {
-          methodsOut.writeln("Future<Either<Failure, void>> ${name}E($paramsSig) async { final resp = await $name($argsCall); final code = resp.response.statusCode ?? 0; if (code == 200 || code == 204) { return const Right(null); } return Left(Failure.server(errno: code.toString(), message: 'Ping failed')); }");
+          methodsOut.writeln("Future<Either<Failure, Unit>> ${name}E($paramsSig) async { final resp = await $name($argsCall); final code = resp.response.statusCode ?? 0; if (code == 200 || code == 204) { return const Right(unit); } return Left(Failure.server(errno: code.toString(), message: 'Ping failed')); }");
         } else {
           methodsOut.writeln("Future<Either<Failure, $inner>> ${name}E($paramsSig) async { final resp = await $name($argsCall); return Right(resp.data); }");
         }
@@ -109,7 +118,7 @@ String _extractInner(String type, String prefix) {
   final start = type.indexOf(prefix);
   if (start == -1) return '';
   final chars = type.substring(start + prefix.length).runes.toList();
-  int depth = 0;
+  int depth = 1;
   final buf = StringBuffer();
   for (int i = 0; i < chars.length; i++) {
     final ch = String.fromCharCode(chars[i]);
@@ -117,10 +126,11 @@ String _extractInner(String type, String prefix) {
       depth++;
       buf.write(ch);
     } else if (ch == '>') {
+      // Close current generic scope; stop when top-level closes
+      depth--;
       if (depth == 0) {
         break;
       }
-      depth--;
       buf.write(ch);
     } else {
       buf.write(ch);

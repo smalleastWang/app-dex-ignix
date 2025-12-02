@@ -48,6 +48,9 @@ import 'package:ignix/ui/trade/bottomsheet/margin_mode/margin_mode_bottom_sheet.
 import 'package:ignix/ui/trade/bottomsheet/open_order_confirm/open_order_confirm_bottom_sheet.dart';
 import 'package:ignix/ui/trade/bottomsheet/position_mode/position_mode_bottom_sheet.dart';
 import 'package:ignix/ui/trade/bottomsheet/settings/settings_bottom_sheet.dart';
+import 'package:ignix/ui/trade/order_book/bloc/order_book_bloc.dart';
+import 'package:ignix/ui/trade/order_book/bloc/order_book_event.dart';
+import 'package:ignix/ui/trade/order_book/tab_order_book_screen.dart';
 import 'package:ignix/ui/trade/widget/k_line/k_line_chart_widget.dart';
 import 'package:ignix/ui/trade/widget/pair_info_and_favorite_widget.dart';
 import 'package:ignix/ui/trade/widget/popup_limit_market_selector.dart';
@@ -180,12 +183,14 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
               create: (context) => getIt<ActivePositionBloc>()..add(ActivePositionEvent.initial()),
             ),
             BlocProvider<OpenOrderBloc>(create: (context) => getIt<OpenOrderBloc>()..add(OpenOrderEvent.initial())),
+            BlocProvider<OrderBookBloc>(create: (context) => getIt<OrderBookBloc>()..add(OrderBookEvent.initial(pairId: widget.pairId))),
             BlocProvider<PublicTradeBloc>(
               create: (context) => getIt<PublicTradeBloc>()..add(PublicTradeEvent.initialize()),
             ),
           ],
           child: BlocBuilder<TradeBloc, TradeState>(
             builder: (context, tradeState) {
+              
               return BlocListener<NetworkLineBloc, NetworkLineState>(
                 listener: (context, state) {
                   _tradeBloc.add(
@@ -372,7 +377,6 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
                                     ),
                                     onTap: () async {
                                       if (_currentIndex == 0) return;
-
                                       getIt<ActivePositionBloc>().add(ActivePositionEvent.initial());
                                       _switchTab(0);
                                     },
@@ -402,6 +406,36 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
 
                                       getIt<OpenOrderBloc>().add(OpenOrderEvent.initial());
                                       _switchTab(1);
+                                    },
+                                  ),
+                                  UiSizeBox.gapHorizontal(12.w),
+                                  InkWell(
+                                    child: Container(
+                                      decoration: BoxDecoration(
+                                        border: _currentIndex == 2
+                                            ? Border(
+                                                bottom: BorderSide(color: context.themeColors.tabIndicator, width: 2.w),
+                                              )
+                                            : null,
+                                      ),
+                                      padding: EdgeInsets.only(top: 10.w, bottom: 10.w),
+                                      alignment: Alignment.bottomCenter,
+                                      child: context.text.trade_order_book.toText(
+                                        _currentIndex == 2
+                                            ? context.themeColors.tabSelectedText
+                                            : context.themeColors.tabUnselectedText,
+                                        12.sp,
+                                        fontWeight: FontWeight.w500,
+                                      ),
+                                    ),
+                                    onTap: () async {
+                                      if (_currentIndex == 2) return;
+                                      context.read<OrderBookBloc>().add(
+                                        OrderBookEvent.initial(
+                                          pairId: tradeState.uiNeedShowParams?.pairInfo?.pairId ?? TradeConfigConstants.defaultBtcUsdtPairId,
+                                        ),
+                                      );
+                                      _switchTab(2);
                                     },
                                   ),
                                 ],
@@ -474,7 +508,7 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
                                 padding: EdgeInsets.all(16.w).copyWith(bottom: 0),
                                 child: IndexedStack(
                                   index: _currentIndex,
-                                  children: [TabActivePositionScreen(), TabOpenOrderScreen()],
+                                  children: [TabActivePositionScreen(), TabOpenOrderScreen(), TabOrderBookScreen()],
                                 ),
                               ),
                       ),

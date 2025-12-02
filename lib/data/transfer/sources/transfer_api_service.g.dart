@@ -282,6 +282,38 @@ class _TransferApiService implements TransferApiService {
     return _value;
   }
 
+  @override
+  Future<BaseResponse<TradeOrderBookResp>> getTradeOrderBook({
+    required String pairId,
+  }) async {
+    final _extra = <String, dynamic>{};
+    final queryParameters = <String, dynamic>{r'pair_id': pairId};
+    final _headers = <String, dynamic>{};
+    const Map<String, dynamic>? _data = null;
+    final _options = _setStreamType<BaseResponse<TradeOrderBookResp>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/public/trade/order/book',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
+    );
+    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
+    late BaseResponse<TradeOrderBookResp> _value;
+    try {
+      _value = BaseResponse<TradeOrderBookResp>.fromJson(
+        _result.data!,
+        (json) => TradeOrderBookResp.fromJson(json as Map<String, dynamic>),
+      );
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options);
+      rethrow;
+    }
+    return _value;
+  }
+
   RequestOptions _setStreamType<T>(RequestOptions requestOptions) {
     if (T != dynamic &&
         !(requestOptions.responseType == ResponseType.bytes ||

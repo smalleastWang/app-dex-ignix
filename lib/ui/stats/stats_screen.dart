@@ -72,8 +72,8 @@ class _StatsScreenState extends State<StatsScreen> with TickerProviderStateMixin
         return BlocProvider(
           create: (_) => getIt<StatsBloc>()
             ..add(StatsEvent.getPublicPairProfitStats())
-            ..add(StatsEvent.getAccountPairProfitStats())
-            ..add(StatsEvent.getPlatformStatus()),
+            ..add(StatsEvent.getAccountPairProfitStats()),
+            // ..add(StatsEvent.getPlatformStatus()),
           child: BlocBuilder<StatsBloc, StatsState>(
             builder: (context, state) {
               return Scaffold(
@@ -99,7 +99,7 @@ class _StatsScreenState extends State<StatsScreen> with TickerProviderStateMixin
                                   ),
                                   _buildItemChip(
                                     context.text.stats_total_traders,
-                                    "${state.dailyStatus.totalTrader ?? ''}",
+                                    "${state.dailyStatus.totalTrader ?? ''}".formattedOfUnit,
                                   ),
                                   _buildItemChip(
                                     context.text.stats_platform_total_fee_savings,

@@ -54,7 +54,7 @@ class _CenterState extends State<CenterWidget> {
                   _bulidRowWithItem(
                     context,
                     title: context.text.referrals_direct_indirect,
-                    content: '${value.invitedTraders} / ${value.intervalInvited}',
+                    content: '${value.invitedTraders ?? "--"} / ${value.intervalInvited ?? "--"}',
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
@@ -89,19 +89,19 @@ class _CenterState extends State<CenterWidget> {
                   _bulidRowWithItem(
                     context,
                     title: context.text.referrals_total_revenue,
-                    content: "${value.totalRebate ?? ''}".formatted2,
+                    content: '--',
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
                     context,
                     title: context.text.referrals_total_points,
-                    content: "${value.todayPoints ?? "--"}",
+                    content: "${value.totalPoints ?? "--"}",
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(
                     context,
                     title: context.text.referrals_points_balance,
-                    content: '${value.pointBalance ?? "--"}',
+                    content: '${value.pointBalance ?? "--"}'.formatted2,
                   ),
                   UiSizeBox.gapVertical(12.w),
                   _bulidRowWithItem(

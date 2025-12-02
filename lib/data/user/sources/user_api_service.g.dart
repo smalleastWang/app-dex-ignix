@@ -629,7 +629,7 @@ class _UserApiService implements UserApiService {
       Options(method: 'POST', headers: _headers, extra: _extra)
           .compose(
             _dio.options,
-            '/account/mrebate/referrer/set',
+            '/account/rebate/set',
             queryParameters: queryParameters,
             data: _data,
           )

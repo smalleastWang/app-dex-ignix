@@ -1243,6 +1243,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get trade_open_orders => '挂单';
 
   @override
+  String get trade_order_book => '订单簿';
+
+  @override
   String get trade_symbol => '交易对';
 
   @override

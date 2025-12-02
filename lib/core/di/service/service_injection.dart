@@ -1,4 +1,5 @@
 import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/network/socket/websocket_manager_v1.dart';
 import 'package:ignix/domain/pool/usecase/get_pair_list_use_case.dart';
 import 'package:ignix/domain/pool/usecase/get_pool_pair_innovation_list_use_case.dart';
 import 'package:ignix/domain/pool/usecase/get_pool_pair_favorite_list_use_case.dart';
@@ -6,7 +7,6 @@ import 'package:ignix/domain/pool/usecase/get_pool_pair_menu_list_use_case.dart'
 import 'package:ignix/domain/pool/usecase/get_pool_pair_new_listing_list_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_trade_list_use_case.dart';
 import 'package:ignix/domain/public/usecase/get_trading_config_use_case.dart';
-import 'package:ignix/domain/shared/repositories/link_desktop_wallet_repository.dart';
 import 'package:ignix/domain/shared/usecase/get_decimal_config_use_case.dart';
 import 'package:ignix/domain/shared/usecase/get_websocket_data_stream_use_case.dart';
 import 'package:ignix/domain/shared/usecase/get_websocket_state_stream_use_case.dart';
@@ -22,7 +22,6 @@ import 'package:ignix/service/decimal_config_service.dart';
 import 'package:ignix/service/favorite_service.dart';
 import 'package:ignix/service/global_service.dart';
 import 'package:ignix/service/innovation_service.dart';
-import 'package:ignix/service/link_desktop_wallet_service.dart';
 import 'package:ignix/service/meme_service.dart';
 import 'package:ignix/service/network_latency_monitor_service.dart';
 import 'package:ignix/service/new_listing_service.dart';
@@ -32,6 +31,7 @@ import 'package:ignix/service/trade_fill_service.dart';
 import 'package:ignix/service/trading_config_service.dart';
 import 'package:ignix/service/user_assets_service.dart';
 import 'package:ignix/service/websocket_dispatch_service.dart';
+import 'package:ignix/service/websocket_dispatch_service_v1.dart';
 import 'package:ignix/ui/settings/bloc/account_bloc.dart';
 
 class ServiceInjection {
@@ -40,6 +40,11 @@ class ServiceInjection {
       WebsocketDispatchService(
         getIt<GetWebsocketDataStreamUseCase>(),
         getIt<GetWebsocketStateStreamUseCase>(),
+      ),
+    );
+    getIt.registerSingleton<WebsocketDispatchServiceV1>(
+      WebsocketDispatchServiceV1(
+        getIt<WebsocketManagerV1>(),
       ),
     );
 
@@ -83,10 +88,6 @@ class ServiceInjection {
 
     getIt.registerSingleton<CoinService>(
       CoinService(getIt<GetPublicCoinListUseCase>()),
-    );
-
-    getIt.registerFactoryParam<LinkDesktopWalletService, String, void>(
-      (param1, param2) => LinkDesktopWalletService(getIt<LinkDesktopWalletRepository>(param1: param1)),
     );
 
     getIt.registerSingleton<AccountTradeService>(

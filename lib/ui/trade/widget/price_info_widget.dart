@@ -3,6 +3,7 @@ import 'package:ignix/core/extensions/string_ext.dart';
 import 'package:ignix/core/utils/number_utils.dart';
 import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
+import 'package:ignix/ui/common/utils/string_utils.dart';
 import 'package:ignix/ui/common/widgets/hourly_countdown.dart';
 import 'package:ignix/ui/common/widgets/number_color_text.dart';
 import 'package:ignix/ui/common/widgets/price_text.dart';
@@ -24,6 +25,13 @@ class _PriceInfoWidgetState extends State<PriceInfoWidget> {
   Widget build(BuildContext context) {
     return BlocBuilder<TradeBloc, TradeState>(
       builder: (BuildContext context, TradeState state) {
+        String changePercentage = state.uiNeedShowParams?.pairInfo?.tradePairPrice?.changePercentage ?? "";
+        if (changePercentage.isNotEmpty) {
+          changePercentage = NumberUtils.formatFixed(
+            NumberUtils.multiply(changePercentage, "100"),
+            precision: 2,
+          );
+        }
         return Padding(
           padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 16.w),
           child: Row(
@@ -45,7 +53,7 @@ class _PriceInfoWidgetState extends State<PriceInfoWidget> {
                     ),
                     UiSizeBox.gapVertical(12.w),
                     NumberColorText(
-                      state.uiNeedShowParams?.pairInfo?.tradePairPrice?.changePercentage,
+                      changePercentage,
                       context.ts.priceUp.sp10.w600.style,
                       context.ts.priceDown.sp10.w600.style,
                       context.ts.labelValue.sp10.w500.style,

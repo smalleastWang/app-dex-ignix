@@ -10,7 +10,7 @@ class AllTickerTopic implements WebSocketTopic {
   static final AllTickerTopic instance = AllTickerTopic._();
 
   @override
-  String get value => 'all_ticker';
+  String get value => 'dex_all_ticker';
 }
 
 class PositionTopic implements WebSocketTopic {
@@ -19,7 +19,7 @@ class PositionTopic implements WebSocketTopic {
   static final PositionTopic instance = PositionTopic._();
 
   @override
-  String get value => 'position';
+  String get value => 'dex_position';
 }
 
 class OpenOrdersTopic implements WebSocketTopic {
@@ -28,7 +28,7 @@ class OpenOrdersTopic implements WebSocketTopic {
   static final OpenOrdersTopic instance = OpenOrdersTopic._();
 
   @override
-  String get value => 'trade';
+  String get value => 'dex_trade';
 }
 
 class UserAssetsTopic implements WebSocketTopic {
@@ -55,7 +55,7 @@ class PublicTradeTopic implements WebSocketTopic {
   static final PublicTradeTopic instance = PublicTradeTopic._();
 
   @override
-  String get value => 'public_trade';
+  String get value => 'dex_public_trade';
 }
 
 class CrossEquityTopic implements WebSocketTopic {
@@ -64,11 +64,11 @@ class CrossEquityTopic implements WebSocketTopic {
   static final CrossEquityTopic instance = CrossEquityTopic._();
 
   @override
-  String get value => 'cross_equity';
+  String get value => 'dex_cross_equity';
 }
 
 class TickerTopic implements WebSocketTopic {
-  static final String prefix = "ticker.";
+  static final String prefix = "dex_ticker.";
   final String pairID;
 
   TickerTopic(this.pairID);
@@ -83,5 +83,15 @@ class TradeFillTopic implements WebSocketTopic {
   static final TradeFillTopic instance = TradeFillTopic._();
 
   @override
-  String get value => 'trade_fill';
+  String get value => 'dex_trade_fill';
+}
+
+
+class OrdersBookTopic implements WebSocketTopic {
+  OrdersBookTopic._();
+
+  static final OrdersBookTopic instance = OrdersBookTopic._();
+
+  @override
+  String get value => 'order_book';
 }

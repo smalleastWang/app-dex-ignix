@@ -539,6 +539,7 @@
   "trade_short": "Short",
   "trade_active_positions": "Active Positions",
   "trade_open_orders": "Open Orders",
+  "trade_order_book": "Order book",
   "trade_symbol": "Symbol",
   "trade_size_leverage": "Size / Leverage",
   "trade_pnl": "PNL ($)",

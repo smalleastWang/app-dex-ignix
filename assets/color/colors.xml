@@ -169,10 +169,10 @@
     <color name="kline_grid_dark">#FFFFFFFF</color>
     <color name="kline_grid_light">#FF1E1E20</color>
     
-    <color name="kline_candlestick_style_classic_up">#FF16A22F</color>
-    <color name="kline_candlestick_style_classic_down">#FFB00020</color>
-    <color name="kline_candlestick_style_surf_up">#FF6740E9</color>
-    <color name="kline_candlestick_style_surf_down">#FFE72E2E</color>
+    <color name="kline_candlestick_style_classic_up">#FFB00020</color>
+    <color name="kline_candlestick_style_classic_down">#FF16A22F</color>
+    <color name="kline_candlestick_style_surf_up">#FFE72E2E</color>
+    <color name="kline_candlestick_style_surf_down">#FF6740E9</color>
 
     <color name="main">#FF6740E9</color>    
     <color name="red">#FFFF4949</color>

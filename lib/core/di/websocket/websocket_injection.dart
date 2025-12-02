@@ -1,8 +1,7 @@
 import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/network/socket/websocket_manager.dart';
-import 'package:ignix/data/shared/repositories/link_desktop_wallet_repository_impl.dart';
+import 'package:ignix/core/network/socket/websocket_manager_v1.dart';
 import 'package:ignix/data/shared/repositories/websocket_repository_impl.dart';
-import 'package:ignix/domain/shared/repositories/link_desktop_wallet_repository.dart';
 import 'package:ignix/domain/shared/repositories/websocket_repository.dart';
 import 'package:ignix/domain/shared/usecase/connect_websocket_use_case.dart';
 import 'package:ignix/domain/shared/usecase/disconnect_websocket_use_case.dart';
@@ -24,6 +23,13 @@ class WebSocketInjection {
         networkLatencyCheckerUseCase: getIt<NetworkLatencyCheckerUseCase>(),
       ),
     );
+    getIt.registerSingleton<WebsocketManagerV1>(
+      WebsocketManagerV1(
+        userToken: await getIt<GetUserTokenUseCase>().call(params: null),
+        networkLatencyCheckerUseCase: getIt<NetworkLatencyCheckerUseCase>(),
+      ),
+    );
+
     getIt.registerSingleton<WebSocketRepository>(
       WebSocketRepositoryImpl(manager: getIt<WebsocketManager>()),
     );
@@ -54,17 +60,6 @@ class WebSocketInjection {
 
     getIt.registerSingleton<GetWebsocketStateStreamUseCase>(
       GetWebsocketStateStreamUseCase(getIt<WebSocketRepository>()),
-    );
-
-    /// link desktop wallet
-    getIt.registerFactoryParam<LinkDesktopWalletRepository, String, void>(
-      (param1, param2) => LinkDesktopWalletRepositoryImpl(
-        manager: WebsocketManager(
-          isLinkDesktopWallet: true,
-          apiKey: param1,
-          networkLatencyCheckerUseCase: getIt<NetworkLatencyCheckerUseCase>(),
-        ),
-      ),
     );
   }
 }

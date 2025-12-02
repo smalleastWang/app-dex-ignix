@@ -60,6 +60,10 @@ class WebviewBloc extends Bloc<WebviewEvent, WebviewState> {
           });
         },
       ))
+      ..addJavaScriptChannel('ActivityTrade', onMessageReceived: (JavaScriptMessage message) {
+        // print('JS调用Flutter: ${message.message}');
+        // TODO: JS调用Flutter 立即交易
+      })
       ..loadRequest(event.uri);
   }
 

@@ -2474,6 +2474,12 @@ abstract class AppLocalizations {
   /// **'Open Orders'**
   String get trade_open_orders;
 
+  /// No description provided for @trade_order_book.
+  ///
+  /// In en, this message translates to:
+  /// **'Order book'**
+  String get trade_order_book;
+
   /// No description provided for @trade_symbol.
   ///
   /// In en, this message translates to:

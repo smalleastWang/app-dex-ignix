@@ -1,4 +1,6 @@
 import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/network/socket/websocket_manager_v1.dart';
+import 'package:ignix/data/transfer/sources/transfer_api_service.dart';
 import 'package:ignix/domain/market/usecase/get_k_line_data_use_case.dart';
 import 'package:ignix/domain/pool/usecase/click_search_pair_use_case.dart';
 import 'package:ignix/domain/pool/usecase/discover_search_history_delete_use_case.dart';
@@ -128,6 +130,7 @@ import 'package:ignix/service/trade_fill_service.dart';
 import 'package:ignix/service/trading_config_service.dart';
 import 'package:ignix/service/user_assets_service.dart';
 import 'package:ignix/service/websocket_dispatch_service.dart';
+import 'package:ignix/service/websocket_dispatch_service_v1.dart';
 import 'package:ignix/ui/campaign/bloc/campaign_bloc.dart';
 import 'package:ignix/ui/common/bloc/auth/auth_bloc.dart';
 import 'package:ignix/ui/common/bloc/network_latency/network_latency_bloc.dart';
@@ -168,6 +171,7 @@ import 'package:ignix/ui/trade/bloc/trade_bloc.dart';
 import 'package:ignix/ui/trade/bottomsheet/close_order_confirm/close_order_confirm_bloc.dart';
 import 'package:ignix/ui/trade/bottomsheet/pair_selector/bloc/pair_selector_bottom_sheet_bloc.dart';
 import 'package:ignix/ui/trade/bottomsheet/reverse_order_confirm/reverse_order_confirm_bloc.dart';
+import 'package:ignix/ui/trade/order_book/bloc/order_book_bloc.dart';
 import 'package:ignix/ui/trade_active_position/bloc/active_position_bloc.dart';
 import 'package:ignix/ui/trade_active_position/bottomsheet/position_details/position_detail_bloc.dart';
 import 'package:ignix/ui/trade_open_order/bloc/open_order_bloc.dart';
@@ -363,6 +367,12 @@ class BLoCModule {
           getIt<AccountTradeService>(),
           getIt<SubmitUpdateOpenOrderTpslUseCase>(),
           getIt<CancelOrderUseCase>(),
+        ));
+
+    getIt.registerFactory(() => OrderBookBloc(
+          getIt<WebsocketManagerV1>(),
+          getIt<WebsocketDispatchServiceV1>(),
+          getIt<TransferApiService>(),
         ));
 
     getIt.registerFactory(

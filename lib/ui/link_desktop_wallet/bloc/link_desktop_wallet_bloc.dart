@@ -6,7 +6,6 @@ import 'package:ignix/domain/user/usecase/apply_for_login_use_case.dart';
 import 'package:ignix/domain/user/usecase/get_qr_status_use_case.dart';
 import 'package:ignix/domain/user/usecase/save_has_seen_welcome_use_case.dart';
 import 'package:ignix/domain/user/usecase/save_user_token_use_case.dart';
-import 'package:ignix/service/link_desktop_wallet_service.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:ignix/ui/link_desktop_wallet/types/qr_status.dart';
 import 'package:permission_handler/permission_handler.dart';
@@ -21,7 +20,6 @@ class LinkDesktopWalletBloc extends Bloc<LinkDesktopWalletEvent, LinkDesktopWall
   final SaveHasSeenWelcomeUseCase _saveHasSeenWelcomeUseCase;
   final RefreshWebsocketUserTokenUseCase _refreshWebsocketUserTokenUseCase;
 
-  LinkDesktopWalletService? _linkDesktopWalletService;
   StreamSubscription<LoginAppGrant>? _loginAppGrantSubscription;
 
   LinkDesktopWalletBloc(
@@ -40,7 +38,6 @@ class LinkDesktopWalletBloc extends Bloc<LinkDesktopWalletEvent, LinkDesktopWall
   @override
   Future<void> close() {
     _loginAppGrantSubscription?.cancel();
-    _linkDesktopWalletService?.unsubscribe();
     return super.close();
   }
 
@@ -55,23 +52,6 @@ class LinkDesktopWalletBloc extends Bloc<LinkDesktopWalletEvent, LinkDesktopWall
 
   Future<void> _onScan(Scan event, Emitter<LinkDesktopWalletState> emit) async {
     emit(LinkDesktopWalletState.linking());
-
-    // 建立长链接
-    // _linkDesktopWalletService?.unsubscribe();
-    // _linkDesktopWalletService = getIt<LinkDesktopWalletService>(param1: event.code);
-    // await _linkDesktopWalletService?.initialize();
-
-    // _loginAppGrantSubscription?.cancel();
-    // _loginAppGrantSubscription = _linkDesktopWalletService?.getLoginAppGrantStream().listen((loginAppGrant) async {
-    //   if (loginAppGrant.type == LoginAppGrantType.allow && loginAppGrant.token != null) {
-    //     await _saveUserTokenUseCase.call(params: loginAppGrant.token!);
-    //     await _saveHasSeenWelcomeUseCase.call(params: true);
-    //     await _refreshWebsocketUserTokenUseCase.call(params: loginAppGrant.token!);
-    //     add(LinkDesktopWalletEvent.linkSuccess());
-    //   } else {
-    //     add(LinkDesktopWalletEvent.linkFailure(message: "login deny"));
-    //   }
-    // });
 
     // await Future.delayed(const Duration(seconds: 1));
     // 扫码完成 发申请登录

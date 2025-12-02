@@ -69,12 +69,12 @@ initializeFirebase() async {
     };
   }
 }
-// class _DebugProxyHttpOverrides extends HttpOverrides {
-//   @override
-//   HttpClient createHttpClient(SecurityContext? context) {
-//     final client = super.createHttpClient(context);
-//     client.findProxy = (uri) => 'PROXY 127.0.0.1:9090';
-//     client.badCertificateCallback = (cert, host, port) => true;
-//     return client;
-//   }
-// }
+class _DebugProxyHttpOverrides extends HttpOverrides {
+  @override
+  HttpClient createHttpClient(SecurityContext? context) {
+    final client = super.createHttpClient(context);
+    client.findProxy = (uri) => 'PROXY 127.0.0.1:9090';
+    client.badCertificateCallback = (cert, host, port) => true;
+    return client;
+  }
+}

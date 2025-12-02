@@ -1,6 +1,7 @@
 import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/env.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
+import 'package:ignix/core/network/socket/websocket_manager_v1.dart';
 import 'package:ignix/core/utils/request_headers_utils.dart';
 import 'package:ignix/domain/public/usecase/get_app_info_use_case.dart';
 import 'package:ignix/domain/shared/entities/websocket_topics_constants.dart';
@@ -22,6 +23,7 @@ import 'package:ignix/service/trade_fill_service.dart';
 import 'package:ignix/service/trading_config_service.dart';
 import 'package:ignix/service/user_assets_service.dart';
 import 'package:ignix/service/websocket_dispatch_service.dart';
+import 'package:ignix/service/websocket_dispatch_service_v1.dart';
 import 'package:ignix/ui/common/bloc/auth/auth_bloc.dart';
 import 'package:ignix/ui/common/bloc/auth/auth_state.dart';
 import 'package:ignix/ui/common/bloc/network_latency/network_latency_bloc.dart';
@@ -33,7 +35,6 @@ import 'package:ignix/ui/common/themes/theme/theme_event.dart';
 import 'package:ignix/ui/common/themes/theme/theme_state.dart';
 import 'package:ignix/ui/common/widgets/loading/loading_widget.dart';
 import 'package:ignix/ui/common/widgets/network_latency_listener.dart';
-import 'package:ignix/ui/debug/proxy_talker_button.dart';
 import 'package:ignix/ui/debug/talker_floating_button.dart';
 import 'package:ignix/ui/settings_about_us/upload/download_manager.dart';
 import 'package:ignix/ui/settings_about_us/upload/update_dialog.dart';
@@ -166,7 +167,9 @@ class _SurfAppState extends State<SurfApp> with WidgetsBindingObserver {
   }
 
   void _onAppLaunch() async {
+    // 先连接v1 再连接v2
     await getIt<ConnectWebSocketUseCase>().call(params: null);
+    await getIt<WebsocketManagerV1>().connect();
     await getIt<SubscribeTopicUseCase>().call(params: AllTickerTopic.instance.value);
     await getIt<SubscribeTopicUseCase>().call(params: PublicTradeTopic.instance.value);
     await getIt<SubscribeTopicUseCase>().call(params: UserAssetsTopic.instance.value);
@@ -177,6 +180,7 @@ class _SurfAppState extends State<SurfApp> with WidgetsBindingObserver {
     await getIt<SubscribeTopicUseCase>().call(params: TradeFillTopic.instance.value);
 
     await getIt<WebsocketDispatchService>().initialize();
+    await getIt<WebsocketDispatchServiceV1>().initialize();
     await getIt<GlobalService>().initialize();
     await getIt<DecimalConfigService>().initialize();
     await getIt<PublicTradeService>().initialize();

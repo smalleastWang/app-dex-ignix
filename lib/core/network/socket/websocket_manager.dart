@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io';
 import 'dart:math';
 import 'package:ignix/core/env.dart';
 import 'package:ignix/domain/shared/usecase/network_latency_checker_use_case.dart';
@@ -29,22 +28,17 @@ enum DisconnectReason {
 }
 
 class WebsocketManager {
-  final bool? isLinkDesktopWallet;
-  final String? apiKey;
   final String? userToken;
   String? _userToken;
+
   final NetworkLatencyCheckerUseCase networkLatencyCheckerUseCase;
 
   WebsocketManager({
     this.userToken,
-    this.apiKey,
-    this.isLinkDesktopWallet = false,
     required this.networkLatencyCheckerUseCase,
-  })  : _userToken = userToken,
-        assert(
-          isLinkDesktopWallet == false || apiKey != null,
-          'Qr code login requires the setting of an apiKey.',
-        );
+  }) : _userToken = userToken;
+
+
 
   // 重连相关状态
   Timer? _reconnectTimer;
@@ -94,13 +88,6 @@ class WebsocketManager {
         path: "ws/public/realtime",
         queryParameters: { "PLATFORM": await RequestHeadersUtils.getPlatform(), "Authorization": _userToken, "app_id": Env.appId},
       );
-
-      if (isLinkDesktopWallet == true) {
-        socketUrl = Uri.parse(NetworkConstants.wssBaseUrl).replace(
-          path: "login/app/apply",
-          queryParameters: {"PLATFORM": await RequestHeadersUtils.getPlatform(), "API-KEY": apiKey},
-        );
-      }
       "WebSocket, connect url = $socketUrl".log();
 
       _channel = IOWebSocketChannel.connect(socketUrl, headers: await RequestHeadersUtils.getRequestHeaders());

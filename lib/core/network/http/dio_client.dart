@@ -15,15 +15,15 @@ class DioClient {
           ..options.receiveTimeout = Duration(milliseconds: dioConfigs.receiveTimeout)
           ..options.responseType = ResponseType.plain
           ..options.contentType = Headers.jsonContentType {
-    // if (kDebugMode) {
-    //   final adapter = _dio.httpClientAdapter as IOHttpClientAdapter;
-    //   adapter.createHttpClient = () {
-    //     final client = HttpClient();
-    //     client.findProxy = (uri) => 'PROXY 127.0.0.1:9090';
-    //     client.badCertificateCallback = (cert, host, port) => true;
-    //     return client;
-    //   };
-    // }
+    if (kDebugMode) {
+      // final adapter = _dio.httpClientAdapter as IOHttpClientAdapter;
+      // adapter.createHttpClient = () {
+      //   final client = HttpClient();
+      //   client.findProxy = (uri) => 'PROXY 127.0.0.1:9090';
+      //   client.badCertificateCallback = (cert, host, port) => true;
+      //   return client;
+      // };
+    }
   }
 
   Dio get dio => _dio;

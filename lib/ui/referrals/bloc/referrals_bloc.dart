@@ -77,7 +77,7 @@ class ReferralsBloc extends Bloc<ReferralsEvent, ReferralsState> {
 
     if (trimmedReferralCode.isEmpty) {
       emit(state.copyWith(invalidetReferralCodeMessage: event.emptyReferralCodeMessage, isFormValid: false));
-    } else if (!RegExp(r'^[A-Z0-9]{8}$').hasMatch(trimmedReferralCode)) {
+    } else if (!RegExp(r'^[a-zA-Z0-9]{8}$').hasMatch(trimmedReferralCode)) {
       emit(state.copyWith(invalidetReferralCodeMessage: event.invalidReferralCodeMessage, isFormValid: false));
     } else {
       emit(state.copyWith(invalidetReferralCodeMessage: null, isFormValid: true));

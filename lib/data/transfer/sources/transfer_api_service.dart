@@ -1,5 +1,7 @@
+import 'package:gen/execute_extensions_annotations.dart';
 import 'package:ignix/data/base/base_response.dart';
 import 'package:ignix/data/base/list_response.dart';
+import 'package:ignix/data/transfer/entities/trade_order_book_resp.dart';
 import 'package:ignix/domain/transfer/entities/coin_chain_item.dart';
 import 'package:ignix/domain/transfer/entities/deposit_wallet_item.dart';
 import 'package:ignix/domain/transfer/entities/public_coin_item.dart';
@@ -13,6 +15,7 @@ import 'package:retrofit/retrofit.dart';
 
 part 'transfer_api_service.g.dart';
 
+@GenerateExecuteExtensions()
 @RestApi()
 abstract class TransferApiService {
   factory TransferApiService(Dio dio) = _TransferApiService;
@@ -73,4 +76,12 @@ abstract class TransferApiService {
   Future<BaseResponse> withdrawOfInternalSubmit({
     @Body(nullToAbsent: true) required TransferReq transferReq,
   });
+
+  /// 获取订单薄
+  @GET("/public/trade/order/book")
+  Future<BaseResponse<TradeOrderBookResp>> getTradeOrderBook({
+    @Query("pair_id") required String pairId,
+  });
+
+  
 }
