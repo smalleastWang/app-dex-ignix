@@ -77,14 +77,14 @@ class _UiCardForRebatesState extends State<UiCardForInviteeWidget> {
                 child: _bulidForItem(
                   context,
                   context.text.referrals_total_flat_fee,
-                  widget.item.totalFee.formatted2,
+                  widget.item.totalFee?.toString().formatted2,
                 ),
               ),
               Expanded(
                 child: _bulidForItem(
                   context,
                   context.text.referrals_total_winnings,
-                  widget.item.totalProfit?.formatted2,
+                  widget.item.totalProfit?.toString().formatted2,
                 ),
               ),
               Expanded(

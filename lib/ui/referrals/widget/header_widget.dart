@@ -226,7 +226,7 @@ class _HeaderWidgetState extends State<HeaderWidget> {
                 if (content != null) ...[
                   ConstrainedBox(
                     constraints: BoxConstraints(
-                      maxWidth: isHiddenIconOfContent ? 90.w : context.show2Width,
+                      maxWidth: isHiddenIconOfContent ? 90.w : 90.w,
                     ),
                     child: UiText.text(
                       content,

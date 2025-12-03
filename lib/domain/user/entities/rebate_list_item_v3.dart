@@ -13,7 +13,7 @@ abstract class RebateListItemV3 with _$RebateListItemV3 {
     @JsonKey(name: 'source') num? source,
     @JsonKey(name: 'rebate_rate') num? rebateRate,
     @JsonKey(name: 'coin_price') num? coinPrice,
-    @JsonKey(name: 'volume_of_business') int? volumeOfBusiness,
+    @JsonKey(name: 'volume_of_business') num? volumeOfBusiness,
     @JsonKey(name: 'total_fee') num? totalFee,
     @JsonKey(name: 'total_profit') num? totalProfit,
     @JsonKey(name: 'earn_point') num? earnPoint,

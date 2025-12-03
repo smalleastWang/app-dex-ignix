@@ -8,9 +8,9 @@ abstract class InviteeListItemV3 with _$InviteeListItemV3 {
     @JsonKey(name: 'account_id') String? accountId,
     @JsonKey(name: 'nickname') String? nickname,
     @JsonKey(name: 'createdAt') String? createdAt,
-    @JsonKey(name: 'total_fee') String? totalFee,
-    @JsonKey(name: 'total_profit') String? totalProfit,
-    @JsonKey(name: 'total_rebate') int? totalRebate,
+    @JsonKey(name: 'total_fee') num? totalFee,
+    @JsonKey(name: 'total_profit') num? totalProfit,
+    @JsonKey(name: 'total_rebate') num? totalRebate,
   }) = _InviteeListItemV3;
 
   factory InviteeListItemV3.fromJson(Map<String, Object?> json) =>

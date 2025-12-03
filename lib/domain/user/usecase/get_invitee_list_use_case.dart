@@ -19,7 +19,7 @@ class GetInviteeListUseCase implements UseCase<Either<Failure, List<InviteeListI
     Either<Failure, ListResponse<InviteeListItemV3>> result = await userApiService.getInviteeListV3E();
     return result.fold(
       (failure) => Left(failure),
-      (success) => Right(success.data ?? []),
+      (success) => Right(success.list ?? [])
     );
   }
 }

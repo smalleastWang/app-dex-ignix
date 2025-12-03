@@ -50,7 +50,6 @@ class _UiCardForRebates extends State<UiCardForRebatesWidget> {
                   context,
                   context.text.referrals_time,
                   widget.item.time.formatIsoyyyyMMdd,
-                  crossAxisAlignment: CrossAxisAlignment.end,
                 ),
               ),
               Expanded(

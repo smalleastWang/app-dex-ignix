@@ -14,7 +14,7 @@ _RebateListItemV3 _$RebateListItemV3FromJson(Map<String, dynamic> json) =>
       source: json['source'] as num?,
       rebateRate: json['rebate_rate'] as num?,
       coinPrice: json['coin_price'] as num?,
-      volumeOfBusiness: (json['volume_of_business'] as num?)?.toInt(),
+      volumeOfBusiness: json['volume_of_business'] as num?,
       totalFee: json['total_fee'] as num?,
       totalProfit: json['total_profit'] as num?,
       earnPoint: json['earn_point'] as num?,

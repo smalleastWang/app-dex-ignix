@@ -26,7 +26,7 @@ class _InviteeList extends State<InviteeListWidget> with TickerProviderStateMixi
     return RefreshIndicator(
       onRefresh: () async {
         context.read<ReferralsBloc>().add(ReferralsEvent.getInviteeList());
-        // await context.read<ReferralsBloc>().stream.firstWhere((state) => !state.hasLoadingInvitee);
+        await context.read<ReferralsBloc>().stream.firstWhere((state) => !state.hasLoadingInvitee);
       },
       child: BlocSelector<ReferralsBloc, ReferralsState, bool>(
         selector: (state) => state.hasLoadingInvitee,

@@ -11,9 +11,9 @@ _InviteeListItemV3 _$InviteeListItemV3FromJson(Map<String, dynamic> json) =>
       accountId: json['account_id'] as String?,
       nickname: json['nickname'] as String?,
       createdAt: json['createdAt'] as String?,
-      totalFee: json['total_fee'] as String?,
-      totalProfit: json['total_profit'] as String?,
-      totalRebate: (json['total_rebate'] as num?)?.toInt(),
+      totalFee: json['total_fee'] as num?,
+      totalProfit: json['total_profit'] as num?,
+      totalRebate: json['total_rebate'] as num?,
     );
 
 Map<String, dynamic> _$InviteeListItemV3ToJson(_InviteeListItemV3 instance) =>

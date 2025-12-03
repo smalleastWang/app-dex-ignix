@@ -26,6 +26,7 @@ class _RebatesHistory extends State<RebatesHistoryWidget> with TickerProviderSta
     return RefreshIndicator(
       onRefresh: () async {
         context.read<ReferralsBloc>().add(ReferralsEvent.getRebateHistory());
+        await context.read<ReferralsBloc>().stream.firstWhere((state) => !state.hasLoadingRebate);
       },
       child: BlocSelector<ReferralsBloc, ReferralsState, bool>(
         selector: (state) => state.hasLoadingRebate,

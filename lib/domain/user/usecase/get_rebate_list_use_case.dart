@@ -18,7 +18,7 @@ class GetRebateListUseCase implements UseCase<Either<Failure, List<RebateListIte
     Either<Failure, ListResponse<RebateListItemV3>> result = await userApiService.getRebateListV3E();
     return result.fold(
       (failure) => Left(failure),
-      (success) => Right(success.data ?? []),
+      (success) => Right(success.list ?? []),
     );
   }
 }

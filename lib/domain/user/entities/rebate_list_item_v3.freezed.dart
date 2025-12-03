@@ -27,7 +27,7 @@ mixin _$RebateListItemV3 {
   @JsonKey(name: 'coin_price')
   num? get coinPrice;
   @JsonKey(name: 'volume_of_business')
-  int? get volumeOfBusiness;
+  num? get volumeOfBusiness;
   @JsonKey(name: 'total_fee')
   num? get totalFee;
   @JsonKey(name: 'total_profit')
@@ -110,7 +110,7 @@ abstract mixin class $RebateListItemV3CopyWith<$Res> {
       @JsonKey(name: 'source') num? source,
       @JsonKey(name: 'rebate_rate') num? rebateRate,
       @JsonKey(name: 'coin_price') num? coinPrice,
-      @JsonKey(name: 'volume_of_business') int? volumeOfBusiness,
+      @JsonKey(name: 'volume_of_business') num? volumeOfBusiness,
       @JsonKey(name: 'total_fee') num? totalFee,
       @JsonKey(name: 'total_profit') num? totalProfit,
       @JsonKey(name: 'earn_point') num? earnPoint,
@@ -170,7 +170,7 @@ class _$RebateListItemV3CopyWithImpl<$Res>
       volumeOfBusiness: freezed == volumeOfBusiness
           ? _self.volumeOfBusiness
           : volumeOfBusiness // ignore: cast_nullable_to_non_nullable
-              as int?,
+              as num?,
       totalFee: freezed == totalFee
           ? _self.totalFee
           : totalFee // ignore: cast_nullable_to_non_nullable
@@ -291,7 +291,7 @@ extension RebateListItemV3Patterns on RebateListItemV3 {
             @JsonKey(name: 'source') num? source,
             @JsonKey(name: 'rebate_rate') num? rebateRate,
             @JsonKey(name: 'coin_price') num? coinPrice,
-            @JsonKey(name: 'volume_of_business') int? volumeOfBusiness,
+            @JsonKey(name: 'volume_of_business') num? volumeOfBusiness,
             @JsonKey(name: 'total_fee') num? totalFee,
             @JsonKey(name: 'total_profit') num? totalProfit,
             @JsonKey(name: 'earn_point') num? earnPoint,
@@ -341,7 +341,7 @@ extension RebateListItemV3Patterns on RebateListItemV3 {
             @JsonKey(name: 'source') num? source,
             @JsonKey(name: 'rebate_rate') num? rebateRate,
             @JsonKey(name: 'coin_price') num? coinPrice,
-            @JsonKey(name: 'volume_of_business') int? volumeOfBusiness,
+            @JsonKey(name: 'volume_of_business') num? volumeOfBusiness,
             @JsonKey(name: 'total_fee') num? totalFee,
             @JsonKey(name: 'total_profit') num? totalProfit,
             @JsonKey(name: 'earn_point') num? earnPoint,
@@ -389,7 +389,7 @@ extension RebateListItemV3Patterns on RebateListItemV3 {
             @JsonKey(name: 'source') num? source,
             @JsonKey(name: 'rebate_rate') num? rebateRate,
             @JsonKey(name: 'coin_price') num? coinPrice,
-            @JsonKey(name: 'volume_of_business') int? volumeOfBusiness,
+            @JsonKey(name: 'volume_of_business') num? volumeOfBusiness,
             @JsonKey(name: 'total_fee') num? totalFee,
             @JsonKey(name: 'total_profit') num? totalProfit,
             @JsonKey(name: 'earn_point') num? earnPoint,
@@ -455,7 +455,7 @@ class _RebateListItemV3 implements RebateListItemV3 {
   final num? coinPrice;
   @override
   @JsonKey(name: 'volume_of_business')
-  final int? volumeOfBusiness;
+  final num? volumeOfBusiness;
   @override
   @JsonKey(name: 'total_fee')
   final num? totalFee;
@@ -548,7 +548,7 @@ abstract mixin class _$RebateListItemV3CopyWith<$Res>
       @JsonKey(name: 'source') num? source,
       @JsonKey(name: 'rebate_rate') num? rebateRate,
       @JsonKey(name: 'coin_price') num? coinPrice,
-      @JsonKey(name: 'volume_of_business') int? volumeOfBusiness,
+      @JsonKey(name: 'volume_of_business') num? volumeOfBusiness,
       @JsonKey(name: 'total_fee') num? totalFee,
       @JsonKey(name: 'total_profit') num? totalProfit,
       @JsonKey(name: 'earn_point') num? earnPoint,
@@ -608,7 +608,7 @@ class __$RebateListItemV3CopyWithImpl<$Res>
       volumeOfBusiness: freezed == volumeOfBusiness
           ? _self.volumeOfBusiness
           : volumeOfBusiness // ignore: cast_nullable_to_non_nullable
-              as int?,
+              as num?,
       totalFee: freezed == totalFee
           ? _self.totalFee
           : totalFee // ignore: cast_nullable_to_non_nullable

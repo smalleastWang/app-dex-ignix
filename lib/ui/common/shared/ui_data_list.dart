@@ -15,7 +15,9 @@ import 'package:ignix/domain/transfer/entities/public_coin_item.dart';
 import 'package:ignix/domain/user/entities/assets_record_by_actions_item.dart';
 import 'package:ignix/domain/user/entities/assets_record_item.dart';
 import 'package:ignix/domain/user/entities/invitee_list_item.dart';
+import 'package:ignix/domain/user/entities/invitee_list_item_v3.dart';
 import 'package:ignix/domain/user/entities/rebate_list_item.dart';
+import 'package:ignix/domain/user/entities/rebate_list_item_v3.dart';
 import 'package:ignix/domain/user/entities/user_assets.dart';
 import 'package:ignix/service/coin_service.dart';
 import 'package:ignix/ui/common/shared/ui_layer_date_cell.dart';
@@ -370,7 +372,11 @@ class SurfData<T> extends LoadingBase<SurfDataRow> {
         ], item, i));
       } else if (item is InviteeListItem) {
         _rows.add(SurfDataRow([SizedBox.shrink()], item, i));
+      } else if (item is InviteeListItemV3) {
+        _rows.add(SurfDataRow([SizedBox.shrink()], item, i));
       } else if (item is RebateListItem) {
+        _rows.add(SurfDataRow([SizedBox.shrink()], item, i));
+      } else if (item is RebateListItemV3) {
         _rows.add(SurfDataRow([SizedBox.shrink()], item, i));
       } else if (item is PairProfitItem) {
         _rows.add(SurfDataRow([SizedBox.shrink()], item, i));

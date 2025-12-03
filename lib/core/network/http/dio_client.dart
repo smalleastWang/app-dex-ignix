@@ -1,7 +1,5 @@
 import 'package:ignix/core/network/http/dio_configs.dart';
 import 'package:dio/dio.dart';
-import 'dart:io';
-import 'package:dio/io.dart';
 import 'package:flutter/foundation.dart';
 
 class DioClient {

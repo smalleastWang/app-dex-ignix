@@ -3,7 +3,6 @@ import 'package:ignix/ui/common/shared/ui_size.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/discover/bloc/discover/discover_bloc.dart';
 import 'package:ignix/ui/discover/bloc/discover/discover_event.dart';
-import 'package:ignix/ui/discover/bloc/discover/discover_state.dart';
 import 'package:ignix/ui/discover/bloc/public_trade/public_trade_bloc.dart';
 import 'package:ignix/ui/discover/bloc/public_trade/public_trade_event.dart';
 import 'package:ignix/ui/discover/widget/pairs_widget.dart';

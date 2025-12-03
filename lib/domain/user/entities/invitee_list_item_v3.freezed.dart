@@ -21,11 +21,11 @@ mixin _$InviteeListItemV3 {
   @JsonKey(name: 'createdAt')
   String? get createdAt;
   @JsonKey(name: 'total_fee')
-  String? get totalFee;
+  num? get totalFee;
   @JsonKey(name: 'total_profit')
-  String? get totalProfit;
+  num? get totalProfit;
   @JsonKey(name: 'total_rebate')
-  int? get totalRebate;
+  num? get totalRebate;
 
   /// Create a copy of InviteeListItemV3
   /// with the given fields replaced by the non-null parameter values.
@@ -78,9 +78,9 @@ abstract mixin class $InviteeListItemV3CopyWith<$Res> {
       {@JsonKey(name: 'account_id') String? accountId,
       @JsonKey(name: 'nickname') String? nickname,
       @JsonKey(name: 'createdAt') String? createdAt,
-      @JsonKey(name: 'total_fee') String? totalFee,
-      @JsonKey(name: 'total_profit') String? totalProfit,
-      @JsonKey(name: 'total_rebate') int? totalRebate});
+      @JsonKey(name: 'total_fee') num? totalFee,
+      @JsonKey(name: 'total_profit') num? totalProfit,
+      @JsonKey(name: 'total_rebate') num? totalRebate});
 }
 
 /// @nodoc
@@ -119,15 +119,15 @@ class _$InviteeListItemV3CopyWithImpl<$Res>
       totalFee: freezed == totalFee
           ? _self.totalFee
           : totalFee // ignore: cast_nullable_to_non_nullable
-              as String?,
+              as num?,
       totalProfit: freezed == totalProfit
           ? _self.totalProfit
           : totalProfit // ignore: cast_nullable_to_non_nullable
-              as String?,
+              as num?,
       totalRebate: freezed == totalRebate
           ? _self.totalRebate
           : totalRebate // ignore: cast_nullable_to_non_nullable
-              as int?,
+              as num?,
     ));
   }
 }
@@ -229,9 +229,9 @@ extension InviteeListItemV3Patterns on InviteeListItemV3 {
             @JsonKey(name: 'account_id') String? accountId,
             @JsonKey(name: 'nickname') String? nickname,
             @JsonKey(name: 'createdAt') String? createdAt,
-            @JsonKey(name: 'total_fee') String? totalFee,
-            @JsonKey(name: 'total_profit') String? totalProfit,
-            @JsonKey(name: 'total_rebate') int? totalRebate)?
+            @JsonKey(name: 'total_fee') num? totalFee,
+            @JsonKey(name: 'total_profit') num? totalProfit,
+            @JsonKey(name: 'total_rebate') num? totalRebate)?
         $default, {
     required TResult orElse(),
   }) {
@@ -264,9 +264,9 @@ extension InviteeListItemV3Patterns on InviteeListItemV3 {
             @JsonKey(name: 'account_id') String? accountId,
             @JsonKey(name: 'nickname') String? nickname,
             @JsonKey(name: 'createdAt') String? createdAt,
-            @JsonKey(name: 'total_fee') String? totalFee,
-            @JsonKey(name: 'total_profit') String? totalProfit,
-            @JsonKey(name: 'total_rebate') int? totalRebate)
+            @JsonKey(name: 'total_fee') num? totalFee,
+            @JsonKey(name: 'total_profit') num? totalProfit,
+            @JsonKey(name: 'total_rebate') num? totalRebate)
         $default,
   ) {
     final _that = this;
@@ -297,9 +297,9 @@ extension InviteeListItemV3Patterns on InviteeListItemV3 {
             @JsonKey(name: 'account_id') String? accountId,
             @JsonKey(name: 'nickname') String? nickname,
             @JsonKey(name: 'createdAt') String? createdAt,
-            @JsonKey(name: 'total_fee') String? totalFee,
-            @JsonKey(name: 'total_profit') String? totalProfit,
-            @JsonKey(name: 'total_rebate') int? totalRebate)?
+            @JsonKey(name: 'total_fee') num? totalFee,
+            @JsonKey(name: 'total_profit') num? totalProfit,
+            @JsonKey(name: 'total_rebate') num? totalRebate)?
         $default,
   ) {
     final _that = this;
@@ -337,13 +337,13 @@ class _InviteeListItemV3 implements InviteeListItemV3 {
   final String? createdAt;
   @override
   @JsonKey(name: 'total_fee')
-  final String? totalFee;
+  final num? totalFee;
   @override
   @JsonKey(name: 'total_profit')
-  final String? totalProfit;
+  final num? totalProfit;
   @override
   @JsonKey(name: 'total_rebate')
-  final int? totalRebate;
+  final num? totalRebate;
 
   /// Create a copy of InviteeListItemV3
   /// with the given fields replaced by the non-null parameter values.
@@ -402,9 +402,9 @@ abstract mixin class _$InviteeListItemV3CopyWith<$Res>
       {@JsonKey(name: 'account_id') String? accountId,
       @JsonKey(name: 'nickname') String? nickname,
       @JsonKey(name: 'createdAt') String? createdAt,
-      @JsonKey(name: 'total_fee') String? totalFee,
-      @JsonKey(name: 'total_profit') String? totalProfit,
-      @JsonKey(name: 'total_rebate') int? totalRebate});
+      @JsonKey(name: 'total_fee') num? totalFee,
+      @JsonKey(name: 'total_profit') num? totalProfit,
+      @JsonKey(name: 'total_rebate') num? totalRebate});
 }
 
 /// @nodoc
@@ -443,15 +443,15 @@ class __$InviteeListItemV3CopyWithImpl<$Res>
       totalFee: freezed == totalFee
           ? _self.totalFee
           : totalFee // ignore: cast_nullable_to_non_nullable
-              as String?,
+              as num?,
       totalProfit: freezed == totalProfit
           ? _self.totalProfit
           : totalProfit // ignore: cast_nullable_to_non_nullable
-              as String?,
+              as num?,
       totalRebate: freezed == totalRebate
           ? _self.totalRebate
           : totalRebate // ignore: cast_nullable_to_non_nullable
-              as int?,
+              as num?,
     ));
   }
 }

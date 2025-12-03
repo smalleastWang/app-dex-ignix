@@ -16,7 +16,6 @@ import 'package:ignix/data/user/models/submit_update_position_collateral_request
 import 'package:ignix/data/user/models/submit_update_position_tp_sl_request.dart';
 import 'package:ignix/data/user/sources/user_api_service.dart';
 import 'package:ignix/domain/user/entities/account_info.dart';
-import 'package:ignix/domain/user/entities/apply_for_login_resp.dart';
 import 'package:ignix/domain/user/entities/assets_record_by_actions_item.dart';
 import 'package:ignix/domain/user/entities/assets_record_item.dart';
 import 'package:ignix/domain/user/entities/assets_record_type.dart';

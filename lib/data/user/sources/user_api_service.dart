@@ -3,7 +3,6 @@ import 'package:ignix/data/base/base_list_response.dart';
 import 'package:ignix/data/base/base_response.dart';
 import 'package:ignix/data/base/list_response.dart';
 import 'package:ignix/domain/user/entities/account_info.dart';
-import 'package:ignix/domain/user/entities/apply_for_login_resp.dart';
 import 'package:ignix/domain/user/entities/assets_record_by_actions_item.dart';
 import 'package:ignix/domain/user/entities/assets_record_item.dart';
 import 'package:ignix/domain/user/entities/campaign_conf.dart';
