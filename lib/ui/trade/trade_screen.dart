@@ -183,14 +183,13 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
               create: (context) => getIt<ActivePositionBloc>()..add(ActivePositionEvent.initial()),
             ),
             BlocProvider<OpenOrderBloc>(create: (context) => getIt<OpenOrderBloc>()..add(OpenOrderEvent.initial())),
-            BlocProvider<OrderBookBloc>(create: (context) => getIt<OrderBookBloc>()..add(OrderBookEvent.initial(pairId: widget.pairId))),
+            BlocProvider<OrderBookBloc>(create: (context) => getIt<OrderBookBloc>()),
             BlocProvider<PublicTradeBloc>(
               create: (context) => getIt<PublicTradeBloc>()..add(PublicTradeEvent.initialize()),
             ),
           ],
           child: BlocBuilder<TradeBloc, TradeState>(
             builder: (context, tradeState) {
-              
               return BlocListener<NetworkLineBloc, NetworkLineState>(
                 listener: (context, state) {
                   _tradeBloc.add(
@@ -430,11 +429,6 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
                                     ),
                                     onTap: () async {
                                       if (_currentIndex == 2) return;
-                                      context.read<OrderBookBloc>().add(
-                                        OrderBookEvent.initial(
-                                          pairId: tradeState.uiNeedShowParams?.pairInfo?.pairId ?? TradeConfigConstants.defaultBtcUsdtPairId,
-                                        ),
-                                      );
                                       _switchTab(2);
                                     },
                                   ),

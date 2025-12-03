@@ -53,7 +53,7 @@ extension OrderBookEventPatterns on OrderBookEvent {
     TResult Function(Initial value)? initial,
     TResult Function(SetBuyCurrency value)? setBuyCurrency,
     TResult Function(SetSellCurrency value)? setSellCurrency,
-    TResult Function(SetAccuracyType value)? setAccuracyType,
+    TResult Function(SetPrecision value)? setPrecision,
     TResult Function(UpdateData value)? updateData,
     required TResult orElse(),
   }) {
@@ -65,8 +65,8 @@ extension OrderBookEventPatterns on OrderBookEvent {
         return setBuyCurrency(_that);
       case SetSellCurrency() when setSellCurrency != null:
         return setSellCurrency(_that);
-      case SetAccuracyType() when setAccuracyType != null:
-        return setAccuracyType(_that);
+      case SetPrecision() when setPrecision != null:
+        return setPrecision(_that);
       case UpdateData() when updateData != null:
         return updateData(_that);
       case _:
@@ -92,7 +92,7 @@ extension OrderBookEventPatterns on OrderBookEvent {
     required TResult Function(Initial value) initial,
     required TResult Function(SetBuyCurrency value) setBuyCurrency,
     required TResult Function(SetSellCurrency value) setSellCurrency,
-    required TResult Function(SetAccuracyType value) setAccuracyType,
+    required TResult Function(SetPrecision value) setPrecision,
     required TResult Function(UpdateData value) updateData,
   }) {
     final _that = this;
@@ -103,8 +103,8 @@ extension OrderBookEventPatterns on OrderBookEvent {
         return setBuyCurrency(_that);
       case SetSellCurrency():
         return setSellCurrency(_that);
-      case SetAccuracyType():
-        return setAccuracyType(_that);
+      case SetPrecision():
+        return setPrecision(_that);
       case UpdateData():
         return updateData(_that);
       case _:
@@ -129,7 +129,7 @@ extension OrderBookEventPatterns on OrderBookEvent {
     TResult? Function(Initial value)? initial,
     TResult? Function(SetBuyCurrency value)? setBuyCurrency,
     TResult? Function(SetSellCurrency value)? setSellCurrency,
-    TResult? Function(SetAccuracyType value)? setAccuracyType,
+    TResult? Function(SetPrecision value)? setPrecision,
     TResult? Function(UpdateData value)? updateData,
   }) {
     final _that = this;
@@ -140,8 +140,8 @@ extension OrderBookEventPatterns on OrderBookEvent {
         return setBuyCurrency(_that);
       case SetSellCurrency() when setSellCurrency != null:
         return setSellCurrency(_that);
-      case SetAccuracyType() when setAccuracyType != null:
-        return setAccuracyType(_that);
+      case SetPrecision() when setPrecision != null:
+        return setPrecision(_that);
       case UpdateData() when updateData != null:
         return updateData(_that);
       case _:
@@ -163,23 +163,23 @@ extension OrderBookEventPatterns on OrderBookEvent {
 
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String? pairId)? initial,
-    TResult Function(CurrencyType currency)? setBuyCurrency,
-    TResult Function(CurrencyType currency)? setSellCurrency,
-    TResult Function(AccuracyType accuracyType)? setAccuracyType,
+    TResult Function(TradePairInfo? pairInfo)? initial,
+    TResult Function(String currency)? setBuyCurrency,
+    TResult Function(String currency)? setSellCurrency,
+    TResult Function(Precision precision)? setPrecision,
     TResult Function(TradeOrderBookResp orderBook)? updateData,
     required TResult orElse(),
   }) {
     final _that = this;
     switch (_that) {
       case Initial() when initial != null:
-        return initial(_that.pairId);
+        return initial(_that.pairInfo);
       case SetBuyCurrency() when setBuyCurrency != null:
         return setBuyCurrency(_that.currency);
       case SetSellCurrency() when setSellCurrency != null:
         return setSellCurrency(_that.currency);
-      case SetAccuracyType() when setAccuracyType != null:
-        return setAccuracyType(_that.accuracyType);
+      case SetPrecision() when setPrecision != null:
+        return setPrecision(_that.precision);
       case UpdateData() when updateData != null:
         return updateData(_that.orderBook);
       case _:
@@ -202,22 +202,22 @@ extension OrderBookEventPatterns on OrderBookEvent {
 
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
-    required TResult Function(String? pairId) initial,
-    required TResult Function(CurrencyType currency) setBuyCurrency,
-    required TResult Function(CurrencyType currency) setSellCurrency,
-    required TResult Function(AccuracyType accuracyType) setAccuracyType,
+    required TResult Function(TradePairInfo? pairInfo) initial,
+    required TResult Function(String currency) setBuyCurrency,
+    required TResult Function(String currency) setSellCurrency,
+    required TResult Function(Precision precision) setPrecision,
     required TResult Function(TradeOrderBookResp orderBook) updateData,
   }) {
     final _that = this;
     switch (_that) {
       case Initial():
-        return initial(_that.pairId);
+        return initial(_that.pairInfo);
       case SetBuyCurrency():
         return setBuyCurrency(_that.currency);
       case SetSellCurrency():
         return setSellCurrency(_that.currency);
-      case SetAccuracyType():
-        return setAccuracyType(_that.accuracyType);
+      case SetPrecision():
+        return setPrecision(_that.precision);
       case UpdateData():
         return updateData(_that.orderBook);
       case _:
@@ -239,22 +239,22 @@ extension OrderBookEventPatterns on OrderBookEvent {
 
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String? pairId)? initial,
-    TResult? Function(CurrencyType currency)? setBuyCurrency,
-    TResult? Function(CurrencyType currency)? setSellCurrency,
-    TResult? Function(AccuracyType accuracyType)? setAccuracyType,
+    TResult? Function(TradePairInfo? pairInfo)? initial,
+    TResult? Function(String currency)? setBuyCurrency,
+    TResult? Function(String currency)? setSellCurrency,
+    TResult? Function(Precision precision)? setPrecision,
     TResult? Function(TradeOrderBookResp orderBook)? updateData,
   }) {
     final _that = this;
     switch (_that) {
       case Initial() when initial != null:
-        return initial(_that.pairId);
+        return initial(_that.pairInfo);
       case SetBuyCurrency() when setBuyCurrency != null:
         return setBuyCurrency(_that.currency);
       case SetSellCurrency() when setSellCurrency != null:
         return setSellCurrency(_that.currency);
-      case SetAccuracyType() when setAccuracyType != null:
-        return setAccuracyType(_that.accuracyType);
+      case SetPrecision() when setPrecision != null:
+        return setPrecision(_that.precision);
       case UpdateData() when updateData != null:
         return updateData(_that.orderBook);
       case _:
@@ -266,9 +266,9 @@ extension OrderBookEventPatterns on OrderBookEvent {
 /// @nodoc
 
 class Initial implements OrderBookEvent {
-  const Initial({this.pairId});
+  const Initial(this.pairInfo);
 
-  final String? pairId;
+  final TradePairInfo? pairInfo;
 
   /// Create a copy of OrderBookEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -282,15 +282,16 @@ class Initial implements OrderBookEvent {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is Initial &&
-            (identical(other.pairId, pairId) || other.pairId == pairId));
+            (identical(other.pairInfo, pairInfo) ||
+                other.pairInfo == pairInfo));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, pairId);
+  int get hashCode => Object.hash(runtimeType, pairInfo);
 
   @override
   String toString() {
-    return 'OrderBookEvent.initial(pairId: $pairId)';
+    return 'OrderBookEvent.initial(pairInfo: $pairInfo)';
   }
 }
 
@@ -300,7 +301,9 @@ abstract mixin class $InitialCopyWith<$Res>
   factory $InitialCopyWith(Initial value, $Res Function(Initial) _then) =
       _$InitialCopyWithImpl;
   @useResult
-  $Res call({String? pairId});
+  $Res call({TradePairInfo? pairInfo});
+
+  $TradePairInfoCopyWith<$Res>? get pairInfo;
 }
 
 /// @nodoc
@@ -314,14 +317,28 @@ class _$InitialCopyWithImpl<$Res> implements $InitialCopyWith<$Res> {
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   $Res call({
-    Object? pairId = freezed,
+    Object? pairInfo = freezed,
   }) {
     return _then(Initial(
-      pairId: freezed == pairId
-          ? _self.pairId
-          : pairId // ignore: cast_nullable_to_non_nullable
-              as String?,
+      freezed == pairInfo
+          ? _self.pairInfo
+          : pairInfo // ignore: cast_nullable_to_non_nullable
+              as TradePairInfo?,
     ));
+  }
+
+  /// Create a copy of OrderBookEvent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @pragma('vm:prefer-inline')
+  $TradePairInfoCopyWith<$Res>? get pairInfo {
+    if (_self.pairInfo == null) {
+      return null;
+    }
+
+    return $TradePairInfoCopyWith<$Res>(_self.pairInfo!, (value) {
+      return _then(_self.copyWith(pairInfo: value));
+    });
   }
 }
 
@@ -330,7 +347,7 @@ class _$InitialCopyWithImpl<$Res> implements $InitialCopyWith<$Res> {
 class SetBuyCurrency implements OrderBookEvent {
   const SetBuyCurrency(this.currency);
 
-  final CurrencyType currency;
+  final String currency;
 
   /// Create a copy of OrderBookEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -364,7 +381,7 @@ abstract mixin class $SetBuyCurrencyCopyWith<$Res>
           SetBuyCurrency value, $Res Function(SetBuyCurrency) _then) =
       _$SetBuyCurrencyCopyWithImpl;
   @useResult
-  $Res call({CurrencyType currency});
+  $Res call({String currency});
 }
 
 /// @nodoc
@@ -385,7 +402,7 @@ class _$SetBuyCurrencyCopyWithImpl<$Res>
       null == currency
           ? _self.currency
           : currency // ignore: cast_nullable_to_non_nullable
-              as CurrencyType,
+              as String,
     ));
   }
 }
@@ -395,7 +412,7 @@ class _$SetBuyCurrencyCopyWithImpl<$Res>
 class SetSellCurrency implements OrderBookEvent {
   const SetSellCurrency(this.currency);
 
-  final CurrencyType currency;
+  final String currency;
 
   /// Create a copy of OrderBookEvent
   /// with the given fields replaced by the non-null parameter values.
@@ -429,7 +446,7 @@ abstract mixin class $SetSellCurrencyCopyWith<$Res>
           SetSellCurrency value, $Res Function(SetSellCurrency) _then) =
       _$SetSellCurrencyCopyWithImpl;
   @useResult
-  $Res call({CurrencyType currency});
+  $Res call({String currency});
 }
 
 /// @nodoc
@@ -450,72 +467,71 @@ class _$SetSellCurrencyCopyWithImpl<$Res>
       null == currency
           ? _self.currency
           : currency // ignore: cast_nullable_to_non_nullable
-              as CurrencyType,
+              as String,
     ));
   }
 }
 
 /// @nodoc
 
-class SetAccuracyType implements OrderBookEvent {
-  const SetAccuracyType(this.accuracyType);
+class SetPrecision implements OrderBookEvent {
+  const SetPrecision(this.precision);
 
-  final AccuracyType accuracyType;
+  final Precision precision;
 
   /// Create a copy of OrderBookEvent
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
   @pragma('vm:prefer-inline')
-  $SetAccuracyTypeCopyWith<SetAccuracyType> get copyWith =>
-      _$SetAccuracyTypeCopyWithImpl<SetAccuracyType>(this, _$identity);
+  $SetPrecisionCopyWith<SetPrecision> get copyWith =>
+      _$SetPrecisionCopyWithImpl<SetPrecision>(this, _$identity);
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is SetAccuracyType &&
-            (identical(other.accuracyType, accuracyType) ||
-                other.accuracyType == accuracyType));
+            other is SetPrecision &&
+            (identical(other.precision, precision) ||
+                other.precision == precision));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, accuracyType);
+  int get hashCode => Object.hash(runtimeType, precision);
 
   @override
   String toString() {
-    return 'OrderBookEvent.setAccuracyType(accuracyType: $accuracyType)';
+    return 'OrderBookEvent.setPrecision(precision: $precision)';
   }
 }
 
 /// @nodoc
-abstract mixin class $SetAccuracyTypeCopyWith<$Res>
+abstract mixin class $SetPrecisionCopyWith<$Res>
     implements $OrderBookEventCopyWith<$Res> {
-  factory $SetAccuracyTypeCopyWith(
-          SetAccuracyType value, $Res Function(SetAccuracyType) _then) =
-      _$SetAccuracyTypeCopyWithImpl;
+  factory $SetPrecisionCopyWith(
+          SetPrecision value, $Res Function(SetPrecision) _then) =
+      _$SetPrecisionCopyWithImpl;
   @useResult
-  $Res call({AccuracyType accuracyType});
+  $Res call({Precision precision});
 }
 
 /// @nodoc
-class _$SetAccuracyTypeCopyWithImpl<$Res>
-    implements $SetAccuracyTypeCopyWith<$Res> {
-  _$SetAccuracyTypeCopyWithImpl(this._self, this._then);
+class _$SetPrecisionCopyWithImpl<$Res> implements $SetPrecisionCopyWith<$Res> {
+  _$SetPrecisionCopyWithImpl(this._self, this._then);
 
-  final SetAccuracyType _self;
-  final $Res Function(SetAccuracyType) _then;
+  final SetPrecision _self;
+  final $Res Function(SetPrecision) _then;
 
   /// Create a copy of OrderBookEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   $Res call({
-    Object? accuracyType = null,
+    Object? precision = null,
   }) {
-    return _then(SetAccuracyType(
-      null == accuracyType
-          ? _self.accuracyType
-          : accuracyType // ignore: cast_nullable_to_non_nullable
-              as AccuracyType,
+    return _then(SetPrecision(
+      null == precision
+          ? _self.precision
+          : precision // ignore: cast_nullable_to_non_nullable
+              as Precision,
     ));
   }
 }

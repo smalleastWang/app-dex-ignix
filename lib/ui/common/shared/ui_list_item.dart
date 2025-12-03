@@ -17,12 +17,13 @@ class UiListItem {
     bool isTrailingSvg = false,
     VoidCallback? onTap,
     bool hiddenLine = false,
+    double? height,
   }) {
     return InkWell(
       onTap: onTap,
       child: SizedBox(
         width: double.infinity,
-        height: 56.w,
+        height: height ??56.w,
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.start,

@@ -14,10 +14,13 @@ T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$OrderBookState {
-  AccuracyType get accuracyType;
-  CurrencyType get buyCurrency;
-  CurrencyType get sellCurrency;
+  String get defBuyCurrency;
+  String get buyCurrency;
+  String get defSellCurrency;
+  String get sellCurrency;
   String get pairId;
+  List<Precision> get precisionList;
+  Precision get precision;
   List<List<String>> get buy;
   List<List<String>> get sell;
 
@@ -34,13 +37,19 @@ mixin _$OrderBookState {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is OrderBookState &&
-            (identical(other.accuracyType, accuracyType) ||
-                other.accuracyType == accuracyType) &&
+            (identical(other.defBuyCurrency, defBuyCurrency) ||
+                other.defBuyCurrency == defBuyCurrency) &&
             (identical(other.buyCurrency, buyCurrency) ||
                 other.buyCurrency == buyCurrency) &&
+            (identical(other.defSellCurrency, defSellCurrency) ||
+                other.defSellCurrency == defSellCurrency) &&
             (identical(other.sellCurrency, sellCurrency) ||
                 other.sellCurrency == sellCurrency) &&
             (identical(other.pairId, pairId) || other.pairId == pairId) &&
+            const DeepCollectionEquality()
+                .equals(other.precisionList, precisionList) &&
+            (identical(other.precision, precision) ||
+                other.precision == precision) &&
             const DeepCollectionEquality().equals(other.buy, buy) &&
             const DeepCollectionEquality().equals(other.sell, sell));
   }
@@ -48,16 +57,19 @@ mixin _$OrderBookState {
   @override
   int get hashCode => Object.hash(
       runtimeType,
-      accuracyType,
+      defBuyCurrency,
       buyCurrency,
+      defSellCurrency,
       sellCurrency,
       pairId,
+      const DeepCollectionEquality().hash(precisionList),
+      precision,
       const DeepCollectionEquality().hash(buy),
       const DeepCollectionEquality().hash(sell));
 
   @override
   String toString() {
-    return 'OrderBookState(accuracyType: $accuracyType, buyCurrency: $buyCurrency, sellCurrency: $sellCurrency, pairId: $pairId, buy: $buy, sell: $sell)';
+    return 'OrderBookState(defBuyCurrency: $defBuyCurrency, buyCurrency: $buyCurrency, defSellCurrency: $defSellCurrency, sellCurrency: $sellCurrency, pairId: $pairId, precisionList: $precisionList, precision: $precision, buy: $buy, sell: $sell)';
   }
 }
 
@@ -68,10 +80,13 @@ abstract mixin class $OrderBookStateCopyWith<$Res> {
       _$OrderBookStateCopyWithImpl;
   @useResult
   $Res call(
-      {AccuracyType accuracyType,
-      CurrencyType buyCurrency,
-      CurrencyType sellCurrency,
+      {String defBuyCurrency,
+      String buyCurrency,
+      String defSellCurrency,
+      String sellCurrency,
       String pairId,
+      List<Precision> precisionList,
+      Precision precision,
       List<List<String>> buy,
       List<List<String>> sell});
 }
@@ -89,30 +104,45 @@ class _$OrderBookStateCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? accuracyType = null,
+    Object? defBuyCurrency = null,
     Object? buyCurrency = null,
+    Object? defSellCurrency = null,
     Object? sellCurrency = null,
     Object? pairId = null,
+    Object? precisionList = null,
+    Object? precision = null,
     Object? buy = null,
     Object? sell = null,
   }) {
     return _then(_self.copyWith(
-      accuracyType: null == accuracyType
-          ? _self.accuracyType
-          : accuracyType // ignore: cast_nullable_to_non_nullable
-              as AccuracyType,
+      defBuyCurrency: null == defBuyCurrency
+          ? _self.defBuyCurrency
+          : defBuyCurrency // ignore: cast_nullable_to_non_nullable
+              as String,
       buyCurrency: null == buyCurrency
           ? _self.buyCurrency
           : buyCurrency // ignore: cast_nullable_to_non_nullable
-              as CurrencyType,
+              as String,
+      defSellCurrency: null == defSellCurrency
+          ? _self.defSellCurrency
+          : defSellCurrency // ignore: cast_nullable_to_non_nullable
+              as String,
       sellCurrency: null == sellCurrency
           ? _self.sellCurrency
           : sellCurrency // ignore: cast_nullable_to_non_nullable
-              as CurrencyType,
+              as String,
       pairId: null == pairId
           ? _self.pairId
           : pairId // ignore: cast_nullable_to_non_nullable
               as String,
+      precisionList: null == precisionList
+          ? _self.precisionList
+          : precisionList // ignore: cast_nullable_to_non_nullable
+              as List<Precision>,
+      precision: null == precision
+          ? _self.precision
+          : precision // ignore: cast_nullable_to_non_nullable
+              as Precision,
       buy: null == buy
           ? _self.buy
           : buy // ignore: cast_nullable_to_non_nullable
@@ -219,10 +249,13 @@ extension OrderBookStatePatterns on OrderBookState {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>(
     TResult Function(
-            AccuracyType accuracyType,
-            CurrencyType buyCurrency,
-            CurrencyType sellCurrency,
+            String defBuyCurrency,
+            String buyCurrency,
+            String defSellCurrency,
+            String sellCurrency,
             String pairId,
+            List<Precision> precisionList,
+            Precision precision,
             List<List<String>> buy,
             List<List<String>> sell)?
         $default, {
@@ -231,8 +264,16 @@ extension OrderBookStatePatterns on OrderBookState {
     final _that = this;
     switch (_that) {
       case _OrderBookState() when $default != null:
-        return $default(_that.accuracyType, _that.buyCurrency,
-            _that.sellCurrency, _that.pairId, _that.buy, _that.sell);
+        return $default(
+            _that.defBuyCurrency,
+            _that.buyCurrency,
+            _that.defSellCurrency,
+            _that.sellCurrency,
+            _that.pairId,
+            _that.precisionList,
+            _that.precision,
+            _that.buy,
+            _that.sell);
       case _:
         return orElse();
     }
@@ -254,10 +295,13 @@ extension OrderBookStatePatterns on OrderBookState {
   @optionalTypeArgs
   TResult when<TResult extends Object?>(
     TResult Function(
-            AccuracyType accuracyType,
-            CurrencyType buyCurrency,
-            CurrencyType sellCurrency,
+            String defBuyCurrency,
+            String buyCurrency,
+            String defSellCurrency,
+            String sellCurrency,
             String pairId,
+            List<Precision> precisionList,
+            Precision precision,
             List<List<String>> buy,
             List<List<String>> sell)
         $default,
@@ -265,8 +309,16 @@ extension OrderBookStatePatterns on OrderBookState {
     final _that = this;
     switch (_that) {
       case _OrderBookState():
-        return $default(_that.accuracyType, _that.buyCurrency,
-            _that.sellCurrency, _that.pairId, _that.buy, _that.sell);
+        return $default(
+            _that.defBuyCurrency,
+            _that.buyCurrency,
+            _that.defSellCurrency,
+            _that.sellCurrency,
+            _that.pairId,
+            _that.precisionList,
+            _that.precision,
+            _that.buy,
+            _that.sell);
       case _:
         throw StateError('Unexpected subclass');
     }
@@ -287,10 +339,13 @@ extension OrderBookStatePatterns on OrderBookState {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>(
     TResult? Function(
-            AccuracyType accuracyType,
-            CurrencyType buyCurrency,
-            CurrencyType sellCurrency,
+            String defBuyCurrency,
+            String buyCurrency,
+            String defSellCurrency,
+            String sellCurrency,
             String pairId,
+            List<Precision> precisionList,
+            Precision precision,
             List<List<String>> buy,
             List<List<String>> sell)?
         $default,
@@ -298,8 +353,16 @@ extension OrderBookStatePatterns on OrderBookState {
     final _that = this;
     switch (_that) {
       case _OrderBookState() when $default != null:
-        return $default(_that.accuracyType, _that.buyCurrency,
-            _that.sellCurrency, _that.pairId, _that.buy, _that.sell);
+        return $default(
+            _that.defBuyCurrency,
+            _that.buyCurrency,
+            _that.defSellCurrency,
+            _that.sellCurrency,
+            _that.pairId,
+            _that.precisionList,
+            _that.precision,
+            _that.buy,
+            _that.sell);
       case _:
         return null;
     }
@@ -310,27 +373,46 @@ extension OrderBookStatePatterns on OrderBookState {
 
 class _OrderBookState implements OrderBookState {
   const _OrderBookState(
-      {this.accuracyType = AccuracyType.digit2,
-      this.buyCurrency = CurrencyType.eth,
-      this.sellCurrency = CurrencyType.eth,
+      {this.defBuyCurrency = '',
+      this.buyCurrency = '',
+      this.defSellCurrency = '',
+      this.sellCurrency = '',
       this.pairId = '',
+      final List<Precision> precisionList = const [],
+      this.precision = const Precision('0.01', 2),
       final List<List<String>> buy = const [],
       final List<List<String>> sell = const []})
-      : _buy = buy,
+      : _precisionList = precisionList,
+        _buy = buy,
         _sell = sell;
 
   @override
   @JsonKey()
-  final AccuracyType accuracyType;
+  final String defBuyCurrency;
   @override
   @JsonKey()
-  final CurrencyType buyCurrency;
+  final String buyCurrency;
   @override
   @JsonKey()
-  final CurrencyType sellCurrency;
+  final String defSellCurrency;
+  @override
+  @JsonKey()
+  final String sellCurrency;
   @override
   @JsonKey()
   final String pairId;
+  final List<Precision> _precisionList;
+  @override
+  @JsonKey()
+  List<Precision> get precisionList {
+    if (_precisionList is EqualUnmodifiableListView) return _precisionList;
+    // ignore: implicit_dynamic_type
+    return EqualUnmodifiableListView(_precisionList);
+  }
+
+  @override
+  @JsonKey()
+  final Precision precision;
   final List<List<String>> _buy;
   @override
   @JsonKey()
@@ -362,13 +444,19 @@ class _OrderBookState implements OrderBookState {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _OrderBookState &&
-            (identical(other.accuracyType, accuracyType) ||
-                other.accuracyType == accuracyType) &&
+            (identical(other.defBuyCurrency, defBuyCurrency) ||
+                other.defBuyCurrency == defBuyCurrency) &&
             (identical(other.buyCurrency, buyCurrency) ||
                 other.buyCurrency == buyCurrency) &&
+            (identical(other.defSellCurrency, defSellCurrency) ||
+                other.defSellCurrency == defSellCurrency) &&
             (identical(other.sellCurrency, sellCurrency) ||
                 other.sellCurrency == sellCurrency) &&
             (identical(other.pairId, pairId) || other.pairId == pairId) &&
+            const DeepCollectionEquality()
+                .equals(other._precisionList, _precisionList) &&
+            (identical(other.precision, precision) ||
+                other.precision == precision) &&
             const DeepCollectionEquality().equals(other._buy, _buy) &&
             const DeepCollectionEquality().equals(other._sell, _sell));
   }
@@ -376,16 +464,19 @@ class _OrderBookState implements OrderBookState {
   @override
   int get hashCode => Object.hash(
       runtimeType,
-      accuracyType,
+      defBuyCurrency,
       buyCurrency,
+      defSellCurrency,
       sellCurrency,
       pairId,
+      const DeepCollectionEquality().hash(_precisionList),
+      precision,
       const DeepCollectionEquality().hash(_buy),
       const DeepCollectionEquality().hash(_sell));
 
   @override
   String toString() {
-    return 'OrderBookState(accuracyType: $accuracyType, buyCurrency: $buyCurrency, sellCurrency: $sellCurrency, pairId: $pairId, buy: $buy, sell: $sell)';
+    return 'OrderBookState(defBuyCurrency: $defBuyCurrency, buyCurrency: $buyCurrency, defSellCurrency: $defSellCurrency, sellCurrency: $sellCurrency, pairId: $pairId, precisionList: $precisionList, precision: $precision, buy: $buy, sell: $sell)';
   }
 }
 
@@ -398,10 +489,13 @@ abstract mixin class _$OrderBookStateCopyWith<$Res>
   @override
   @useResult
   $Res call(
-      {AccuracyType accuracyType,
-      CurrencyType buyCurrency,
-      CurrencyType sellCurrency,
+      {String defBuyCurrency,
+      String buyCurrency,
+      String defSellCurrency,
+      String sellCurrency,
       String pairId,
+      List<Precision> precisionList,
+      Precision precision,
       List<List<String>> buy,
       List<List<String>> sell});
 }
@@ -419,30 +513,45 @@ class __$OrderBookStateCopyWithImpl<$Res>
   @override
   @pragma('vm:prefer-inline')
   $Res call({
-    Object? accuracyType = null,
+    Object? defBuyCurrency = null,
     Object? buyCurrency = null,
+    Object? defSellCurrency = null,
     Object? sellCurrency = null,
     Object? pairId = null,
+    Object? precisionList = null,
+    Object? precision = null,
     Object? buy = null,
     Object? sell = null,
   }) {
     return _then(_OrderBookState(
-      accuracyType: null == accuracyType
-          ? _self.accuracyType
-          : accuracyType // ignore: cast_nullable_to_non_nullable
-              as AccuracyType,
+      defBuyCurrency: null == defBuyCurrency
+          ? _self.defBuyCurrency
+          : defBuyCurrency // ignore: cast_nullable_to_non_nullable
+              as String,
       buyCurrency: null == buyCurrency
           ? _self.buyCurrency
           : buyCurrency // ignore: cast_nullable_to_non_nullable
-              as CurrencyType,
+              as String,
+      defSellCurrency: null == defSellCurrency
+          ? _self.defSellCurrency
+          : defSellCurrency // ignore: cast_nullable_to_non_nullable
+              as String,
       sellCurrency: null == sellCurrency
           ? _self.sellCurrency
           : sellCurrency // ignore: cast_nullable_to_non_nullable
-              as CurrencyType,
+              as String,
       pairId: null == pairId
           ? _self.pairId
           : pairId // ignore: cast_nullable_to_non_nullable
               as String,
+      precisionList: null == precisionList
+          ? _self._precisionList
+          : precisionList // ignore: cast_nullable_to_non_nullable
+              as List<Precision>,
+      precision: null == precision
+          ? _self.precision
+          : precision // ignore: cast_nullable_to_non_nullable
+              as Precision,
       buy: null == buy
           ? _self._buy
           : buy // ignore: cast_nullable_to_non_nullable

@@ -1,9 +1,7 @@
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/extensions/string_ext.dart';
 import 'package:ignix/core/utils/number_utils.dart';
-import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
-import 'package:ignix/ui/common/utils/string_utils.dart';
 import 'package:ignix/ui/common/widgets/hourly_countdown.dart';
 import 'package:ignix/ui/common/widgets/number_color_text.dart';
 import 'package:ignix/ui/common/widgets/price_text.dart';
