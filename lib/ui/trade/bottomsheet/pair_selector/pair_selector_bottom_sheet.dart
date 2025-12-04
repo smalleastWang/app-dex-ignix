@@ -1,9 +1,7 @@
 import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
-import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
-import 'package:ignix/ui/common/shared/ui_text.dart';
 import 'package:ignix/ui/common/widgets/search_field_widget.dart';
 import 'package:ignix/ui/discover/bloc/discover/discover_bloc.dart';
 import 'package:ignix/ui/discover/bloc/discover/discover_event.dart';

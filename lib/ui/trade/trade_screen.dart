@@ -24,7 +24,6 @@ import 'package:ignix/ui/common/themes/theme/theme_bloc.dart';
 import 'package:ignix/ui/common/widgets/debounced_elevated_button.dart';
 import 'package:ignix/ui/common/widgets/network_latency_check_mixin.dart';
 import 'package:ignix/ui/common/widgets/number_seek_bar_widget.dart';
-import 'package:ignix/ui/common/widgets/number_text_field/number_input_formatters.dart';
 import 'package:ignix/ui/common/widgets/number_text_field/number_text_field_widget.dart';
 import 'package:ignix/ui/common/widgets/price_text.dart';
 import 'package:ignix/ui/discover/bloc/public_trade/public_trade_bloc.dart';
@@ -49,7 +48,6 @@ import 'package:ignix/ui/trade/bottomsheet/open_order_confirm/open_order_confirm
 import 'package:ignix/ui/trade/bottomsheet/position_mode/position_mode_bottom_sheet.dart';
 import 'package:ignix/ui/trade/bottomsheet/settings/settings_bottom_sheet.dart';
 import 'package:ignix/ui/trade/order_book/bloc/order_book_bloc.dart';
-import 'package:ignix/ui/trade/order_book/bloc/order_book_event.dart';
 import 'package:ignix/ui/trade/order_book/tab_order_book_screen.dart';
 import 'package:ignix/ui/trade/widget/k_line/k_line_chart_widget.dart';
 import 'package:ignix/ui/trade/widget/pair_info_and_favorite_widget.dart';
@@ -65,9 +63,14 @@ import 'package:ignix/ui/trade_open_order/bloc/open_order_event.dart';
 import 'package:ignix/ui/trade_open_order/tab_open_order_screen.dart';
 import 'package:extended_nested_scroll_view/extended_nested_scroll_view.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
+
+class TradeUiBridge {
+  static final ValueNotifier<bool> openPanel = ValueNotifier<bool>(false);
+}
 
 class TradeScreen extends StatefulWidget {
   final String? pairId;
@@ -111,6 +114,8 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
   void initState() {
     _tradeBloc = getIt<TradeBloc>();
 
+    TradeUiBridge.openPanel.addListener(_onOpenPanel);
+
     super.initState();
   }
 
@@ -136,6 +141,8 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
 
     _tradeBloc.close();
 
+    TradeUiBridge.openPanel.removeListener(_onOpenPanel);
+
     super.dispose();
   }
 
@@ -149,6 +156,17 @@ class _TradeScreenState extends State<TradeScreen> with NetworkLatencyCheckMixin
     setState(() {
       _isTradePanelVisible = !_isTradePanelVisible;
     });
+  }
+
+  void _onOpenPanel() {
+    if (TradeUiBridge.openPanel.value) {
+      if (mounted) {
+        setState(() {
+          _isTradePanelVisible = true;
+        });
+      }
+      TradeUiBridge.openPanel.value = false;
+    }
   }
 
   void _toggleTpSlMode() {

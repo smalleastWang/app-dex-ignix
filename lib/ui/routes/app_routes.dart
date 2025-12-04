@@ -1,7 +1,6 @@
 import 'package:ignix/core/wrapper/surf_talker_wrapper.dart';
 import 'package:ignix/domain/transfer/req/transfer_action_type.dart';
 import 'package:ignix/ui/campaign/campaign_screen.dart';
-import 'package:ignix/ui/debug/proxy_talker_button.dart';
 import 'package:ignix/ui/debug/widget_test_screen.dart';
 import 'package:ignix/ui/discover/discover_screen.dart';
 import 'package:ignix/ui/discover_search/discover_search_screen.dart';

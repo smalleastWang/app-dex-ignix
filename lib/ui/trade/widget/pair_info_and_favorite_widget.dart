@@ -1,11 +1,8 @@
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/extensions/image_ext.dart';
 import 'package:ignix/core/extensions/string_ext.dart';
-import 'package:ignix/core/utils/number_utils.dart';
 import 'package:ignix/generated/assets.gen.dart';
-import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
-import 'package:ignix/ui/common/widgets/number_text_field/number_input_formatters.dart';
 import 'package:ignix/ui/settings/bloc/account_bloc.dart';
 import 'package:ignix/ui/settings/bloc/account_state.dart';
 import 'package:ignix/ui/trade/bloc/trade_bloc.dart';

@@ -4,5 +4,8 @@ linter:
   rules:
 
 analyzer:
+  exclude:
+    - package/flex_grid/**
+    - package/gen/**
   errors:
     invalid_annotation_target: ignore

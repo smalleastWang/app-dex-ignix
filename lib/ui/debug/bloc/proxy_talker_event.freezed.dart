@@ -52,7 +52,7 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
     TResult Function(Initial value)? initial,
-    TResult Function(IsEnabled value)? isEnabled,
+    TResult Function(SetEnable value)? setEnable,
     TResult Function(SetProxy value)? setProxy,
     required TResult orElse(),
   }) {
@@ -60,8 +60,8 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
     switch (_that) {
       case Initial() when initial != null:
         return initial(_that);
-      case IsEnabled() when isEnabled != null:
-        return isEnabled(_that);
+      case SetEnable() when setEnable != null:
+        return setEnable(_that);
       case SetProxy() when setProxy != null:
         return setProxy(_that);
       case _:
@@ -85,15 +85,15 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
     required TResult Function(Initial value) initial,
-    required TResult Function(IsEnabled value) isEnabled,
+    required TResult Function(SetEnable value) setEnable,
     required TResult Function(SetProxy value) setProxy,
   }) {
     final _that = this;
     switch (_that) {
       case Initial():
         return initial(_that);
-      case IsEnabled():
-        return isEnabled(_that);
+      case SetEnable():
+        return setEnable(_that);
       case SetProxy():
         return setProxy(_that);
       case _:
@@ -116,15 +116,15 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(Initial value)? initial,
-    TResult? Function(IsEnabled value)? isEnabled,
+    TResult? Function(SetEnable value)? setEnable,
     TResult? Function(SetProxy value)? setProxy,
   }) {
     final _that = this;
     switch (_that) {
       case Initial() when initial != null:
         return initial(_that);
-      case IsEnabled() when isEnabled != null:
-        return isEnabled(_that);
+      case SetEnable() when setEnable != null:
+        return setEnable(_that);
       case SetProxy() when setProxy != null:
         return setProxy(_that);
       case _:
@@ -147,7 +147,7 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? initial,
-    TResult Function(bool enabled)? isEnabled,
+    TResult Function(bool enabled, String proxy)? setEnable,
     TResult Function(String proxy)? setProxy,
     required TResult orElse(),
   }) {
@@ -155,8 +155,8 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
     switch (_that) {
       case Initial() when initial != null:
         return initial();
-      case IsEnabled() when isEnabled != null:
-        return isEnabled(_that.enabled);
+      case SetEnable() when setEnable != null:
+        return setEnable(_that.enabled, _that.proxy);
       case SetProxy() when setProxy != null:
         return setProxy(_that.proxy);
       case _:
@@ -180,15 +180,15 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function() initial,
-    required TResult Function(bool enabled) isEnabled,
+    required TResult Function(bool enabled, String proxy) setEnable,
     required TResult Function(String proxy) setProxy,
   }) {
     final _that = this;
     switch (_that) {
       case Initial():
         return initial();
-      case IsEnabled():
-        return isEnabled(_that.enabled);
+      case SetEnable():
+        return setEnable(_that.enabled, _that.proxy);
       case SetProxy():
         return setProxy(_that.proxy);
       case _:
@@ -211,15 +211,15 @@ extension ProxyTalkerEventPatterns on ProxyTalkerEvent {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? initial,
-    TResult? Function(bool enabled)? isEnabled,
+    TResult? Function(bool enabled, String proxy)? setEnable,
     TResult? Function(String proxy)? setProxy,
   }) {
     final _that = this;
     switch (_that) {
       case Initial() when initial != null:
         return initial();
-      case IsEnabled() when isEnabled != null:
-        return isEnabled(_that.enabled);
+      case SetEnable() when setEnable != null:
+        return setEnable(_that.enabled, _that.proxy);
       case SetProxy() when setProxy != null:
         return setProxy(_that.proxy);
       case _:
@@ -250,62 +250,69 @@ class Initial implements ProxyTalkerEvent {
 
 /// @nodoc
 
-class IsEnabled implements ProxyTalkerEvent {
-  const IsEnabled(this.enabled);
+class SetEnable implements ProxyTalkerEvent {
+  const SetEnable(this.enabled, this.proxy);
 
   final bool enabled;
+  final String proxy;
 
   /// Create a copy of ProxyTalkerEvent
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
   @pragma('vm:prefer-inline')
-  $IsEnabledCopyWith<IsEnabled> get copyWith =>
-      _$IsEnabledCopyWithImpl<IsEnabled>(this, _$identity);
+  $SetEnableCopyWith<SetEnable> get copyWith =>
+      _$SetEnableCopyWithImpl<SetEnable>(this, _$identity);
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is IsEnabled &&
-            (identical(other.enabled, enabled) || other.enabled == enabled));
+            other is SetEnable &&
+            (identical(other.enabled, enabled) || other.enabled == enabled) &&
+            (identical(other.proxy, proxy) || other.proxy == proxy));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, enabled);
+  int get hashCode => Object.hash(runtimeType, enabled, proxy);
 
   @override
   String toString() {
-    return 'ProxyTalkerEvent.isEnabled(enabled: $enabled)';
+    return 'ProxyTalkerEvent.setEnable(enabled: $enabled, proxy: $proxy)';
   }
 }
 
 /// @nodoc
-abstract mixin class $IsEnabledCopyWith<$Res>
+abstract mixin class $SetEnableCopyWith<$Res>
     implements $ProxyTalkerEventCopyWith<$Res> {
-  factory $IsEnabledCopyWith(IsEnabled value, $Res Function(IsEnabled) _then) =
-      _$IsEnabledCopyWithImpl;
+  factory $SetEnableCopyWith(SetEnable value, $Res Function(SetEnable) _then) =
+      _$SetEnableCopyWithImpl;
   @useResult
-  $Res call({bool enabled});
+  $Res call({bool enabled, String proxy});
 }
 
 /// @nodoc
-class _$IsEnabledCopyWithImpl<$Res> implements $IsEnabledCopyWith<$Res> {
-  _$IsEnabledCopyWithImpl(this._self, this._then);
+class _$SetEnableCopyWithImpl<$Res> implements $SetEnableCopyWith<$Res> {
+  _$SetEnableCopyWithImpl(this._self, this._then);
 
-  final IsEnabled _self;
-  final $Res Function(IsEnabled) _then;
+  final SetEnable _self;
+  final $Res Function(SetEnable) _then;
 
   /// Create a copy of ProxyTalkerEvent
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   $Res call({
     Object? enabled = null,
+    Object? proxy = null,
   }) {
-    return _then(IsEnabled(
+    return _then(SetEnable(
       null == enabled
           ? _self.enabled
           : enabled // ignore: cast_nullable_to_non_nullable
               as bool,
+      null == proxy
+          ? _self.proxy
+          : proxy // ignore: cast_nullable_to_non_nullable
+              as String,
     ));
   }
 }

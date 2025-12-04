@@ -3,7 +3,6 @@ import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/domain/user/entities/rebate_info_item.dart';
 import 'package:ignix/ui/common/shared/ui_size.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
-import 'package:ignix/ui/common/widgets/tip_widget.dart';
 import 'package:ignix/ui/common/widgets/title_widget.dart';
 import 'package:ignix/ui/settings/bloc/account_bloc.dart';
 import 'package:ignix/ui/settings/bloc/account_state.dart';

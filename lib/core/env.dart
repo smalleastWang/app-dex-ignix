@@ -26,6 +26,8 @@ class Env {
   static get privyIoClientId => dotenv.get("PRIVY_IO_CLIENT_ID");
 
   static get webSurfUrl => dotenv.get("WEB_SURF_URL");
+  
+  static get webHost => dotenv.get("WEB_HOST");
 
   static get privacyUrl => dotenv.get("PRIVACY_URL");
 

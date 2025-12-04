@@ -1,7 +1,5 @@
-import 'package:ignix/domain/user/entities/invitee_list_item.dart';
 import 'package:ignix/domain/user/entities/invitee_list_item_v3.dart';
 import 'package:ignix/domain/user/entities/rebate_info_item.dart';
-import 'package:ignix/domain/user/entities/rebate_list_item.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:ignix/domain/user/entities/rebate_list_item_v3.dart';
 

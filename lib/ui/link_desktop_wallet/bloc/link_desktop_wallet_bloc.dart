@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/network/socket/websocket_manager_v1.dart';
 import 'package:ignix/domain/shared/usecase/refresh_websocket_user_token_use_case.dart';
 import 'package:ignix/domain/user/entities/login_app_grant.dart';
 import 'package:ignix/domain/user/usecase/apply_for_login_use_case.dart';
@@ -79,7 +81,8 @@ class LinkDesktopWalletBloc extends Bloc<LinkDesktopWalletEvent, LinkDesktopWall
           } else if (status == QrStatus.confirmed) {
             await _saveUserTokenUseCase.call(params: data.token?.accessToken ?? "");
             await _saveHasSeenWelcomeUseCase.call(params: true);
-            await _refreshWebsocketUserTokenUseCase.call(params: data.token?.refreshToken ?? "");
+            await _refreshWebsocketUserTokenUseCase.call(params: data.token?.accessToken ?? "");
+            await getIt<WebsocketManagerV1>().refreshUserToken(data.token?.accessToken ?? "");
             add(LinkDesktopWalletEvent.linkSuccess());
             done = true;
           } else if (status == QrStatus.rejected) {

@@ -159,6 +159,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get withdraw => '提币';
 
   @override
+  String get activity => '活动';
+
+  @override
   String get total_balance => '总资产 (USD)';
 
   @override

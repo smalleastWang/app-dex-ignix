@@ -5,7 +5,6 @@ import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/ui/common/shared/ui_button.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/common/shared/ui_text.dart';
-import 'package:ignix/ui/common/utils/string_utils.dart';
 import 'package:ignix/ui/profile/bloc/profile_bloc.dart';
 import 'package:ignix/ui/profile/bloc/profile_event.dart';
 import 'package:ignix/ui/profile/bloc/profile_state.dart';

@@ -1,7 +1,6 @@
 import 'package:ignix/core/constants.dart';
 import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
-import 'package:ignix/core/extensions/image_ext.dart';
 import 'package:ignix/core/extensions/string_ext.dart';
 import 'package:ignix/core/utils/number_utils.dart';
 import 'package:ignix/core/utils/order_way_utils.dart';

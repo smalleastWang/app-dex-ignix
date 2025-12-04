@@ -1,3 +1,4 @@
+// ignore_for_file: avoid_print
 import 'dart:io';
 import 'package:intl/intl.dart';
 import 'package:crypto/crypto.dart';
@@ -476,9 +477,9 @@ Future<void> _generateVersionInfo(File apkFile, String timestamp, Directory outp
 
     if (versionInfoFile.existsSync()) {
       existingContent = await versionInfoFile.readAsString();
-      print('📋 Found existing version.txt, appending ${fileType} MD5 info...');
+      print('📋 Found existing version.txt, appending $fileType MD5 info...');
     } else {
-      print('📋 Creating new version.txt with ${fileType} MD5 info...');
+      print('📋 Creating new version.txt with $fileType MD5 info...');
     }
 
     // 构建新的 MD5 信息
@@ -637,7 +638,7 @@ Future<String> _getCurrentVersion() async {
 
 // 构建总结输出函数
 Future<void> _printBuildSummary(List<BuildResult> buildResults, String timestamp) async {
-  print('\n' + '=' * 60);
+  print('\n${'=' * 60}');
   print('📋 构建总结报告');
   print('=' * 60);
   print('🕐 构建时间: $timestamp');
@@ -692,7 +693,7 @@ Future<void> _printBuildSummary(List<BuildResult> buildResults, String timestamp
     }
   }
 
-  print('\n' + '=' * 60);
+  print('\n${'=' * 60}');
 
   if (failureCount > 0) {
     print('⚠️  注意: 有 $failureCount 个构建失败，请检查上述详情');

@@ -2,9 +2,7 @@ import 'dart:async';
 
 import 'package:ignix/calculator/tpsl.dart';
 import 'package:ignix/core/constants.dart';
-import 'package:ignix/core/di/ui/build_context_service.dart';
 import 'package:ignix/core/extensions/string_ext.dart';
-import 'package:ignix/core/utils/fee_mode_utils.dart';
 import 'package:ignix/core/utils/number_utils.dart';
 import 'package:ignix/core/utils/order_way_utils.dart';
 import 'package:ignix/core/utils/tpsl_type_utils.dart';

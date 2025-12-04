@@ -24,27 +24,30 @@ import 'package:privy_flutter/privy_flutter.dart';
 
 class RemoteModule {
   static Future<void> configureRemoteModuleInjection() async {
-    getIt.registerSingleton<DioClient>(
-      DioClient(
-        dioConfigs: DioConfigs(
-          baseUrl: NetworkConstants.httpBaseUrl,
-          connectionTimeout: NetworkConstants.httpConnectionTimeout,
-          receiveTimeout: NetworkConstants.httpReceiveTimeout,
-        ),
-      )..addInterceptors(
-          [
-            AuthInterceptor(
-              accessToken: () async => await getIt<GetUserTokenUseCase>().call(params: null),
-            ),
-            SurfRequestHeaderInterceptor(),
-            LoginStateCheckerInterceptor(),
-            CurlLoggerInterceptor(printOnSuccess: true),
-            SurfTalkerWrapper.talkerDioLogger,
-            NetworkLatencyInterceptor(),
-            AutoNetworkSwitchInterceptor(),
-          ],
-        ),
-    );
+    final dioClient = DioClient(
+      dioConfigs: DioConfigs(
+        baseUrl: NetworkConstants.httpBaseUrl,
+        connectionTimeout: NetworkConstants.httpConnectionTimeout,
+        receiveTimeout: NetworkConstants.httpReceiveTimeout,
+      ),
+    )
+      ..addInterceptors(
+        [
+          AuthInterceptor(
+            accessToken: () async => await getIt<GetUserTokenUseCase>().call(params: null),
+          ),
+          SurfRequestHeaderInterceptor(),
+          LoginStateCheckerInterceptor(),
+          CurlLoggerInterceptor(printOnSuccess: true),
+          SurfTalkerWrapper.talkerDioLogger,
+          NetworkLatencyInterceptor(),
+          AutoNetworkSwitchInterceptor(),
+        ],
+      );
+
+    await dioClient.initDebugProxyIfNeeded();
+
+    getIt.registerSingleton<DioClient>(dioClient);
 
     getIt.registerSingleton<Privy>(
       Privy.init(

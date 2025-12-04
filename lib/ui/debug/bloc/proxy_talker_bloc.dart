@@ -7,20 +7,20 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 class ProxyTalkerBloc extends Bloc<ProxyTalkerEvent, ProxyTalkerState> {
 
   ProxyTalkerBloc(
-  ) : super(ProxyTalkerState()) {
+  ) : super(const ProxyTalkerState()) {
     on<Initial>(_onInitial);
-    on<SetProxy>(_setProxy);
-    on<IsEnabled>(_isEnabled);
+    on<SetProxy>(_onSetProxy);
+    on<SetEnable>(_onSetEnable);
   }
 
   Future<void> _onInitial(Initial event, Emitter<ProxyTalkerState> emit) async {
     emit(state.copyWith(proxy: '', isEnabled: false));
   }
 
-  Future<void> _setProxy(SetProxy event, Emitter<ProxyTalkerState> emit) async {
+  Future<void> _onSetProxy(SetProxy event, Emitter<ProxyTalkerState> emit) async {
     emit(state.copyWith(proxy: event.proxy));
   }
-  Future<void> _isEnabled(IsEnabled event, Emitter<ProxyTalkerState> emit) async {
-    emit(state.copyWith(isEnabled: event.enabled));
+  Future<void> _onSetEnable(SetEnable event, Emitter<ProxyTalkerState> emit) async {
+    emit(state.copyWith(isEnabled: event.enabled, proxy: event.proxy));
   }
 }

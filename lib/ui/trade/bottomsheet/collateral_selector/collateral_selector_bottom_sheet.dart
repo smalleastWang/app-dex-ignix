@@ -7,7 +7,6 @@ import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/common/widgets/number_text_field/number_input_formatters.dart';
-import 'package:ignix/ui/common/widgets/search_field_widget.dart';
 import 'package:ignix/ui/trade/bloc/trade_bloc.dart';
 import 'package:ignix/ui/trade/bloc/trade_event.dart';
 import 'package:ignix/ui/trade/bloc/trade_state.dart';

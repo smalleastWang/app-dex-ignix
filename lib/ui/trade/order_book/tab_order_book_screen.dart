@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/extensions/string_ext.dart';
 import 'package:ignix/generated/assets.gen.dart';
-import 'package:ignix/service/decimal_config_service.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
 import 'package:ignix/ui/common/shared/ui_list_item.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
@@ -200,7 +198,7 @@ class _TabOrderBookScreenState extends State<TabOrderBookScreen> {
                     context.read<OrderBookBloc>().add(OrderBookEvent.setPrecision(precision));
                     Navigator.of(context).pop();
                   },
-                ) ;
+                );
               },
             );
           },

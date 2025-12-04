@@ -322,6 +322,14 @@ class Assets {
   static const SvgGenImage images_icons_ic_referrals_light =
       SvgGenImage('assets/images/icons/ic_referrals_light.svg');
 
+  /// File path: assets/images/icons/ic_rewards_dark.svg
+  static const SvgGenImage images_icons_ic_rewards_dark =
+      SvgGenImage('assets/images/icons/ic_rewards_dark.svg');
+
+  /// File path: assets/images/icons/ic_rewards_light.svg
+  static const SvgGenImage images_icons_ic_rewards_light =
+      SvgGenImage('assets/images/icons/ic_rewards_light.svg');
+
   /// File path: assets/images/icons/ic_search.svg
   static const SvgGenImage images_icons_ic_search =
       SvgGenImage('assets/images/icons/ic_search.svg');
@@ -675,6 +683,8 @@ class Assets {
         images_icons_ic_qr_code,
         images_icons_ic_referrals_dark,
         images_icons_ic_referrals_light,
+        images_icons_ic_rewards_dark,
+        images_icons_ic_rewards_light,
         images_icons_ic_search,
         images_icons_ic_selected,
         images_icons_ic_setting_about_us,

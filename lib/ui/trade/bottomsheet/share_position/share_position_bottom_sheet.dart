@@ -1,4 +1,3 @@
-import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/env.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/extensions/image_ext.dart';
@@ -6,7 +5,6 @@ import 'package:ignix/core/extensions/string_ext.dart';
 import 'package:ignix/core/utils/number_utils.dart';
 import 'package:ignix/core/utils/order_way_utils.dart';
 import 'package:ignix/core/utils/widget_utils.dart';
-import 'package:ignix/domain/user/usecase/get_account_info_use_case.dart';
 import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';

@@ -1,6 +1,5 @@
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/extensions/string_ext.dart';
-import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/trade/widget/k_line/types/candlestick_style_type.dart';

@@ -74,7 +74,7 @@ class WebsocketManagerV1 {
         path: "api/v1/ws",
         queryParameters: {
           "PLATFORM": await RequestHeadersUtils.getPlatform(),
-          // "Authorization": _userToken,
+          "Authorization": _userToken,
           "app_id": Env.appId
         },
       );

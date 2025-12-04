@@ -191,7 +191,8 @@ class BLoCModule {
     );
 
     getIt.registerFactory(() => LoadingBloc());
-    getIt.registerFactory(() => ProxyTalkerBloc());
+    
+    getIt.registerSingleton<ProxyTalkerBloc>(ProxyTalkerBloc());
 
     getIt.registerFactory(() => WelcomeBloc(
           getIt<NonceForLoginUseCase>(),

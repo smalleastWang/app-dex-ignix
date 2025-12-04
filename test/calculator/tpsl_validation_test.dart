@@ -29,7 +29,7 @@ void main() {
       final context = tester.element(find.byType(MaterialApp));
 
       group('开仓时测试', () {
-        test('做多止盈 - 应大于 ${expectedTakeProfitThreshold}', () {
+        test('做多止盈 - 应大于 $expectedTakeProfitThreshold', () {
           final validator = TpSlValidatorFactory.openLongTakeProfit(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,
@@ -56,7 +56,7 @@ void main() {
           expect(invalidResult.threshold, expectedTakeProfitThreshold);
         });
 
-        test('做空止盈 - 应大于 ${expectedTakeProfitThreshold}', () {
+        test('做空止盈 - 应大于 $expectedTakeProfitThreshold', () {
           final validator = TpSlValidatorFactory.openShortTakeProfit(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,
@@ -82,7 +82,7 @@ void main() {
           expect(invalidResult.isValid, false);
         });
 
-        test('做多止损 - 应大于 ${expectedStopLossThreshold}', () {
+        test('做多止损 - 应大于 $expectedStopLossThreshold', () {
           final validator = TpSlValidatorFactory.openLongStopLoss(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,
@@ -109,7 +109,7 @@ void main() {
           expect(invalidResult.threshold, expectedStopLossThreshold);
         });
 
-        test('做空止损 - 应大于 ${expectedStopLossThreshold}', () {
+        test('做空止损 - 应大于 $expectedStopLossThreshold', () {
           final validator = TpSlValidatorFactory.openShortStopLoss(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,
@@ -137,7 +137,7 @@ void main() {
       });
 
       group('仓位上测试', () {
-        test('做多止盈 - 应大于 ${expectedTakeProfitThreshold}', () {
+        test('做多止盈 - 应大于 $expectedTakeProfitThreshold', () {
           final validator = TpSlValidatorFactory.positionLongTakeProfit(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,
@@ -163,7 +163,7 @@ void main() {
           expect(invalidResult.isValid, false);
         });
 
-        test('做空止盈 - 应大于 ${expectedTakeProfitThreshold}', () {
+        test('做空止盈 - 应大于 $expectedTakeProfitThreshold', () {
           final validator = TpSlValidatorFactory.positionShortTakeProfit(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,
@@ -188,7 +188,7 @@ void main() {
           expect(invalidResult.isValid, false);
         });
 
-        test('做多止损 - 应大于 ${expectedStopLossThreshold}', () {
+        test('做多止损 - 应大于 $expectedStopLossThreshold', () {
           final validator = TpSlValidatorFactory.positionLongStopLoss(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,
@@ -214,7 +214,7 @@ void main() {
           expect(invalidResult.isValid, false);
         });
 
-        test('做空止损 - 应大于 ${expectedStopLossThreshold}', () {
+        test('做空止损 - 应大于 $expectedStopLossThreshold', () {
           final validator = TpSlValidatorFactory.positionShortStopLoss(
             inputMode: TpSlType.pnl,
             feeMode: FeeMode.profitShare,

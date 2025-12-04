@@ -1,6 +1,5 @@
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/utils/fee_mode_utils.dart';
-import 'package:ignix/core/utils/order_type_utils.dart';
 import 'package:ignix/ui/common/shared/ui_popup.dart';
 import 'package:ignix/ui/trade/bloc/trade_bloc.dart';
 import 'package:ignix/ui/trade/bloc/trade_event.dart';

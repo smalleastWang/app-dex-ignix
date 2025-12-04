@@ -1,11 +1,12 @@
+import 'package:ignix/core/di/injection_locator.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/core/utils/number_utils.dart';
 import 'package:ignix/domain/transfer/req/transfer_action_type.dart';
+import 'package:ignix/domain/user/repositories/user_repository.dart';
 import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/ui/common/shared/ui_button.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/common/shared/ui_text.dart';
-import 'package:ignix/ui/common/utils/string_utils.dart';
 import 'package:ignix/ui/common/widgets/not_login_widget.dart';
 import 'package:ignix/ui/discover/bloc/discover/discover_bloc.dart';
 import 'package:ignix/ui/discover/bloc/discover/discover_event.dart';
@@ -17,6 +18,7 @@ import 'package:ignix/ui/settings/bloc/account_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:ignix/ui/webview/webview_urls.dart';
 
 class CenterWidget extends StatefulWidget {
   const CenterWidget({super.key});
@@ -143,7 +145,7 @@ class _CenterState extends State<CenterWidget> {
         ),
         UiSizeBox.gapVertical(20.w),
         Padding(
-          padding: EdgeInsets.symmetric(horizontal: 29.w),
+          padding: EdgeInsets.symmetric(horizontal: 10.w),
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -158,6 +160,16 @@ class _CenterState extends State<CenterWidget> {
                 onPressed: () => StatsScreenRoute().push(context),
                 icon: context.themeImgStyles.stats,
                 title: context.text.stats,
+              ),
+              UiButton.btnOfStyle3(
+                context,
+                onPressed: () async {
+                  String token = await getIt<UserRepository>().getAuthToken() ?? '';
+                  if (!mounted) return;
+                  WebviewScreenRoute(uri: WebviewUrls.rewards(token)).push(context);
+                },
+                icon: context.themeImgStyles.rewards,
+                title: context.text.activity,
               ),
               UiButton.btnOfStyle3(
                 context,

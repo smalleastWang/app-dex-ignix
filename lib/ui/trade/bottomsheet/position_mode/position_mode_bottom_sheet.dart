@@ -1,8 +1,5 @@
 import 'package:ignix/core/extensions/context_ext.dart';
-import 'package:ignix/core/extensions/string_ext.dart';
 import 'package:ignix/core/utils/position_mode_utils.dart';
-import 'package:ignix/generated/assets.gen.dart';
-import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
 import 'package:ignix/ui/trade/bloc/trade_bloc.dart';

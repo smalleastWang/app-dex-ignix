@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/network/socket/websocket_manager_v1.dart';
 import 'package:ignix/core/usecase/use_case.dart';
 import 'package:ignix/data/base/result_state.dart';
 import 'package:ignix/domain/shared/repositories/websocket_repository.dart';
@@ -19,6 +21,7 @@ class LoginFixedCodeUseCase implements UseCase<Either<Failure, String>, void> {
 
     final token = (result as Right<Failure, String>).value;
     await _webSocketRepository.refreshUserToken(token);
+    await getIt<WebsocketManagerV1>().refreshUserToken(token);
     return result;
   }
 }

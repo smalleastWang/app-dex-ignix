@@ -1,5 +1,3 @@
-import 'package:ignix/calculator/flat_fee.dart';
-import 'package:ignix/calculator/slippage_fee.dart';
 import 'package:ignix/core/constants.dart';
 import 'package:ignix/core/env.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
@@ -695,6 +693,7 @@ class _BasicModeBottomSheetState extends State<BasicModeBottomSheet> with Networ
                     setState(() {
                       _openOrderSeekBarValue = null;
                     });
+                    if (!mounted) return;
                     context.read<TradeBloc>().add(TradeEvent.updateOpenOrderType(newOpenOrderType));
                   }
                 },
@@ -1015,6 +1014,7 @@ class _BasicModeBottomSheetState extends State<BasicModeBottomSheet> with Networ
                       state.userEnterOrderParams?.tpslType ?? TpSlType.price,
                     );
                     if (newTpSlType != null && context.mounted) {
+                      if (!mounted) return;
                       context.read<TradeBloc>().add(TradeEvent.updateTpSlType(newTpSlType));
                     }
                   },
@@ -1115,6 +1115,7 @@ class _BasicModeBottomSheetState extends State<BasicModeBottomSheet> with Networ
                       state.userEnterOrderParams?.tpslType ?? TpSlType.price,
                     );
                     if (newTpSlType != null && context.mounted) {
+                      if (!mounted) return;
                       context.read<TradeBloc>().add(TradeEvent.updateTpSlType(newTpSlType));
                     }
                   },

@@ -7,7 +7,6 @@ import 'package:ignix/core/utils/position_type_utils.dart';
 import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
-import 'package:ignix/ui/common/widgets/number_text_field/number_text_field_widget.dart';
 import 'package:ignix/ui/trade_active_position/bloc/active_position_bloc.dart';
 import 'package:ignix/ui/trade_active_position/bloc/active_position_state.dart';
 import 'package:collection/collection.dart';

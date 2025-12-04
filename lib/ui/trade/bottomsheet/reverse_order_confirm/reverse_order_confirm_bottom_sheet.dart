@@ -9,7 +9,6 @@ import 'package:ignix/generated/assets.gen.dart';
 import 'package:ignix/generated/colors.gen.dart';
 import 'package:ignix/ui/common/shared/ui_bottom_sheet.dart';
 import 'package:ignix/ui/common/shared/ui_size_box.dart';
-import 'package:ignix/ui/common/shared/ui_text.dart';
 import 'package:ignix/ui/common/widgets/debounced_elevated_button.dart';
 import 'package:ignix/ui/common/widgets/price_text.dart';
 import 'package:ignix/ui/trade/bottomsheet/reverse_order_confirm/reverse_order_confirm_bloc.dart';

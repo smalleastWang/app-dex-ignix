@@ -110,7 +110,6 @@ class _SurfAppState extends State<SurfApp> with WidgetsBindingObserver {
                                       children: [
                                         LoadingWidget(child: NetworkLatencyListener(child: child!)),
                                         (Env.isSit || kDebugMode) ? TalkerFloatingButton() : SizedBox.shrink(),
-                                        // (Env.isSit || kDebugMode) ? ProxyTalkerButton() : SizedBox.shrink(),
                                       ],
                                     ),
                                   ),

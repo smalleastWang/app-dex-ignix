@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:ignix/core/di/injection_locator.dart';
+import 'package:ignix/core/network/socket/websocket_manager_v1.dart';
 import 'package:ignix/core/usecase/use_case.dart';
 import 'package:ignix/domain/shared/repositories/websocket_repository.dart';
 import 'package:ignix/domain/user/repositories/user_repository.dart';
@@ -32,6 +34,7 @@ class LogoutUseCase extends UseCase<void, void> {
   FutureOr<void> call({required void params}) async {
     await _userRepository.logout();
     await _webSocketRepository.refreshUserToken("");
+    await getIt<WebsocketManagerV1>().refreshUserToken("");
     await _privy.logout();
     _accountPositionService.clear();
     _accountTradeService.clear();

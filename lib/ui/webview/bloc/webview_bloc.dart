@@ -1,6 +1,10 @@
+import 'dart:convert';
+
 import 'package:ignix/core/di/ui/build_context_service.dart';
 import 'package:ignix/core/extensions/context_ext.dart';
 import 'package:ignix/generated/colors.gen.dart';
+import 'package:ignix/ui/routes/app_routes.dart';
+import 'package:ignix/ui/trade/trade_screen.dart';
 import 'package:ignix/ui/webview/bloc/webview_event.dart';
 import 'package:ignix/ui/webview/bloc/webview_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -60,10 +64,21 @@ class WebviewBloc extends Bloc<WebviewEvent, WebviewState> {
           });
         },
       ))
-      ..addJavaScriptChannel('ActivityTrade', onMessageReceived: (JavaScriptMessage message) {
-        // print('JS调用Flutter: ${message.message}');
-        // TODO: JS调用Flutter 立即交易
-      })
+      ..addJavaScriptChannel(
+        'AppBridge',
+        onMessageReceived: (JavaScriptMessage message) {
+          final data = jsonDecode(message.message);
+          if (data['action'] == 'activityTrade') {
+            final ctx = BuildContextService.getGlobalBuildContext();
+            if (ctx == null) return;
+            TradeScreenRoute().go(ctx);
+            Future.delayed(const Duration(milliseconds: 150), () {
+              // 打开交易界面后，延迟150毫秒后，将打开交易界面的标志位设置为true
+              TradeUiBridge.openPanel.value = true;
+            });
+          }
+        }
+      )
       ..loadRequest(event.uri);
   }
 

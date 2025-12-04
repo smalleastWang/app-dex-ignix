@@ -48,6 +48,7 @@
   "details": "Details",
   "deposit": "Deposit",
   "withdraw": "Withdraw",
+  "activity": "Activity",
   "total_balance": "Total Balance (USD)",
   "total_balance_hidden": "******",
   "total_balance_value": "≈ {totalBalance}",

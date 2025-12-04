@@ -4,6 +4,9 @@ class Constants {
 
 class PreferenceKeys {
   PreferenceKeys._();
+  /// 调试抓包用
+  static const String proxyUrl = "proxy_url";
+  static const String isUseProxy = "is_use_proxy";
 
   static const String hasNetworkPermission = "has_network_permission";
   static const String hasAccept = "has_accept";

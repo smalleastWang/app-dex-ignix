@@ -163,6 +163,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get withdraw => 'Withdraw';
 
   @override
+  String get activity => 'Activity';
+
+  @override
   String get total_balance => 'Total Balance (USD)';
 
   @override
