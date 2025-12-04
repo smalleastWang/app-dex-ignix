@@ -325,12 +325,13 @@ class WebsocketManagerV1 {
   void _doUnsubscription(SubscribeParams topic) {
     if (_channel == null || _state != WebSocketState.connected) return;
 
-    final message = jsonEncode(
-      {
+    final message = jsonEncode({
+      'data':{
         'action': 'unsubscribe',
         'data': topic.toJson(),
       },
-    );
+      "type": 2
+    });
 
     try {
       "WebSocket, Unsubscribe success, message: $message".log();

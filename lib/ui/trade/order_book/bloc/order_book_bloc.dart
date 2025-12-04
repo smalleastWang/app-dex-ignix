@@ -37,10 +37,23 @@ class OrderBookBloc extends Bloc<OrderBookEvent, OrderBookState> {
 
   Future<void> _onInitial(Initial event, Emitter<OrderBookState> emit) async {
     if (event.pairInfo == null || event.pairInfo!.pairId == null  || event.pairInfo!.pairId == state.pairId) return;
+    
+    // 取消之前的订阅
+    websocketManagerV1.unsubscribe(SubscribeParams(
+      arg: OrdersBookTopic.instance.value,
+      pairId: state.pairId,
+    ));
+    
+    // 订阅订单簿数据
+    websocketManagerV1.subscribe(SubscribeParams(
+      arg: OrdersBookTopic.instance.value,
+      pairId: event.pairInfo!.pairId!,
+    ));
+    
     // 获取当前币种的精度
     final config = _decimalConfigService.queryByPairId(event.pairInfo!.pairId);
     int priceDecimal = config.priceDecimal;
-
+    // 生成精度下拉
     final List<Precision> precisionList = () {
       // if (priceDecimal <= 0) {
       //   return const [Precision('1', 0)];
@@ -84,11 +97,7 @@ class OrderBookBloc extends Bloc<OrderBookEvent, OrderBookState> {
       }
     );
     
-    // 订阅订单簿数据
-    websocketManagerV1.subscribe(SubscribeParams(
-      arg: OrdersBookTopic.instance.value,
-      pairId: event.pairInfo!.pairId!,
-    ));
+    
 
     websocketDispatchServiceV1.getTradeOrderBookStream().listen((TradeOrderBookResp orderBook) {
       add(OrderBookEvent.updateData(orderBook));
@@ -104,6 +113,7 @@ class OrderBookBloc extends Bloc<OrderBookEvent, OrderBookState> {
     emit(state.copyWith(precision: event.precision));
   }
   _onUpdateData(UpdateData event, Emitter<OrderBookState> emit) {
+    if (event.orderBook.pairId != state.pairId) return;
     emit(state.copyWith(
       // pairId: event.orderBook.pairId ?? "",
       buy: event.orderBook.buy ?? [],
