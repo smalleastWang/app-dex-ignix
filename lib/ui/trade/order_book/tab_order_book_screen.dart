@@ -156,7 +156,7 @@ class _TabOrderBookScreenState extends State<TabOrderBookScreen> {
                                           ? context.themeColors.priceUp
                                           : context.themeColors.priceDown,
                                       10.sp),
-                              (needCount ? (e[0].toDouble * e[1].toDouble).toString() : e[1])
+                              (needCount ? (e[0].toDouble * e[1].toDouble).toString().formatNumber(decimalDigits: 4) : e[1])
                                   .toText(context.themeColors.labelValue, 10.sp),
                             ],
                           ),

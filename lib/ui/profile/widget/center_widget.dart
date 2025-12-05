@@ -69,23 +69,24 @@ class _CenterState extends State<CenterWidget> {
               child: InkWell(
                 onTap: () => BlocProvider.of<ProfileBloc>(context).add(ProfileEvent.authSwitchAmount()),
                 child: value
-                    ? UiText.text(
-                        context.text.total_balance_hidden,
-                        context.colorScheme.onPrimary,
-                        24.sp,
-                        fontWeight: FontWeight.w600,
-                      )
-                    : BlocSelector<AccountBloc, AccountState, String>(
-                        selector: (state) => state.totalBalance,
-                        builder: (context, value) {
-                          String totalBalance = NumberUtils.formatThousandSeparator(value);
-                          return UiText.text(
-                            context.text.total_balance_value(totalBalance),
-                            context.colorScheme.onPrimary,
-                            24.sp,
-                            fontWeight: FontWeight.w600,
-                          );
-                        }),
+                  ? UiText.text(
+                      context.text.total_balance_hidden,
+                      context.colorScheme.onPrimary,
+                      24.sp,
+                      fontWeight: FontWeight.w600,
+                    )
+                  : BlocSelector<AccountBloc, AccountState, String>(
+                      selector: (state) => state.totalBalance,
+                      builder: (context, value) {
+                        String totalBalance = NumberUtils.formatThousandSeparator(value);
+                        return UiText.text(
+                          context.text.total_balance_value(totalBalance),
+                          context.colorScheme.onPrimary,
+                          24.sp,
+                          fontWeight: FontWeight.w600,
+                        );
+                      }
+                    ),
               ),
             );
           },

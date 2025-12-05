@@ -8,6 +8,7 @@ import 'package:ignix/ui/discover/bloc/public_trade/public_trade_event.dart';
 import 'package:ignix/ui/discover/widget/pairs_widget.dart';
 import 'package:ignix/ui/discover/widget/trading_curve_widget.dart';
 import 'package:ignix/ui/settings/bloc/account_bloc.dart';
+import 'package:ignix/ui/settings/bloc/account_event.dart';
 import 'package:ignix/ui/settings/bloc/account_state.dart';
 import 'package:ignix/ui/settings_preference/bloc/language/language_bloc.dart';
 import 'package:ignix/ui/settings_preference/bloc/language/language_state.dart';
@@ -51,19 +52,27 @@ class DiscoverScreen extends StatelessWidget {
                         physics: ClampingScrollPhysics(),
                         headerSliverBuilder: (context, innerScrolled) => [
                           SliverToBoxAdapter(
-                            child: Column(
-                              children: [
-                                HeaderWidget(),
-                                if (!futureFlag) ...[
-                                  UiSizeBox.gapVertical(20.w),
-                                  CenterWidget(),
-                                ],
-                                UiSizeBox.gapVertical(16.w),
-                                AdvWidget(),
-                                TradingCurveWidget(),
-                                UiSizeBox.gapVertical(16.w),
-                              ],
-                            ),
+                            child: RefreshIndicator(
+                              onRefresh: () async {
+                                context.read<AccountBloc>().add(AccountEvent.refreshUserAssets());
+                              },
+                              child: SingleChildScrollView(
+                                physics: const AlwaysScrollableScrollPhysics(),
+                                child: Column(
+                                  children: [
+                                    HeaderWidget(),
+                                    if (!futureFlag) ...[
+                                      UiSizeBox.gapVertical(20.w),
+                                      CenterWidget(),
+                                    ],
+                                    UiSizeBox.gapVertical(16.w),
+                                    AdvWidget(),
+                                    TradingCurveWidget(),
+                                    UiSizeBox.gapVertical(16.w),
+                                  ],
+                                )
+                              )
+                            )
                           ),
                         ],
                         body: Column(
