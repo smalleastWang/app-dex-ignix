@@ -18,6 +18,8 @@ import 'package:ignix/ui/settings/bloc/account_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:ignix/ui/webview/bloc/webview_bloc.dart';
+import 'package:ignix/ui/webview/bloc/webview_event.dart';
 import 'package:ignix/ui/webview/webview_urls.dart';
 
 class CenterWidget extends StatefulWidget {
@@ -154,28 +156,44 @@ class _CenterState extends State<CenterWidget> {
                 onPressed: () => LeaderboardScreenRoute().push(context),
                 icon: context.themeImgStyles.leaderboard,
                 title: context.text.stats_leaderboard,
+                width: 50.w
               ),
               UiButton.btnOfStyle3(
                 context,
                 onPressed: () => StatsScreenRoute().push(context),
                 icon: context.themeImgStyles.stats,
                 title: context.text.stats,
+                width: 50.w
               ),
               UiButton.btnOfStyle3(
                 context,
                 onPressed: () async {
                   String token = await getIt<UserRepository>().getAuthToken() ?? '';
                   if (!mounted) return;
-                  WebviewScreenRoute(uri: WebviewUrls.rewards(token)).push(context);
+                  WebviewScreenRoute(uri: WebviewUrls.rewards(token), title: context.text.activity).push(context);
                 },
                 icon: context.themeImgStyles.rewards,
                 title: context.text.activity,
+                width: 50.w
+              ),
+              UiButton.btnOfStyle3(
+                context,
+                onPressed:  () async {
+                  String token = await getIt<UserRepository>().getAuthToken() ?? '';
+                  if (!mounted) return;
+                  getIt<WebviewBloc>().add(WebviewEvent.setTitle(context.text.node));
+                  WebviewScreenRoute(uri: WebviewUrls.node(token), title: context.text.node).push(context);
+                },
+                icon: context.themeImgStyles.node,
+                title: context.text.node,
+                width: 50.w
               ),
               UiButton.btnOfStyle3(
                 context,
                 onPressed: () => ReferralsScreenRoute().push(context),
                 icon: context.themeImgStyles.referrals,
                 title: context.text.referrals,
+                width: 50.w
               ),
             ],
           ),

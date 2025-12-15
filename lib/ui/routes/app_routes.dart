@@ -444,12 +444,13 @@ class RecordScreenRoute extends GoRouteData {
 @TypedGoRoute<WebviewScreenRoute>(path: AppRoutes.webview)
 class WebviewScreenRoute extends GoRouteData {
   Uri uri;
+  String? title;
 
-  WebviewScreenRoute({required this.uri});
+  WebviewScreenRoute({required this.uri, this.title});
 
   @override
   Widget build(BuildContext context, GoRouterState state) {
-    return WebviewScreen(uri: uri);
+    return WebviewScreen(uri: uri, title: title);
   }
 }
 

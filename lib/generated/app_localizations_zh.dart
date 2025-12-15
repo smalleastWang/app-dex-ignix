@@ -162,6 +162,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get activity => '活动';
 
   @override
+  String get node => '节点';
+
+  @override
   String get total_balance => '总资产 (USD)';
 
   @override

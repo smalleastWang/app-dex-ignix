@@ -12,6 +12,7 @@ class AppImgStyles extends ThemeExtension<AppImgStyles> {
       profileHistory: Assets.images_icons_profile_history_light,
       leaderboard: Assets.images_icons_ic_leaderboard_light,
       stats: Assets.images_icons_ic_stats_light,
+      node: Assets.images_icons_ic_node_light,
       rewards: Assets.images_icons_ic_rewards_light,
       referrals: Assets.images_icons_ic_referrals_light,
       tipSvg: Assets.images_icons_ic_tip_light,
@@ -33,6 +34,7 @@ class AppImgStyles extends ThemeExtension<AppImgStyles> {
       profileHistory: Assets.images_icons_profile_history_dark,
       leaderboard: Assets.images_icons_ic_leaderboard_dark,
       stats: Assets.images_icons_ic_stats_dark,
+      node: Assets.images_icons_ic_node_dark,
       rewards: Assets.images_icons_ic_rewards_dark,
       referrals: Assets.images_icons_ic_referrals_dark,
       tipSvg: Assets.images_icons_ic_tip_dark,
@@ -59,6 +61,8 @@ class AppImgStyles extends ThemeExtension<AppImgStyles> {
 
   final SvgGenImage stats;
 
+  final SvgGenImage node;
+
   final SvgGenImage rewards;
 
   final SvgGenImage referrals;
@@ -84,6 +88,7 @@ class AppImgStyles extends ThemeExtension<AppImgStyles> {
     required this.profileHistory,
     required this.leaderboard,
     required this.stats,
+    required this.node,
     required this.rewards,
     required this.referrals,
     required this.tipSvg,
@@ -104,6 +109,7 @@ class AppImgStyles extends ThemeExtension<AppImgStyles> {
     SvgGenImage? profileHistory,
     SvgGenImage? leaderboard,
     SvgGenImage? stats,
+    SvgGenImage? node,
     SvgGenImage? rewards,
     SvgGenImage? referrals,
     SvgGenImage? tipSvg,
@@ -122,6 +128,7 @@ class AppImgStyles extends ThemeExtension<AppImgStyles> {
       profileHistory: profileHistory ?? this.profileHistory,
       leaderboard: leaderboard ?? this.leaderboard,
       stats: stats ?? this.stats,
+      node: node ?? this.node,
       rewards: rewards ?? this.rewards,
       referrals: referrals ?? this.referrals,
       tipSvg: tipSvg ?? this.tipSvg,
@@ -145,6 +152,7 @@ class AppImgStyles extends ThemeExtension<AppImgStyles> {
       profileHistory: profileHistory,
       leaderboard: leaderboard,
       stats: stats,
+      node: node,
       rewards: rewards,
       referrals: referrals,
       tipSvg: tipSvg,

@@ -68,6 +68,7 @@ class WebviewBloc extends Bloc<WebviewEvent, WebviewState> {
         'AppBridge',
         onMessageReceived: (JavaScriptMessage message) {
           final data = jsonDecode(message.message);
+          // 活动页面立即交易
           if (data['action'] == 'activityTrade') {
             final ctx = BuildContextService.getGlobalBuildContext();
             if (ctx == null) return;
@@ -76,7 +77,11 @@ class WebviewBloc extends Bloc<WebviewEvent, WebviewState> {
               // 打开交易界面后，延迟150毫秒后，将打开交易界面的标志位设置为true
               TradeUiBridge.openPanel.value = true;
             });
+          // 节点页面
+          } else if (data['action'] == 'purchaseNode') {
+            
           }
+
         }
       )
       ..loadRequest(event.uri);

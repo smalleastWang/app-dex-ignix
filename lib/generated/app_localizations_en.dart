@@ -166,6 +166,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get activity => 'Activity';
 
   @override
+  String get node => 'Node';
+
+  @override
   String get total_balance => 'Total Balance (USD)';
 
   @override

@@ -12,8 +12,9 @@ import 'bloc/webview_bloc.dart';
 
 class WebviewScreen extends StatefulWidget {
   final Uri uri;
+  final String? title;
 
-  const WebviewScreen({super.key, required this.uri});
+  const WebviewScreen({super.key, required this.uri, this.title});
 
   @override
   State<WebviewScreen> createState() => _WebviewScreenState();
@@ -32,7 +33,7 @@ class _WebviewScreenState extends State<WebviewScreen> {
                 icon:  Assets.images_icons_ic_back.svg(colorFilter: ColorFilter.mode(context.colorScheme.onPrimary, BlendMode.srcIn)),
                 onPressed: () => context.pop(),
               ),
-              title: Text(state.title),
+              title: Text(widget.title ?? state.title),
               centerTitle: true,
             ),
             body: WebViewWidget(controller: state.controller ?? WebViewController()),

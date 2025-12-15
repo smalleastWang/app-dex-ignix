@@ -398,6 +398,12 @@ abstract class AppLocalizations {
   /// **'Activity'**
   String get activity;
 
+  /// No description provided for @node.
+  ///
+  /// In en, this message translates to:
+  /// **'Node'**
+  String get node;
+
   /// No description provided for @total_balance.
   ///
   /// In en, this message translates to:

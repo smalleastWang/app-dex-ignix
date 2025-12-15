@@ -49,6 +49,7 @@
   "deposit": "存币",
   "withdraw": "提币",
   "activity": "活动",
+  "node": "节点",
   "total_balance": "总资产 (USD)",
   "total_balance_hidden": "******",
   "total_balance_value": "≈ {totalBalance}",

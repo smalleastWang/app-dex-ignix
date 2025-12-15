@@ -967,12 +967,14 @@ extension $WebviewScreenRouteExtension on WebviewScreenRoute {
   static WebviewScreenRoute _fromState(GoRouterState state) =>
       WebviewScreenRoute(
         uri: Uri.parse(state.uri.queryParameters['uri']!)!,
+        title: state.uri.queryParameters['title'],
       );
 
   String get location => GoRouteData.$location(
         '/webview',
         queryParams: {
           'uri': uri.toString(),
+          if (title != null) 'title': title,
         },
       );
 
