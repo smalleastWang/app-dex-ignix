@@ -11,6 +11,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'package:webview_flutter_android/webview_flutter_android.dart';
 import 'package:webview_flutter_wkwebview/webview_flutter_wkwebview.dart';
+import 'package:toastification/toastification.dart';
+import 'package:flutter/material.dart';
 
 class WebviewBloc extends Bloc<WebviewEvent, WebviewState> {
   WebviewBloc() : super(const WebviewState()) {
@@ -69,17 +71,47 @@ class WebviewBloc extends Bloc<WebviewEvent, WebviewState> {
         onMessageReceived: (JavaScriptMessage message) {
           final data = jsonDecode(message.message);
           // 活动页面立即交易
+          final ctx = BuildContextService.getGlobalBuildContext();
           if (data['action'] == 'activityTrade') {
-            final ctx = BuildContextService.getGlobalBuildContext();
             if (ctx == null) return;
             TradeScreenRoute().go(ctx);
             Future.delayed(const Duration(milliseconds: 150), () {
               // 打开交易界面后，延迟150毫秒后，将打开交易界面的标志位设置为true
               TradeUiBridge.openPanel.value = true;
             });
-          // 节点页面
+          // 节点页面 购买
           } else if (data['action'] == 'purchaseNode') {
-            
+            if (ctx == null) return;
+            toastification.show(
+              context: ctx,
+              type: ToastificationType.info,
+              style: ToastificationStyle.flat,
+              title: Text(ctx.text.node_buy_tips),
+              alignment: Alignment.topCenter,
+              autoCloseDuration: const Duration(seconds: 3),
+            );
+            // final ctx = BuildContextService.getGlobalBuildContext();
+            // if (ctx == null) return;
+            // ProfileChooseNetworkSheet.show(
+            //   ctx,
+            //   [
+            //     CoinChainItem(
+            //       id: 1,
+            //       name: 'BSC',
+            //       address: Env.bnbNodeAddress,
+            //     ),
+            //     CoinChainItem(
+            //       id: 2,
+            //       name: 'JuChain',
+            //       address: Env.juNodeAddress,
+            //     ),
+            //   ],
+            //   TransferActionType.deposit,
+            //   // coinChain: state.chain,
+            //   onTap: (CoinChainItem chain) {
+            //     // data  { levelId: number; quantity: number; userId: string }
+            //   },
+            // );
           }
 
         }

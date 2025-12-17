@@ -50,6 +50,7 @@
   "withdraw": "Withdraw",
   "activity": "Activity",
   "node": "Node",
+  "node_buy_tips": "Please buy  on PC.",
   "total_balance": "Total Balance (USD)",
   "total_balance_hidden": "******",
   "total_balance_value": "≈ {totalBalance}",

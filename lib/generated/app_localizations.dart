@@ -404,6 +404,12 @@ abstract class AppLocalizations {
   /// **'Node'**
   String get node;
 
+  /// No description provided for @node_buy_tips.
+  ///
+  /// In en, this message translates to:
+  /// **'Please buy  on PC.'**
+  String get node_buy_tips;
+
   /// No description provided for @total_balance.
   ///
   /// In en, this message translates to:

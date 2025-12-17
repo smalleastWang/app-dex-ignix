@@ -169,6 +169,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get node => 'Node';
 
   @override
+  String get node_buy_tips => 'Please buy  on PC.';
+
+  @override
   String get total_balance => 'Total Balance (USD)';
 
   @override

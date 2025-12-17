@@ -165,6 +165,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get node => '节点';
 
   @override
+  String get node_buy_tips => '请在PC端 购买';
+
+  @override
   String get total_balance => '总资产 (USD)';
 
   @override
